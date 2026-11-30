@@ -1,0 +1,2110 @@
+[
+ {
+  "word": "Q: What is the difference between a struct and a class in Swift? A: Structs are value types; when copied, a new instance is created. Classes are reference types; copies share the same instance. Use structs for models and value semantics, classes when you need identity or inheritance.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Swift 中结构体和类有什么区别？答：结构体是值类型，赋值会创建新实例；类是引用类型，赋值共享同一实例。模型和数据用结构体，需要身份标识或继承时用类。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between a struct and a class in Swift? A: Structs are value types; when copied, a new instance is created. Classes are reference types; copies share the same instance. Use structs for models and value semantics, classes when you need identity or inheritance.",
+    "cn": "问：Swift 中结构体和类有什么区别？答：结构体是值类型，赋值会创建新实例；类是引用类型，赋值共享同一实例。模型和数据用结构体，需要身份标识或继承时用类。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810001
+ },
+ {
+  "word": "Q: What is an optional and how do you unwrap it safely? A: An optional represents a value that may be nil. Unwrap safely with optional binding (if let / guard let), nil coalescing (??), or optional chaining (?.). Avoid force unwrapping (!) unless you are certain.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是 Optional，如何安全解包？答：Optional 表示可能为 nil 的值。用可选绑定 if let / guard let、空合并运算符 ??、可选链 ?. 安全解包。除非确定非空，否则避免强制解包 !。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is an optional and how do you unwrap it safely? A: An optional represents a value that may be nil. Unwrap safely with optional binding (if let / guard let), nil coalescing (??), or optional chaining (?.). Avoid force unwrapping (!) unless you are certain.",
+    "cn": "问：什么是 Optional，如何安全解包？答：Optional 表示可能为 nil 的值。用可选绑定 if let / guard let、空合并运算符 ??、可选链 ?. 安全解包。除非确定非空，否则避免强制解包 !。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810002
+ },
+ {
+  "word": "Q: What is the difference between guard let and if let? A: if let scopes the unwrapped value to the block; guard let unwraps for the rest of the scope and requires an early exit in the else branch, which keeps code flat and readable.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：guard let 和 if let 的区别？答：if let 只在块内有效；guard let 解包后在后续作用域都可用，且 else 必须提前退出，让代码更扁平清晰。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between guard let and if let? A: if let scopes the unwrapped value to the block; guard let unwraps for the rest of the scope and requires an early exit in the else branch, which keeps code flat and readable.",
+    "cn": "问：guard let 和 if let 的区别？答：if let 只在块内有效；guard let 解包后在后续作用域都可用，且 else 必须提前退出，让代码更扁平清晰。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810003
+ },
+ {
+  "word": "Q: What is a protocol-oriented approach in Swift? A: POP means designing with protocols and extensions to define behavior and provide default implementations, favoring composition over inheritance. It helps avoid massive base classes and makes types loosely coupled.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Swift 的面向协议编程是什么？答：POP 用协议和扩展定义行为并提供默认实现，优先组合而非继承。它避免庞大的基类，让类型之间松耦合。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is a protocol-oriented approach in Swift? A: POP means designing with protocols and extensions to define behavior and provide default implementations, favoring composition over inheritance. It helps avoid massive base classes and makes types loosely coupled.",
+    "cn": "问：Swift 的面向协议编程是什么？答：POP 用协议和扩展定义行为并提供默认实现，优先组合而非继承。它避免庞大的基类，让类型之间松耦合。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810004
+ },
+ {
+  "word": "Q: Can you extend a protocol to provide default implementations? A: Yes. With a protocol extension you can implement methods and properties, so conforming types get them for free and may override if needed. Use constraints (where Self: ...) to target specific types.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：能扩展协议提供默认实现吗？答：可以。协议扩展里实现方法和属性，遵循者可直接获得，需要时可覆盖。可用 where Self 约束限定特定类型。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: Can you extend a protocol to provide default implementations? A: Yes. With a protocol extension you can implement methods and properties, so conforming types get them for free and may override if needed. Use constraints (where Self: ...) to target specific types.",
+    "cn": "问：能扩展协议提供默认实现吗？答：可以。协议扩展里实现方法和属性，遵循者可直接获得，需要时可覆盖。可用 where Self 约束限定特定类型。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810005
+ },
+ {
+  "word": "Q: What are generics and why are they useful? A: Generics let you write flexible, reusable functions and types that work with any type while keeping type safety. For example, a generic Stack<T> works for Int or String without duplicating code.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：泛型是什么，为什么有用？答：泛型让你编写可复用、类型安全的函数和类型，适用于任何类型。例如 Stack<T> 既能存 Int 也能存 String，无需重复代码。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What are generics and why are they useful? A: Generics let you write flexible, reusable functions and types that work with any type while keeping type safety. For example, a generic Stack<T> works for Int or String without duplicating code.",
+    "cn": "问：泛型是什么，为什么有用？答：泛型让你编写可复用、类型安全的函数和类型，适用于任何类型。例如 Stack<T> 既能存 Int 也能存 String，无需重复代码。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810006
+ },
+ {
+  "word": "Q: What is the difference between a closure and a function? A: A closure is a self-contained block of code that can capture and store references to variables from its surrounding context. Functions are named closures; closures can be anonymous and capture values.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：闭包和函数的区别？答：闭包是可捕获并存储上下文变量的自包含代码块。函数是有名字的闭包；闭包可匿名并捕获外部值。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between a closure and a function? A: A closure is a self-contained block of code that can capture and store references to variables from its surrounding context. Functions are named closures; closures can be anonymous and capture values.",
+    "cn": "问：闭包和函数的区别？答：闭包是可捕获并存储上下文变量的自包含代码块。函数是有名字的闭包；闭包可匿名并捕获外部值。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810007
+ },
+ {
+  "word": "Q: What is escaping and non-escaping closure? A: A non-escaping closure is called before the function returns; an escaping closure outlives the function and is stored for later. Mark escaping closures with @escaping, and be careful to capture self weakly to avoid retain cycles.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：逃逸闭包和非逃逸闭包？答：非逃逸闭包在函数返回前调用；逃逸闭包在函数返回后才执行，会被存储。用 @escaping 标记，并注意弱捕获 self 避免循环引用。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is escaping and non-escaping closure? A: A non-escaping closure is called before the function returns; an escaping closure outlives the function and is stored for later. Mark escaping closures with @escaping, and be careful to capture self weakly to avoid retain cycles.",
+    "cn": "问：逃逸闭包和非逃逸闭包？答：非逃逸闭包在函数返回前调用；逃逸闭包在函数返回后才执行，会被存储。用 @escaping 标记，并注意弱捕获 self 避免循环引用。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810008
+ },
+ {
+  "word": "Q: How does enum with associated values work? A: Enums can carry associated values, so each case can hold different data. This makes them great for modeling states, e.g. Result with success(value) and failure(error), letting the compiler enforce exhaustive switching.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：带关联值的枚举如何工作？答：枚举可携带关联值，每个 case 保存不同数据，适合建模状态，如 Result 的 success(value) 和 failure(error)，编译器会强制穷尽 switch。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How does enum with associated values work? A: Enums can carry associated values, so each case can hold different data. This makes them great for modeling states, e.g. Result with success(value) and failure(error), letting the compiler enforce exhaustive switching.",
+    "cn": "问：带关联值的枚举如何工作？答：枚举可携带关联值，每个 case 保存不同数据，适合建模状态，如 Result 的 success(value) 和 failure(error)，编译器会强制穷尽 switch。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810009
+ },
+ {
+  "word": "Q: What is the difference between `throws` and `Result` for error handling? A: throws uses do-try-catch and propagates errors up the call stack, good for synchronous flow. Result<Success, Failure> encapsulates success or failure as a value, convenient for asynchronous callbacks and storage.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：throws 和 Result 错误处理的差别？答：throws 用 do-try-catch 向上传播错误，适合同步流程；Result 把成功或失败封装成值，便于异步回调和存储。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between `throws` and `Result` for error handling? A: throws uses do-try-catch and propagates errors up the call stack, good for synchronous flow. Result<Success, Failure> encapsulates success or failure as a value, convenient for asynchronous callbacks and storage.",
+    "cn": "问：throws 和 Result 错误处理的差别？答：throws 用 do-try-catch 向上传播错误，适合同步流程；Result 把成功或失败封装成值，便于异步回调和存储。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810010
+ },
+ {
+  "word": "Q: What is Codable and how do you customize the mapping? A: Codable combines Encodable and Decodable for JSON conversion. Customize keys with CodingKeys enum; implement init(from:) or encode(to:) for special cases like date formats or flattened structures.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Codable 是什么，如何自定义映射？答：Codable 结合 Encodable 和 Decodable 做 JSON 转换。用 CodingKeys 枚举自定义键名，特殊需求如日期格式可实现 init(from:) 或 encode(to:)。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is Codable and how do you customize the mapping? A: Codable combines Encodable and Decodable for JSON conversion. Customize keys with CodingKeys enum; implement init(from:) or encode(to:) for special cases like date formats or flattened structures.",
+    "cn": "问：Codable 是什么，如何自定义映射？答：Codable 结合 Encodable 和 Decodable 做 JSON 转换。用 CodingKeys 枚举自定义键名，特殊需求如日期格式可实现 init(from:) 或 encode(to:)。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810011
+ },
+ {
+  "word": "Q: What is property wrapper in Swift? A: A property wrapper adds a layer of logic around a stored property, like @State or @AppStorage. You define it with @propertyWrapper and a wrappedValue, enabling reusable behavior such as clamping values or user-defaults storage.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Swift 的属性包装器是什么？答：属性包装器给存储属性加一层逻辑，如 @State、@AppStorage。用 @propertyWrapper 定义 wrappedValue，可复用如数值限制、用户默认存储等行为。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is property wrapper in Swift? A: A property wrapper adds a layer of logic around a stored property, like @State or @AppStorage. You define it with @propertyWrapper and a wrappedValue, enabling reusable behavior such as clamping values or user-defaults storage.",
+    "cn": "问：Swift 的属性包装器是什么？答：属性包装器给存储属性加一层逻辑，如 @State、@AppStorage。用 @propertyWrapper 定义 wrappedValue，可复用如数值限制、用户默认存储等行为。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Swift基础"
+  ],
+  "note": "Swift基础 · 🔤",
+  "id": 810012
+ },
+ {
+  "word": "Q: What is a category in Objective-C and what are its limits? A: A category adds methods to an existing class without subclassing. It cannot add new instance variables (only methods), and method names can collide with the original implementation.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Objective-C 的 Category 是什么，有什么限制？答：Category 可为现有类添加方法而无需继承。它不能添加实例变量，只能加方法，且方法名可能与原实现冲突。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is a category in Objective-C and what are its limits? A: A category adds methods to an existing class without subclassing. It cannot add new instance variables (only methods), and method names can collide with the original implementation.",
+    "cn": "问：Objective-C 的 Category 是什么，有什么限制？答：Category 可为现有类添加方法而无需继承。它不能添加实例变量，只能加方法，且方法名可能与原实现冲突。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810013
+ },
+ {
+  "word": "Q: Explain the difference between delegate and notification (NSNotificationCenter). A: Delegate is one-to-one, compile-time checked, and the delegate controls a return value. Notification is one-to-many, loosely coupled, and has no return value; good for broadcasting events across modules.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：delegate 和通知的区别？答：delegate 是一对一、编译期检查、可返回值；通知是一对多、松耦合、无返回值，适合跨模块广播事件。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: Explain the difference between delegate and notification (NSNotificationCenter). A: Delegate is one-to-one, compile-time checked, and the delegate controls a return value. Notification is one-to-many, loosely coupled, and has no return value; good for broadcasting events across modules.",
+    "cn": "问：delegate 和通知的区别？答：delegate 是一对一、编译期检查、可返回值；通知是一对多、松耦合、无返回值，适合跨模块广播事件。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810014
+ },
+ {
+  "word": "Q: What is KVO and KVC? A: KVC (Key-Value Coding) accesses properties by string key at runtime. KVO (Key-Value Observing) lets an object observe changes to another object's property. Both are dynamic and need careful cleanup of observers.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：KVO 和 KVC 是什么？答：KVC 用字符串键在运行时访问属性；KVO 让对象观察另一对象属性的变化。两者都是动态的，需注意移除观察者。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is KVO and KVC? A: KVC (Key-Value Coding) accesses properties by string key at runtime. KVO (Key-Value Observing) lets an object observe changes to another object's property. Both are dynamic and need careful cleanup of observers.",
+    "cn": "问：KVO 和 KVC 是什么？答：KVC 用字符串键在运行时访问属性；KVO 让对象观察另一对象属性的变化。两者都是动态的，需注意移除观察者。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810015
+ },
+ {
+  "word": "Q: What does `strong`, `weak`, `copy`, `assign` mean for a property? A: strong keeps a strong reference; weak is a non-owning reference set to nil when deallocated; copy makes an immutable copy on assignment (used for NSString, Block); assign is for value types without ownership.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：属性修饰符 strong/weak/copy/assign 的含义？答：strong 强引用；weak 弱引用，释放时置 nil；copy 赋值时创建不可变副本，用于 NSString、Block；assign 用于无所有权的值类型。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What does `strong`, `weak`, `copy`, `assign` mean for a property? A: strong keeps a strong reference; weak is a non-owning reference set to nil when deallocated; copy makes an immutable copy on assignment (used for NSString, Block); assign is for value types without ownership.",
+    "cn": "问：属性修饰符 strong/weak/copy/assign 的含义？答：strong 强引用；weak 弱引用，释放时置 nil；copy 赋值时创建不可变副本，用于 NSString、Block；assign 用于无所有权的值类型。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810016
+ },
+ {
+  "word": "Q: What is the difference between a Block and a function pointer? A: A Block is an Objective-C object that encapsulates code and can capture variables from its scope; a function pointer is just an address with no captured state. Blocks may be stack, heap, or global.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Block 和函数指针的区别？答：Block 是封装代码的对象，可捕获作用域变量；函数指针只是地址，无捕获状态。Block 分为栈、堆和全局三种。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between a Block and a function pointer? A: A Block is an Objective-C object that encapsulates code and can capture variables from its scope; a function pointer is just an address with no captured state. Blocks may be stack, heap, or global.",
+    "cn": "问：Block 和函数指针的区别？答：Block 是封装代码的对象，可捕获作用域变量；函数指针只是地址，无捕获状态。Block 分为栈、堆和全局三种。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810017
+ },
+ {
+  "word": "Q: How does the Objective-C runtime work? A: The runtime is a dynamic library that implements the object model. Messages like [obj method] are compiled to objc_msgSend, which looks up the method implementation (IMP) by selector at runtime, enabling dynamic dispatch and method swizzling.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Objective-C runtime 如何工作？答：runtime 是实现对象模型的动态库。[obj method] 编译为 objc_msgSend，运行时按 selector 查找实现 IMP，支持动态分发和方法交换。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How does the Objective-C runtime work? A: The runtime is a dynamic library that implements the object model. Messages like [obj method] are compiled to objc_msgSend, which looks up the method implementation (IMP) by selector at runtime, enabling dynamic dispatch and method swizzling.",
+    "cn": "问：Objective-C runtime 如何工作？答：runtime 是实现对象模型的动态库。[obj method] 编译为 objc_msgSend，运行时按 selector 查找实现 IMP，支持动态分发和方法交换。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810018
+ },
+ {
+  "word": "Q: What is method swizzling and when would you use it? A: Swizzling exchanges the IMPs of two methods at runtime, often in +load. It is used to hook system behavior globally, e.g. analytics tracking, but must be done carefully (dispatch_once) to avoid side effects.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是方法交换，何时使用？答：方法交换在运行时交换两个方法的实现，常在 +load 中。用于全局 hook 系统行为如埋点，但必须谨慎（用 dispatch_once）避免副作用。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is method swizzling and when would you use it? A: Swizzling exchanges the IMPs of two methods at runtime, often in +load. It is used to hook system behavior globally, e.g. analytics tracking, but must be done carefully (dispatch_once) to avoid side effects.",
+    "cn": "问：什么是方法交换，何时使用？答：方法交换在运行时交换两个方法的实现，常在 +load 中。用于全局 hook 系统行为如埋点，但必须谨慎（用 dispatch_once）避免副作用。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810019
+ },
+ {
+  "word": "Q: What is the difference between `self` and `_ivar` in Objective-C? A: self.property goes through the accessor methods (respecting memory semantics and KVO); _ivar accesses the instance variable directly, bypassing setters. Using self is generally safer and triggers side effects of setters.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Objective-C 中 self.property 和 _ivar 的区别？答：self.property 通过访问器，遵循内存语义并触发 KVO；_ivar 直接访问实例变量，绕过 setter。通常用 self 更安全。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between `self` and `_ivar` in Objective-C? A: self.property goes through the accessor methods (respecting memory semantics and KVO); _ivar accesses the instance variable directly, bypassing setters. Using self is generally safer and triggers side effects of setters.",
+    "cn": "问：Objective-C 中 self.property 和 _ivar 的区别？答：self.property 通过访问器，遵循内存语义并触发 KVO；_ivar 直接访问实例变量，绕过 setter。通常用 self 更安全。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "Objective-C"
+  ],
+  "note": "Objective-C · 🅾️",
+  "id": 810020
+ },
+ {
+  "word": "Q: How does ARC manage memory in Swift? A: ARC keeps a reference count for each class instance and deallocates it when the count reaches zero. Strong references increase the count; weak and unowned do not. You must break retain cycles manually.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：ARC 如何管理内存？答：ARC 为每个类实例维护引用计数，计数归零时释放。强引用增加计数，weak 和 unowned 不增加。循环引用需要手动打破。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How does ARC manage memory in Swift? A: ARC keeps a reference count for each class instance and deallocates it when the count reaches zero. Strong references increase the count; weak and unowned do not. You must break retain cycles manually.",
+    "cn": "问：ARC 如何管理内存？答：ARC 为每个类实例维护引用计数，计数归零时释放。强引用增加计数，weak 和 unowned 不增加。循环引用需要手动打破。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "内存管理"
+  ],
+  "note": "内存管理 · 🧠",
+  "id": 810021
+ },
+ {
+  "word": "Q: What is a retain cycle and how do you break it? A: A retain cycle occurs when two objects hold strong references to each other, so neither is deallocated. Break it by declaring one reference weak (or unowned), e.g. delegate, closure capturing self, or parent-child back references.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是循环引用，如何打破？答：两对象互相强引用导致都无法释放。用 weak 或 unowned 声明其中一方，如 delegate、闭包捕获 self、父子互相引用。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is a retain cycle and how do you break it? A: A retain cycle occurs when two objects hold strong references to each other, so neither is deallocated. Break it by declaring one reference weak (or unowned), e.g. delegate, closure capturing self, or parent-child back references.",
+    "cn": "问：什么是循环引用，如何打破？答：两对象互相强引用导致都无法释放。用 weak 或 unowned 声明其中一方，如 delegate、闭包捕获 self、父子互相引用。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "内存管理"
+  ],
+  "note": "内存管理 · 🧠",
+  "id": 810022
+ },
+ {
+  "word": "Q: When do you use `weak` versus `unowned`? A: weak is optional and automatically becomes nil when the target deallocates; use when the reference can legitimately become nil. unowned is non-optional and assumes the target always exists; use only when you are certain, otherwise it crashes.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：何时用 weak，何时用 unowned？答：weak 是可选类型，目标释放时自动置 nil，用于可能为空的情况；unowned 非可选，假定目标始终存在，仅在确定时使用，否则会崩溃。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: When do you use `weak` versus `unowned`? A: weak is optional and automatically becomes nil when the target deallocates; use when the reference can legitimately become nil. unowned is non-optional and assumes the target always exists; use only when you are certain, otherwise it crashes.",
+    "cn": "问：何时用 weak，何时用 unowned？答：weak 是可选类型，目标释放时自动置 nil，用于可能为空的情况；unowned 非可选，假定目标始终存在，仅在确定时使用，否则会崩溃。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "内存管理"
+  ],
+  "note": "内存管理 · 🧠",
+  "id": 810023
+ },
+ {
+  "word": "Q: How do you avoid a retain cycle in a closure? A: Use a capture list: { [weak self] in guard let self = self else { return } ... }. This prevents the closure from strongly holding self. For escaping closures this is essential.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何避免闭包中的循环引用？答：使用捕获列表 { [weak self] in guard let self = self else { return } ... }，防止闭包强持有 self。逃逸闭包中尤其重要。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you avoid a retain cycle in a closure? A: Use a capture list: { [weak self] in guard let self = self else { return } ... }. This prevents the closure from strongly holding self. For escaping closures this is essential.",
+    "cn": "问：如何避免闭包中的循环引用？答：使用捕获列表 { [weak self] in guard let self = self else { return } ... }，防止闭包强持有 self。逃逸闭包中尤其重要。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "内存管理"
+  ],
+  "note": "内存管理 · 🧠",
+  "id": 810024
+ },
+ {
+  "word": "Q: What is an autoreleasepool and when is it needed? A: An autoreleasepool provides a scope where autoreleased Objective-C objects are released at the end of the block. It is needed in loops creating many temporary objects to avoid peak memory growth.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是 autoreleasepool，何时需要？答：autoreleasepool 提供一个作用域，块结束时释放其中的 autorelease 对象。在创建大量临时对象的循环中用于避免内存峰值。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is an autoreleasepool and when is it needed? A: An autoreleasepool provides a scope where autoreleased Objective-C objects are released at the end of the block. It is needed in loops creating many temporary objects to avoid peak memory growth.",
+    "cn": "问：什么是 autoreleasepool，何时需要？答：autoreleasepool 提供一个作用域，块结束时释放其中的 autorelease 对象。在创建大量临时对象的循环中用于避免内存峰值。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "内存管理"
+  ],
+  "note": "内存管理 · 🧠",
+  "id": 810025
+ },
+ {
+  "word": "Q: How do you detect a memory leak? A: Use Xcode Memory Graph Debugger to find objects that are still alive, then see who retains them. Instruments' Leaks and Allocations tools help; also add deinit logs to verify controllers are deallocated.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何检测内存泄漏？答：用 Xcode Memory Graph Debugger 找仍存活的对象及持有者；Instruments 的 Leaks 和 Allocations 辅助；也可在 deinit 打日志验证控制器是否释放。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you detect a memory leak? A: Use Xcode Memory Graph Debugger to find objects that are still alive, then see who retains them. Instruments' Leaks and Allocations tools help; also add deinit logs to verify controllers are deallocated.",
+    "cn": "问：如何检测内存泄漏？答：用 Xcode Memory Graph Debugger 找仍存活的对象及持有者；Instruments 的 Leaks 和 Allocations 辅助；也可在 deinit 打日志验证控制器是否释放。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "内存管理"
+  ],
+  "note": "内存管理 · 🧠",
+  "id": 810026
+ },
+ {
+  "word": "Q: What is the difference between GCD and OperationQueue? A: GCD is a low-level C API for dispatching tasks to serial or concurrent queues; OperationQueue is an object-oriented wrapper supporting dependencies, cancellation, priorities, and max concurrent operations.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：GCD 和 OperationQueue 的区别？答：GCD 是底层 C API，把任务派发到串行/并发队列；OperationQueue 是面向对象封装，支持依赖、取消、优先级和最大并发数。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between GCD and OperationQueue? A: GCD is a low-level C API for dispatching tasks to serial or concurrent queues; OperationQueue is an object-oriented wrapper supporting dependencies, cancellation, priorities, and max concurrent operations.",
+    "cn": "问：GCD 和 OperationQueue 的区别？答：GCD 是底层 C API，把任务派发到串行/并发队列；OperationQueue 是面向对象封装，支持依赖、取消、优先级和最大并发数。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810027
+ },
+ {
+  "word": "Q: What is the main thread and why must UI updates happen there? A: The main thread runs the app's UI event loop. UIKit/AppKit are not thread-safe, so all UI updates must be on the main thread, otherwise you get undefined behavior or crashes. Use DispatchQueue.main.async or @MainActor.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：主线程是什么，为什么 UI 更新必须在主线程？答：主线程运行 UI 事件循环。UIKit 非线程安全，UI 更新必须在主线程，否则会崩溃或异常。用 DispatchQueue.main.async 或 @MainActor。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the main thread and why must UI updates happen there? A: The main thread runs the app's UI event loop. UIKit/AppKit are not thread-safe, so all UI updates must be on the main thread, otherwise you get undefined behavior or crashes. Use DispatchQueue.main.async or @MainActor.",
+    "cn": "问：主线程是什么，为什么 UI 更新必须在主线程？答：主线程运行 UI 事件循环。UIKit 非线程安全，UI 更新必须在主线程，否则会崩溃或异常。用 DispatchQueue.main.async 或 @MainActor。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810028
+ },
+ {
+  "word": "Q: Explain async/await in Swift concurrency. A: async marks a function that can suspend; await calls it and yields control until it returns, avoiding callback pyramids. Structured concurrency with Task and async let makes concurrent code readable and cancellable.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：解释 Swift 的 async/await。答：async 标记可挂起的函数，await 调用并让出控制直到返回，避免回调地狱。配合 Task 和 async let 的结构化并发让代码可读且可取消。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: Explain async/await in Swift concurrency. A: async marks a function that can suspend; await calls it and yields control until it returns, avoiding callback pyramids. Structured concurrency with Task and async let makes concurrent code readable and cancellable.",
+    "cn": "问：解释 Swift 的 async/await。答：async 标记可挂起的函数，await 调用并让出控制直到返回，避免回调地狱。配合 Task 和 async let 的结构化并发让代码可读且可取消。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810029
+ },
+ {
+  "word": "Q: What is an actor and how does it ensure thread safety? A: An actor is a reference type that protects its mutable state: only one task can access its isolated state at a time. Calls to actor methods from outside are async with await, which serializes access and prevents data races.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：actor 是什么，如何保证线程安全？答：actor 是保护可变状态的引用类型：同一时刻只有一个任务能访问其隔离状态。外部调用需 await 异步，从而串行访问、防止数据竞争。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is an actor and how does it ensure thread safety? A: An actor is a reference type that protects its mutable state: only one task can access its isolated state at a time. Calls to actor methods from outside are async with await, which serializes access and prevents data races.",
+    "cn": "问：actor 是什么，如何保证线程安全？答：actor 是保护可变状态的引用类型：同一时刻只有一个任务能访问其隔离状态。外部调用需 await 异步，从而串行访问、防止数据竞争。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810030
+ },
+ {
+  "word": "Q: What is a data race and how do you prevent it? A: A data race happens when two threads access the same memory concurrently and at least one writes, without synchronization. Prevent it with actors, locks, serial queues, or by keeping mutable state isolated.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是数据竞争，如何避免？答：两线程并发访问同一内存且至少一写而无同步即数据竞争。用 actor、锁、串行队列或隔离可变状态来避免。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is a data race and how do you prevent it? A: A data race happens when two threads access the same memory concurrently and at least one writes, without synchronization. Prevent it with actors, locks, serial queues, or by keeping mutable state isolated.",
+    "cn": "问：什么是数据竞争，如何避免？答：两线程并发访问同一内存且至少一写而无同步即数据竞争。用 actor、锁、串行队列或隔离可变状态来避免。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810031
+ },
+ {
+  "word": "Q: What is the difference between synchronous and asynchronous execution? A: Synchronous code blocks the current thread until it finishes; asynchronous code starts a task and returns immediately, completing later via callback, closure, or async/await. Async keeps the UI responsive.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：同步和异步执行的区别？答：同步代码阻塞当前线程直到完成；异步启动任务后立即返回，之后通过回调或 async/await 完成。异步能保持 UI 流畅。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between synchronous and asynchronous execution? A: Synchronous code blocks the current thread until it finishes; asynchronous code starts a task and returns immediately, completing later via callback, closure, or async/await. Async keeps the UI responsive.",
+    "cn": "问：同步和异步执行的区别？答：同步代码阻塞当前线程直到完成；异步启动任务后立即返回，之后通过回调或 async/await 完成。异步能保持 UI 流畅。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810032
+ },
+ {
+  "word": "Q: What is DispatchGroup used for? A: DispatchGroup lets you track multiple asynchronous tasks and be notified when all finish, using enter/leave or group.async. It is useful when you need to wait for several network calls before updating UI.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：DispatchGroup 的用途？答：DispatchGroup 跟踪多个异步任务，通过 enter/leave 或 group.async 在所有任务完成时通知，适合等待多个网络请求后再更新 UI。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is DispatchGroup used for? A: DispatchGroup lets you track multiple asynchronous tasks and be notified when all finish, using enter/leave or group.async. It is useful when you need to wait for several network calls before updating UI.",
+    "cn": "问：DispatchGroup 的用途？答：DispatchGroup 跟踪多个异步任务，通过 enter/leave 或 group.async 在所有任务完成时通知，适合等待多个网络请求后再更新 UI。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810033
+ },
+ {
+  "word": "Q: How do you cancel a Task in Swift concurrency? A: You call task.cancel() on a Task handle. Inside the task, check Task.isCancelled periodically or use Task.checkCancellation() which throws. Cooperative cancellation means the task decides how to stop.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何在 Swift 并发中取消 Task？答：对 Task 句柄调用 cancel()。任务内部定期检查 Task.isCancelled 或用 Task.checkCancellation() 抛错。协作式取消由任务自行决定如何停止。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you cancel a Task in Swift concurrency? A: You call task.cancel() on a Task handle. Inside the task, check Task.isCancelled periodically or use Task.checkCancellation() which throws. Cooperative cancellation means the task decides how to stop.",
+    "cn": "问：如何在 Swift 并发中取消 Task？答：对 Task 句柄调用 cancel()。任务内部定期检查 Task.isCancelled 或用 Task.checkCancellation() 抛错。协作式取消由任务自行决定如何停止。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "并发"
+  ],
+  "note": "并发 · ⚙️",
+  "id": 810034
+ },
+ {
+  "word": "Q: What is the difference between @State and @StateObject? A: @State stores simple value types owned by the view; @StateObject stores an ObservableObject reference type that the view creates and owns. Both trigger view updates on change; use @ObservedObject for objects passed from outside.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：@State 和 @StateObject 的区别？答：@State 存视图拥有的简单值类型；@StateObject 存视图创建并拥有的 ObservableObject 引用类型。两者变化时刷新视图；外部传入的对象用 @ObservedObject。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between @State and @StateObject? A: @State stores simple value types owned by the view; @StateObject stores an ObservableObject reference type that the view creates and owns. Both trigger view updates on change; use @ObservedObject for objects passed from outside.",
+    "cn": "问：@State 和 @StateObject 的区别？答：@State 存视图拥有的简单值类型；@StateObject 存视图创建并拥有的 ObservableObject 引用类型。两者变化时刷新视图；外部传入的对象用 @ObservedObject。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810035
+ },
+ {
+  "word": "Q: How does SwiftUI update the view when state changes? A: SwiftUI tracks dependencies during body evaluation. When an observed value changes, it invalidates the view and recomputes body, then efficiently diffs and updates only the changed parts of the rendered UI.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：状态变化时 SwiftUI 如何更新视图？答：SwiftUI 在 body 求值时跟踪依赖；观察值变化时使视图失效并重新计算 body，然后高效 diff，只更新渲染 UI 中变化的部分。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How does SwiftUI update the view when state changes? A: SwiftUI tracks dependencies during body evaluation. When an observed value changes, it invalidates the view and recomputes body, then efficiently diffs and updates only the changed parts of the rendered UI.",
+    "cn": "问：状态变化时 SwiftUI 如何更新视图？答：SwiftUI 在 body 求值时跟踪依赖；观察值变化时使视图失效并重新计算 body，然后高效 diff，只更新渲染 UI 中变化的部分。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810036
+ },
+ {
+  "word": "Q: What is the difference between @Binding and @EnvironmentObject? A: @Binding is a two-way reference to a single value owned by a parent, passing down and writing back. @EnvironmentObject shares an ObservableObject across many views implicitly through the environment without manual passing.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：@Binding 和 @EnvironmentObject 的区别？答：@Binding 是对父视图拥有的单个值的双向引用，可回写；@EnvironmentObject 通过环境隐式共享 ObservableObject，无需逐层传递。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between @Binding and @EnvironmentObject? A: @Binding is a two-way reference to a single value owned by a parent, passing down and writing back. @EnvironmentObject shares an ObservableObject across many views implicitly through the environment without manual passing.",
+    "cn": "问：@Binding 和 @EnvironmentObject 的区别？答：@Binding 是对父视图拥有的单个值的双向引用，可回写；@EnvironmentObject 通过环境隐式共享 ObservableObject，无需逐层传递。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810037
+ },
+ {
+  "word": "Q: How do you improve SwiftUI list performance? A: Use LazyVStack or List with stable, unique Identifiable ids; avoid heavy work in row views; cache images; use EquatableView or conform rows to Equatable to skip redundant re-renders.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何提升 SwiftUI 列表性能？答：用 LazyVStack 或 List 并提供稳定唯一的 Identifiable id；避免行视图中做重活；缓存图片；让行遵守 Equatable 或用 EquatableView 跳过冗余重绘。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you improve SwiftUI list performance? A: Use LazyVStack or List with stable, unique Identifiable ids; avoid heavy work in row views; cache images; use EquatableView or conform rows to Equatable to skip redundant re-renders.",
+    "cn": "问：如何提升 SwiftUI 列表性能？答：用 LazyVStack 或 List 并提供稳定唯一的 Identifiable id；避免行视图中做重活；缓存图片；让行遵守 Equatable 或用 EquatableView 跳过冗余重绘。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810038
+ },
+ {
+  "word": "Q: What is a ViewModifier and when to use it? A: A ViewModifier extracts reusable view styling or behavior into a struct conforming to ViewModifier, applied via .modifier(). Use it when the same combination of modifiers appears in many places.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：ViewModifier 是什么，何时用？答：ViewModifier 把可复用的样式或行为封装成结构体，通过 .modifier() 应用。当多处重复使用一组修饰符时用它。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is a ViewModifier and when to use it? A: A ViewModifier extracts reusable view styling or behavior into a struct conforming to ViewModifier, applied via .modifier(). Use it when the same combination of modifiers appears in many places.",
+    "cn": "问：ViewModifier 是什么，何时用？答：ViewModifier 把可复用的样式或行为封装成结构体，通过 .modifier() 应用。当多处重复使用一组修饰符时用它。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810039
+ },
+ {
+  "word": "Q: How do you bridge UIKit and SwiftUI? A: Wrap UIKit views in UIViewRepresentable (or UIViewControllerRepresentable) to use them in SwiftUI; wrap SwiftUI views in UIHostingController to embed them in UIKit. Coordinate observables via Coordinator.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何桥接 UIKit 和 SwiftUI？答：用 UIViewRepresentable / UIViewControllerRepresentable 把 UIKit 视图包装进 SwiftUI；用 UIHostingController 把 SwiftUI 嵌入 UIKit，通过 Coordinator 协调。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you bridge UIKit and SwiftUI? A: Wrap UIKit views in UIViewRepresentable (or UIViewControllerRepresentable) to use them in SwiftUI; wrap SwiftUI views in UIHostingController to embed them in UIKit. Coordinate observables via Coordinator.",
+    "cn": "问：如何桥接 UIKit 和 SwiftUI？答：用 UIViewRepresentable / UIViewControllerRepresentable 把 UIKit 视图包装进 SwiftUI；用 UIHostingController 把 SwiftUI 嵌入 UIKit，通过 Coordinator 协调。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810040
+ },
+ {
+  "word": "Q: What is the difference between `.task` and `.onAppear`? A: .onAppear runs every time the view appears, synchronously; .task runs asynchronously when the view appears and is automatically cancelled when the view disappears, ideal for network calls.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：.task 和 .onAppear 的区别？答：.onAppear 每次视图出现时同步执行；.task 异步执行，视图消失时自动取消，适合网络请求。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between `.task` and `.onAppear`? A: .onAppear runs every time the view appears, synchronously; .task runs asynchronously when the view appears and is automatically cancelled when the view disappears, ideal for network calls.",
+    "cn": "问：.task 和 .onAppear 的区别？答：.onAppear 每次视图出现时同步执行；.task 异步执行，视图消失时自动取消，适合网络请求。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810041
+ },
+ {
+  "word": "Q: What is GeometryReader used for? A: GeometryReader gives you the size and coordinate space of its parent container, enabling custom layouts and proportional sizing. Use it sparingly because it can increase layout passes.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：GeometryReader 的用途？答：GeometryReader 提供父容器的尺寸和坐标空间，用于自定义布局和按比例布局。谨慎使用，可能增加布局计算。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is GeometryReader used for? A: GeometryReader gives you the size and coordinate space of its parent container, enabling custom layouts and proportional sizing. Use it sparingly because it can increase layout passes.",
+    "cn": "问：GeometryReader 的用途？答：GeometryReader 提供父容器的尺寸和坐标空间，用于自定义布局和按比例布局。谨慎使用，可能增加布局计算。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "SwiftUI"
+  ],
+  "note": "SwiftUI · 🎨",
+  "id": 810042
+ },
+ {
+  "word": "Q: Describe the UIViewController lifecycle. A: loadView → viewDidLoad (one-time setup) → viewWillAppear → viewDidAppear → viewWillDisappear → viewDidDisappear. loadViewIfNeeded triggers loading. Memory warning may call didReceiveMemoryWarning.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：描述 UIViewController 生命周期。答：loadView → viewDidLoad（一次性设置）→ viewWillAppear → viewDidAppear → viewWillDisappear → viewDidDisappear。内存警告时调用 didReceiveMemoryWarning。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: Describe the UIViewController lifecycle. A: loadView → viewDidLoad (one-time setup) → viewWillAppear → viewDidAppear → viewWillDisappear → viewDidDisappear. loadViewIfNeeded triggers loading. Memory warning may call didReceiveMemoryWarning.",
+    "cn": "问：描述 UIViewController 生命周期。答：loadView → viewDidLoad（一次性设置）→ viewWillAppear → viewDidAppear → viewWillDisappear → viewDidDisappear。内存警告时调用 didReceiveMemoryWarning。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "UIKit"
+  ],
+  "note": "UIKit · 📱",
+  "id": 810043
+ },
+ {
+  "word": "Q: How do you optimize UITableView scrolling performance? A: Reuse cells with dequeueReusableCell, avoid heavy work in cellForRowAt, cache image decoding, use estimated row heights carefully, make cell layers opaque, and avoid autolayout overuse in complex cells.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何优化 UITableView 滚动性能？答：复用 cell，避免在 cellForRowAt 做重活，缓存图片解码，谨慎使用估算行高，设置图层不透明，复杂 cell 减少 Auto Layout。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you optimize UITableView scrolling performance? A: Reuse cells with dequeueReusableCell, avoid heavy work in cellForRowAt, cache image decoding, use estimated row heights carefully, make cell layers opaque, and avoid autolayout overuse in complex cells.",
+    "cn": "问：如何优化 UITableView 滚动性能？答：复用 cell，避免在 cellForRowAt 做重活，缓存图片解码，谨慎使用估算行高，设置图层不透明，复杂 cell 减少 Auto Layout。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "UIKit"
+  ],
+  "note": "UIKit · 📱",
+  "id": 810044
+ },
+ {
+  "word": "Q: What is the responder chain? A: The responder chain is a hierarchy of objects (view → superview → view controller → window → app delegate) that can handle events. If a view cannot handle a touch or action, it is passed up the chain until someone responds.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是响应链？答：响应链是能处理事件的对象层级（视图→父视图→控制器→窗口→AppDelegate）。视图不能处理触摸或动作时，事件沿链向上传递直到被响应。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the responder chain? A: The responder chain is a hierarchy of objects (view → superview → view controller → window → app delegate) that can handle events. If a view cannot handle a touch or action, it is passed up the chain until someone responds.",
+    "cn": "问：什么是响应链？答：响应链是能处理事件的对象层级（视图→父视图→控制器→窗口→AppDelegate）。视图不能处理触摸或动作时，事件沿链向上传递直到被响应。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "UIKit"
+  ],
+  "note": "UIKit · 📱",
+  "id": 810045
+ },
+ {
+  "word": "Q: What is Auto Layout and what are constraints? A: Auto Layout is a constraint-based layout system. Constraints express relationships between views (equality, inequality, priority) and the system solves them to determine frames, supporting different screen sizes and orientations.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是 Auto Layout 和约束？答：Auto Layout 是基于约束的布局系统。约束表达视图间的关系（等式、不等式、优先级），系统求解得出 frame，适配不同屏幕和方向。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is Auto Layout and what are constraints? A: Auto Layout is a constraint-based layout system. Constraints express relationships between views (equality, inequality, priority) and the system solves them to determine frames, supporting different screen sizes and orientations.",
+    "cn": "问：什么是 Auto Layout 和约束？答：Auto Layout 是基于约束的布局系统。约束表达视图间的关系（等式、不等式、优先级），系统求解得出 frame，适配不同屏幕和方向。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "UIKit"
+  ],
+  "note": "UIKit · 📱",
+  "id": 810046
+ },
+ {
+  "word": "Q: Difference between frame and bounds? A: frame is a view's location and size in its superview's coordinate system; bounds is the view's own coordinate system, typically origin (0,0). Changing bounds affects the view's internal drawing and subviews.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：frame 和 bounds 的区别？答：frame 是视图在父视图坐标系中的位置和大小；bounds 是视图自身坐标系，通常原点为 (0,0)。改变 bounds 影响内部绘制和子视图。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: Difference between frame and bounds? A: frame is a view's location and size in its superview's coordinate system; bounds is the view's own coordinate system, typically origin (0,0). Changing bounds affects the view's internal drawing and subviews.",
+    "cn": "问：frame 和 bounds 的区别？答：frame 是视图在父视图坐标系中的位置和大小；bounds 是视图自身坐标系，通常原点为 (0,0)。改变 bounds 影响内部绘制和子视图。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "UIKit"
+  ],
+  "note": "UIKit · 📱",
+  "id": 810047
+ },
+ {
+  "word": "Q: When do you use `weak` for an IBOutlet? A: Top-level IBOutlets to subviews owned by the view controller's view can be weak because the view already holds them strongly. weak avoids retain cycles. Use strong only for outlets not retained by the view hierarchy, like a newly created view.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：IBOutlet 何时用 weak？答：指向视图层级中已被强持有的子视图的 IBOutlet 用 weak 即可，避免循环引用。仅当该 outlet 未被视图层级持有时才用 strong。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: When do you use `weak` for an IBOutlet? A: Top-level IBOutlets to subviews owned by the view controller's view can be weak because the view already holds them strongly. weak avoids retain cycles. Use strong only for outlets not retained by the view hierarchy, like a newly created view.",
+    "cn": "问：IBOutlet 何时用 weak？答：指向视图层级中已被强持有的子视图的 IBOutlet 用 weak 即可，避免循环引用。仅当该 outlet 未被视图层级持有时才用 strong。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "UIKit"
+  ],
+  "note": "UIKit · 📱",
+  "id": 810048
+ },
+ {
+  "word": "Q: How do you hide/show the keyboard and dismiss it on tap? A: Call resignFirstResponder() on the text field, or endEditing(true) on the view. Add a tap gesture recognizer that calls view.endEditing(true) to dismiss when tapping outside.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何收起键盘、点击空白关闭？答：对文本框调用 resignFirstResponder()，或对视图调用 endEditing(true)。添加点击手势调用 endEditing(true) 实现点击空白处收起。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you hide/show the keyboard and dismiss it on tap? A: Call resignFirstResponder() on the text field, or endEditing(true) on the view. Add a tap gesture recognizer that calls view.endEditing(true) to dismiss when tapping outside.",
+    "cn": "问：如何收起键盘、点击空白关闭？答：对文本框调用 resignFirstResponder()，或对视图调用 endEditing(true)。添加点击手势调用 endEditing(true) 实现点击空白处收起。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "UIKit"
+  ],
+  "note": "UIKit · 📱",
+  "id": 810049
+ },
+ {
+  "word": "Q: How does URLSession work and what are its tasks? A: URLSession coordinates network requests. Tasks: dataTask (fetch data), downloadTask (save to file), uploadTask (upload data), and WebSocketTask. Use URLSession.shared for simple requests, custom sessions for configuration.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：URLSession 如何工作，有哪些任务？答：URLSession 协调网络请求，任务有 dataTask、downloadTask、uploadTask 和 WebSocketTask。简单请求用 shared，需配置时用自定义 session。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How does URLSession work and what are its tasks? A: URLSession coordinates network requests. Tasks: dataTask (fetch data), downloadTask (save to file), uploadTask (upload data), and WebSocketTask. Use URLSession.shared for simple requests, custom sessions for configuration.",
+    "cn": "问：URLSession 如何工作，有哪些任务？答：URLSession 协调网络请求，任务有 dataTask、downloadTask、uploadTask 和 WebSocketTask。简单请求用 shared，需配置时用自定义 session。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "网络与存储"
+  ],
+  "note": "网络与存储 · 🌐",
+  "id": 810050
+ },
+ {
+  "word": "Q: What is the difference between HTTP GET and POST? A: GET requests data from a server and has no body; parameters are in the URL, and it is intended to be safe and idempotent. POST submits data to a server in the request body; it may change server state.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：HTTP GET 和 POST 的区别？答：GET 从服务器取数据，无请求体，参数在 URL 中，安全且幂等；POST 在请求体中提交数据，可能改变服务器状态。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the difference between HTTP GET and POST? A: GET requests data from a server and has no body; parameters are in the URL, and it is intended to be safe and idempotent. POST submits data to a server in the request body; it may change server state.",
+    "cn": "问：HTTP GET 和 POST 的区别？答：GET 从服务器取数据，无请求体，参数在 URL 中，安全且幂等；POST 在请求体中提交数据，可能改变服务器状态。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "网络与存储"
+  ],
+  "note": "网络与存储 · 🌐",
+  "id": 810051
+ },
+ {
+  "word": "Q: How do you parse JSON in Swift? A: Use JSONDecoder to decode Data into Codable structs, and JSONEncoder to encode. Specify keyDecodingStrategy for snake_case, and dateDecodingStrategy for dates.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：Swift 中如何解析 JSON？答：用 JSONDecoder 把 Data 解码为 Codable 结构体，JSONEncoder 编码。用 keyDecodingStrategy 处理下划线命名，dateDecodingStrategy 处理日期。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you parse JSON in Swift? A: Use JSONDecoder to decode Data into Codable structs, and JSONEncoder to encode. Specify keyDecodingStrategy for snake_case, and dateDecodingStrategy for dates.",
+    "cn": "问：Swift 中如何解析 JSON？答：用 JSONDecoder 把 Data 解码为 Codable 结构体，JSONEncoder 编码。用 keyDecodingStrategy 处理下划线命名，dateDecodingStrategy 处理日期。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "网络与存储"
+  ],
+  "note": "网络与存储 · 🌐",
+  "id": 810052
+ },
+ {
+  "word": "Q: When would you use Core Data versus UserDefaults? A: UserDefaults is for small simple preferences and flags. Core Data is a full object graph and persistence framework for structured, queryable data with relationships and large datasets.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：何时用 Core Data，何时用 UserDefaults？答：UserDefaults 存小的简单偏好和开关。Core Data 是完整对象图与持久化框架，适合结构化、可查询、有关系的大数据。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: When would you use Core Data versus UserDefaults? A: UserDefaults is for small simple preferences and flags. Core Data is a full object graph and persistence framework for structured, queryable data with relationships and large datasets.",
+    "cn": "问：何时用 Core Data，何时用 UserDefaults？答：UserDefaults 存小的简单偏好和开关。Core Data 是完整对象图与持久化框架，适合结构化、可查询、有关系的大数据。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "网络与存储"
+  ],
+  "note": "网络与存储 · 🌐",
+  "id": 810053
+ },
+ {
+  "word": "Q: What is RESTful API? A: REST is an architectural style using HTTP methods: GET (read), POST (create), PUT/PATCH (update), DELETE (remove), with resources identified by URLs and typically stateless, returning JSON.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是 RESTful API？答：REST 是基于 HTTP 方法的架构风格：GET 读、POST 建、PUT/PATCH 更新、DELETE 删；资源由 URL 标识，通常无状态并返回 JSON。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is RESTful API? A: REST is an architectural style using HTTP methods: GET (read), POST (create), PUT/PATCH (update), DELETE (remove), with resources identified by URLs and typically stateless, returning JSON.",
+    "cn": "问：什么是 RESTful API？答：REST 是基于 HTTP 方法的架构风格：GET 读、POST 建、PUT/PATCH 更新、DELETE 删；资源由 URL 标识，通常无状态并返回 JSON。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "网络与存储"
+  ],
+  "note": "网络与存储 · 🌐",
+  "id": 810054
+ },
+ {
+  "word": "Q: How do you cache network responses? A: Use URLCache for HTTP caching, NSCache for in-memory objects, or a persistence layer (Core Data/SQLite/file). Respect cache-control headers and invalidate stale data appropriately.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何缓存网络响应？答：用 URLCache 做 HTTP 缓存，NSCache 做内存缓存，或持久化层（Core Data/SQLite/文件）。遵循 cache-control 头并适时使旧数据失效。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you cache network responses? A: Use URLCache for HTTP caching, NSCache for in-memory objects, or a persistence layer (Core Data/SQLite/file). Respect cache-control headers and invalidate stale data appropriately.",
+    "cn": "问：如何缓存网络响应？答：用 URLCache 做 HTTP 缓存，NSCache 做内存缓存，或持久化层（Core Data/SQLite/文件）。遵循 cache-control 头并适时使旧数据失效。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "网络与存储"
+  ],
+  "note": "网络与存储 · 🌐",
+  "id": 810055
+ },
+ {
+  "word": "Q: What causes off-screen rendering and why is it bad? A: Off-screen rendering happens when layers like shadows, masks, rounded corners with masksToBounds, or rasterization require a separate render pass. It is costly during scrolling and causes dropped frames.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是离屏渲染，为何有害？答：阴影、遮罩、圆角+裁剪、光栅化等需要额外渲染通道时触发离屏渲染。滚动时开销大，导致掉帧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What causes off-screen rendering and why is it bad? A: Off-screen rendering happens when layers like shadows, masks, rounded corners with masksToBounds, or rasterization require a separate render pass. It is costly during scrolling and causes dropped frames.",
+    "cn": "问：什么是离屏渲染，为何有害？答：阴影、遮罩、圆角+裁剪、光栅化等需要额外渲染通道时触发离屏渲染。滚动时开销大，导致掉帧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "性能与架构"
+  ],
+  "note": "性能与架构 · 🚀",
+  "id": 810056
+ },
+ {
+  "word": "Q: How do you diagnose and fix a stuttering scroll? A: Profile with Instruments' Time Profiler and Core Animation. Common fixes: reuse cells, move heavy work off the main thread, pre-decode images, simplify layer shadows, and reduce transparency and autolayout cost.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何诊断和修复滚动卡顿？答：用 Instruments 的 Time Profiler 和 Core Animation 分析。常见修复：复用 cell、把重活移出主线程、预解码图片、简化图层阴影、减少透明和布局开销。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you diagnose and fix a stuttering scroll? A: Profile with Instruments' Time Profiler and Core Animation. Common fixes: reuse cells, move heavy work off the main thread, pre-decode images, simplify layer shadows, and reduce transparency and autolayout cost.",
+    "cn": "问：如何诊断和修复滚动卡顿？答：用 Instruments 的 Time Profiler 和 Core Animation 分析。常见修复：复用 cell、把重活移出主线程、预解码图片、简化图层阴影、减少透明和布局开销。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "性能与架构"
+  ],
+  "note": "性能与架构 · 🚀",
+  "id": 810057
+ },
+ {
+  "word": "Q: Explain MVC, MVVM and their trade-offs. A: MVC separates Model, View, Controller, but controllers can become massive. MVVM adds a ViewModel that holds presentation logic and binds to the view, making controllers thinner and logic testable, at the cost of extra bindings.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：解释 MVC、MVVM 及权衡。答：MVC 分离模型、视图、控制器，但控制器易臃肿。MVVM 增加 ViewModel 承载展示逻辑并绑定视图，让控制器更薄、逻辑可测，代价是额外绑定。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: Explain MVC, MVVM and their trade-offs. A: MVC separates Model, View, Controller, but controllers can become massive. MVVM adds a ViewModel that holds presentation logic and binds to the view, making controllers thinner and logic testable, at the cost of extra bindings.",
+    "cn": "问：解释 MVC、MVVM 及权衡。答：MVC 分离模型、视图、控制器，但控制器易臃肿。MVVM 增加 ViewModel 承载展示逻辑并绑定视图，让控制器更薄、逻辑可测，代价是额外绑定。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "性能与架构"
+  ],
+  "note": "性能与架构 · 🚀",
+  "id": 810058
+ },
+ {
+  "word": "Q: What is dependency injection and why is it useful? A: DI means passing dependencies (services, repositories) into a class from the outside instead of creating them inside. It reduces coupling and makes classes easy to test with mocks.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是依赖注入，为何有用？答：依赖注入是从外部把依赖（服务、仓储）传入类，而非内部创建。它降低耦合，便于用 mock 测试。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is dependency injection and why is it useful? A: DI means passing dependencies (services, repositories) into a class from the outside instead of creating them inside. It reduces coupling and makes classes easy to test with mocks.",
+    "cn": "问：什么是依赖注入，为何有用？答：依赖注入是从外部把依赖（服务、仓储）传入类，而非内部创建。它降低耦合，便于用 mock 测试。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "性能与架构"
+  ],
+  "note": "性能与架构 · 🚀",
+  "id": 810059
+ },
+ {
+  "word": "Q: How do you reduce app launch time? A: Move work off the +load and didFinishLaunching path, defer non-critical initialization, reduce dynamic frameworks, avoid heavy storyboards, and lazy-load resources. Measure with Instruments' App Launch.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何缩短 App 启动时间？答：减少 +load 和 didFinishLaunching 中的工作，延迟非关键初始化，减少动态库，避免庞大 storyboard，懒加载资源。用 Instruments App Launch 测量。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you reduce app launch time? A: Move work off the +load and didFinishLaunching path, defer non-critical initialization, reduce dynamic frameworks, avoid heavy storyboards, and lazy-load resources. Measure with Instruments' App Launch.",
+    "cn": "问：如何缩短 App 启动时间？答：减少 +load 和 didFinishLaunching 中的工作，延迟非关键初始化，减少动态库，避免庞大 storyboard，懒加载资源。用 Instruments App Launch 测量。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "性能与架构"
+  ],
+  "note": "性能与架构 · 🚀",
+  "id": 810060
+ },
+ {
+  "word": "Q: What is a singleton and what are its drawbacks? A: A singleton provides one global shared instance. It is convenient but creates hidden global state, is hard to test, and can create tight coupling. Prefer explicit dependency injection where possible.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：什么是单例，有什么缺点？答：单例提供全局唯一共享实例，方便但产生隐式全局状态、难以测试、造成紧耦合。尽量用显式依赖注入替代。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is a singleton and what are its drawbacks? A: A singleton provides one global shared instance. It is convenient but creates hidden global state, is hard to test, and can create tight coupling. Prefer explicit dependency injection where possible.",
+    "cn": "问：什么是单例，有什么缺点？答：单例提供全局唯一共享实例，方便但产生隐式全局状态、难以测试、造成紧耦合。尽量用显式依赖注入替代。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "性能与架构"
+  ],
+  "note": "性能与架构 · 🚀",
+  "id": 810061
+ },
+ {
+  "word": "Q: How do you debug a crash in production? A: Collect crash reports from Xcode Organizer or a service like Crashlytics, symbolicate the stack trace to get readable function names, reproduce locally, and add logging. Fix and add a regression test.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何调试线上崩溃？答：从 Xcode Organizer 或 Crashlytics 收集崩溃报告，符号化堆栈得到可读函数名，本地复现并加日志。修复后补回归测试。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you debug a crash in production? A: Collect crash reports from Xcode Organizer or a service like Crashlytics, symbolicate the stack trace to get readable function names, reproduce locally, and add logging. Fix and add a regression test.",
+    "cn": "问：如何调试线上崩溃？答：从 Xcode Organizer 或 Crashlytics 收集崩溃报告，符号化堆栈得到可读函数名，本地复现并加日志。修复后补回归测试。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "调试与工程"
+  ],
+  "note": "调试与工程 · 🛠️",
+  "id": 810062
+ },
+ {
+  "word": "Q: What tools do you use in Instruments? A: Time Profiler for CPU hotspots, Allocations and Leaks for memory, Core Animation for rendering and frame drops, Energy Log for battery, and Network for requests.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：你会用 Instruments 的哪些工具？答：Time Profiler 查 CPU 热点，Allocations 和 Leaks 查内存，Core Animation 查渲染和掉帧，Energy Log 查耗电，Network 查网络。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What tools do you use in Instruments? A: Time Profiler for CPU hotspots, Allocations and Leaks for memory, Core Animation for rendering and frame drops, Energy Log for battery, and Network for requests.",
+    "cn": "问：你会用 Instruments 的哪些工具？答：Time Profiler 查 CPU 热点，Allocations 和 Leaks 查内存，Core Animation 查渲染和掉帧，Energy Log 查耗电，Network 查网络。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "调试与工程"
+  ],
+  "note": "调试与工程 · 🛠️",
+  "id": 810063
+ },
+ {
+  "word": "Q: Describe your Git workflow. A: I work on feature branches from main, commit with clear messages, open pull requests for review, resolve conflicts by rebasing when needed, and merge after CI passes. I keep commits small and focused.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：描述你的 Git 工作流。答：从 main 建功能分支，提交信息清晰，开 PR 评审，必要时 rebase 解决冲突，CI 通过后合并。保持提交小而聚焦。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: Describe your Git workflow. A: I work on feature branches from main, commit with clear messages, open pull requests for review, resolve conflicts by rebasing when needed, and merge after CI passes. I keep commits small and focused.",
+    "cn": "问：描述你的 Git 工作流。答：从 main 建功能分支，提交信息清晰，开 PR 评审，必要时 rebase 解决冲突，CI 通过后合并。保持提交小而聚焦。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "调试与工程"
+  ],
+  "note": "调试与工程 · 🛠️",
+  "id": 810064
+ },
+ {
+  "word": "Q: How do you resolve a merge conflict? A: Open the conflicted file, look for the <<<<<<<, =======, >>>>>>> markers, choose or combine the changes, remove the markers, then stage and commit. Communicate with the teammate if the intent is unclear.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何解决合并冲突？答：打开冲突文件，找到 <<<<<<<、=======、>>>>>>> 标记，选择或合并改动，删除标记后暂存提交。意图不明时与同事沟通。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you resolve a merge conflict? A: Open the conflicted file, look for the <<<<<<<, =======, >>>>>>> markers, choose or combine the changes, remove the markers, then stage and commit. Communicate with the teammate if the intent is unclear.",
+    "cn": "问：如何解决合并冲突？答：打开冲突文件，找到 <<<<<<<、=======、>>>>>>> 标记，选择或合并改动，删除标记后暂存提交。意图不明时与同事沟通。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "调试与工程"
+  ],
+  "note": "调试与工程 · 🛠️",
+  "id": 810065
+ },
+ {
+  "word": "Q: What is the value of unit tests? A: Unit tests verify a small piece of logic in isolation, catch regressions early, document expected behavior, and make refactoring safer. They complement UI tests and manual QA.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：单元测试的价值？答：单元测试隔离验证小段逻辑，及早发现回归，记录预期行为，让重构更安全。它与 UI 测试和手工 QA 互补。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What is the value of unit tests? A: Unit tests verify a small piece of logic in isolation, catch regressions early, document expected behavior, and make refactoring safer. They complement UI tests and manual QA.",
+    "cn": "问：单元测试的价值？答：单元测试隔离验证小段逻辑，及早发现回归，记录预期行为，让重构更安全。它与 UI 测试和手工 QA 互补。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "调试与工程"
+  ],
+  "note": "调试与工程 · 🛠️",
+  "id": 810066
+ },
+ {
+  "word": "Q: What does CI/CD mean? A: Continuous Integration automatically builds and tests code on every commit; Continuous Delivery/Deployment automatically packages and releases validated builds. It improves quality and speeds up delivery.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：CI/CD 是什么？答：持续集成在每次提交时自动构建和测试；持续交付/部署自动打包并发布验证过的构建。它提升质量并加快交付。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: What does CI/CD mean? A: Continuous Integration automatically builds and tests code on every commit; Continuous Delivery/Deployment automatically packages and releases validated builds. It improves quality and speeds up delivery.",
+    "cn": "问：CI/CD 是什么？答：持续集成在每次提交时自动构建和测试；持续交付/部署自动打包并发布验证过的构建。它提升质量并加快交付。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "调试与工程"
+  ],
+  "note": "调试与工程 · 🛠️",
+  "id": 810067
+ },
+ {
+  "word": "Q: How do you handle App Store rejection? A: Read the rejection reason carefully, reproduce the issue, fix it, and respond clearly in App Store Connect with what changed. If you disagree, politely appeal with evidence and relevant guideline references.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "问：如何处理 App Store 审核被拒？答：仔细阅读被拒原因，复现问题并修复，在 App Store Connect 清楚说明改动。若不同意，礼貌申诉并附证据和相关条款。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Q: How do you handle App Store rejection? A: Read the rejection reason carefully, reproduce the issue, fix it, and respond clearly in App Store Connect with what changed. If you disagree, politely appeal with evidence and relevant guideline references.",
+    "cn": "问：如何处理 App Store 审核被拒？答：仔细阅读被拒原因，复现问题并修复，在 App Store Connect 清楚说明改动。若不同意，礼貌申诉并附证据和相关条款。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "iOS面试",
+   "调试与工程"
+  ],
+  "note": "调试与工程 · 🛠️",
+  "id": 810068
+ }
+]

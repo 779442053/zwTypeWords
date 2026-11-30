@@ -1,0 +1,2172 @@
+[
+ {
+  "word": "Good morning! How are you doing today?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "早上好！你今天怎么样？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Good morning! How are you doing today?",
+    "cn": "早上好！你今天怎么样？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "问候"
+  ],
+  "note": "问候 · 👋",
+  "id": 820001
+ },
+ {
+  "word": "I'm doing well, thank you. How about you?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我很好，谢谢。你呢？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm doing well, thank you. How about you?",
+    "cn": "我很好，谢谢。你呢？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "问候"
+  ],
+  "note": "问候 · 👋",
+  "id": 820002
+ },
+ {
+  "word": "Long time no see! How have you been?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "好久不见！你最近怎么样？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Long time no see! How have you been?",
+    "cn": "好久不见！你最近怎么样？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "问候"
+  ],
+  "note": "问候 · 👋",
+  "id": 820003
+ },
+ {
+  "word": "I've been pretty busy with work, but things are settling down.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我一直工作挺忙，不过渐渐稳定下来了。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I've been pretty busy with work, but things are settling down.",
+    "cn": "我一直工作挺忙，不过渐渐稳定下来了。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "问候"
+  ],
+  "note": "问候 · 👋",
+  "id": 820004
+ },
+ {
+  "word": "How was your weekend?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你周末过得怎么样？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "How was your weekend?",
+    "cn": "你周末过得怎么样？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820005
+ },
+ {
+  "word": "It was relaxing — I mostly stayed home and read a book.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "挺放松的——大部分时间待在家看书。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "It was relaxing — I mostly stayed home and read a book.",
+    "cn": "挺放松的——大部分时间待在家看书。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820006
+ },
+ {
+  "word": "What do you usually do after work?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你下班后通常做什么？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "What do you usually do after work?",
+    "cn": "你下班后通常做什么？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820007
+ },
+ {
+  "word": "I like to go to the gym and then cook dinner at home.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我喜欢去健身房，然后回家做饭。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I like to go to the gym and then cook dinner at home.",
+    "cn": "我喜欢去健身房，然后回家做饭。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820008
+ },
+ {
+  "word": "The weather has been really nice lately, hasn't it?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "最近天气真好，不是吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "The weather has been really nice lately, hasn't it?",
+    "cn": "最近天气真好，不是吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820009
+ },
+ {
+  "word": "I hear it's going to rain tomorrow, so bring an umbrella.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我听说明天要下雨，带把伞吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I hear it's going to rain tomorrow, so bring an umbrella.",
+    "cn": "我听说明天要下雨，带把伞吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820010
+ },
+ {
+  "word": "Where are you from originally?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你老家是哪里？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Where are you from originally?",
+    "cn": "你老家是哪里？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "介绍"
+  ],
+  "note": "介绍 · 🪪",
+  "id": 820011
+ },
+ {
+  "word": "I'm from Luoyang, a city in central China with a long history.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我来自洛阳，中国中部一座历史悠久的城市。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm from Luoyang, a city in central China with a long history.",
+    "cn": "我来自洛阳，中国中部一座历史悠久的城市。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "介绍"
+  ],
+  "note": "介绍 · 🪪",
+  "id": 820012
+ },
+ {
+  "word": "I moved to Shanghai for work after graduating.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "毕业后我为了工作搬到了上海。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I moved to Shanghai for work after graduating.",
+    "cn": "毕业后我为了工作搬到了上海。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "介绍"
+  ],
+  "note": "介绍 · 🪪",
+  "id": 820013
+ },
+ {
+  "word": "I'm an iOS developer with about ten years of experience.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我是一名有大约十年经验的 iOS 开发者。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm an iOS developer with about ten years of experience.",
+    "cn": "我是一名有大约十年经验的 iOS 开发者。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "介绍"
+  ],
+  "note": "介绍 · 🪪",
+  "id": 820014
+ },
+ {
+  "word": "I studied mechanical engineering, but I switched to software after graduation.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我学的是机械工程，但毕业后转行做了软件。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I studied mechanical engineering, but I switched to software after graduation.",
+    "cn": "我学的是机械工程，但毕业后转行做了软件。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "介绍"
+  ],
+  "note": "介绍 · 🪪",
+  "id": 820015
+ },
+ {
+  "word": "Nice to meet you. I've heard a lot about you.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "很高兴认识你。我听说过很多关于你的事。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Nice to meet you. I've heard a lot about you.",
+    "cn": "很高兴认识你。我听说过很多关于你的事。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "介绍"
+  ],
+  "note": "介绍 · 🪪",
+  "id": 820016
+ },
+ {
+  "word": "Do you have any hobbies?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你有什么爱好吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Do you have any hobbies?",
+    "cn": "你有什么爱好吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820017
+ },
+ {
+  "word": "I enjoy reading, hiking, and playing basketball on weekends.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我喜欢阅读、徒步，周末打篮球。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I enjoy reading, hiking, and playing basketball on weekends.",
+    "cn": "我喜欢阅读、徒步，周末打篮球。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820018
+ },
+ {
+  "word": "Could you do me a favor?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "能帮我个忙吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Could you do me a favor?",
+    "cn": "能帮我个忙吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820019
+ },
+ {
+  "word": "Sure, what do you need?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "当然，你需要什么？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Sure, what do you need?",
+    "cn": "当然，你需要什么？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820020
+ },
+ {
+  "word": "Do you have a minute to talk?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你有空聊一下吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Do you have a minute to talk?",
+    "cn": "你有空聊一下吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820021
+ },
+ {
+  "word": "Can you send me the file when you get a chance?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "方便的时候能把文件发我吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can you send me the file when you get a chance?",
+    "cn": "方便的时候能把文件发我吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820022
+ },
+ {
+  "word": "No rush — whenever you have time.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "不急——你什么时候方便都行。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "No rush — whenever you have time.",
+    "cn": "不急——你什么时候方便都行。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820023
+ },
+ {
+  "word": "I'd really appreciate it if you could help me with this.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "如果你能帮我这个忙，我会非常感激。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'd really appreciate it if you could help me with this.",
+    "cn": "如果你能帮我这个忙，我会非常感激。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820024
+ },
+ {
+  "word": "Sorry, I'm late. Did I miss anything?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "抱歉，我迟到了。错过什么了吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Sorry, I'm late. Did I miss anything?",
+    "cn": "抱歉，我迟到了。错过什么了吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "道歉"
+  ],
+  "note": "道歉 · 😅",
+  "id": 820025
+ },
+ {
+  "word": "No problem, we just started.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "没事，我们刚开始。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "No problem, we just started.",
+    "cn": "没事，我们刚开始。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "道歉"
+  ],
+  "note": "道歉 · 😅",
+  "id": 820026
+ },
+ {
+  "word": "I apologize for the mistake — I'll fix it right away.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我为这个错误道歉——我马上修正。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I apologize for the mistake — I'll fix it right away.",
+    "cn": "我为这个错误道歉——我马上修正。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "道歉"
+  ],
+  "note": "道歉 · 😅",
+  "id": 820027
+ },
+ {
+  "word": "Thanks so much for your help!",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "非常感谢你的帮助！"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Thanks so much for your help!",
+    "cn": "非常感谢你的帮助！"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "感谢"
+  ],
+  "note": "感谢 · 🙏",
+  "id": 820028
+ },
+ {
+  "word": "You're welcome. Happy to help.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "不客气。很乐意帮忙。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "You're welcome. Happy to help.",
+    "cn": "不客气。很乐意帮忙。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "感谢"
+  ],
+  "note": "感谢 · 🙏",
+  "id": 820029
+ },
+ {
+  "word": "I really appreciate your time today.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "非常感谢你今天抽时间。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I really appreciate your time today.",
+    "cn": "非常感谢你今天抽时间。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "感谢"
+  ],
+  "note": "感谢 · 🙏",
+  "id": 820030
+ },
+ {
+  "word": "No worries at all.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "完全不用客气。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "No worries at all.",
+    "cn": "完全不用客气。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "感谢"
+  ],
+  "note": "感谢 · 🙏",
+  "id": 820031
+ },
+ {
+  "word": "Let's grab lunch together sometime.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "找个时间一起吃午饭吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's grab lunch together sometime.",
+    "cn": "找个时间一起吃午饭吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820032
+ },
+ {
+  "word": "That sounds great. When are you free?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "听起来不错。你什么时候有空？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "That sounds great. When are you free?",
+    "cn": "听起来不错。你什么时候有空？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820033
+ },
+ {
+  "word": "Would you like to join us for dinner?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你愿意和我们一起吃晚饭吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Would you like to join us for dinner?",
+    "cn": "你愿意和我们一起吃晚饭吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820034
+ },
+ {
+  "word": "I'd love to, but I already have plans tonight.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我很想去，但今晚已经有安排了。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'd love to, but I already have plans tonight.",
+    "cn": "我很想去，但今晚已经有安排了。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820035
+ },
+ {
+  "word": "Maybe next time then.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "那就下次吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Maybe next time then.",
+    "cn": "那就下次吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820036
+ },
+ {
+  "word": "How much does this cost?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这个多少钱？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "How much does this cost?",
+    "cn": "这个多少钱？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820037
+ },
+ {
+  "word": "Can I pay by card?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "可以刷卡吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can I pay by card?",
+    "cn": "可以刷卡吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820038
+ },
+ {
+  "word": "Where is the nearest subway station?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "最近的车站在哪里？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Where is the nearest subway station?",
+    "cn": "最近的车站在哪里？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820039
+ },
+ {
+  "word": "Excuse me, could you tell me the way to the nearest bank?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "打扰一下，能告诉我去最近银行的路吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Excuse me, could you tell me the way to the nearest bank?",
+    "cn": "打扰一下，能告诉我去最近银行的路吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820040
+ },
+ {
+  "word": "I'm not feeling well today, so I'll work from home.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我今天不太舒服，所以在家里办公。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm not feeling well today, so I'll work from home.",
+    "cn": "我今天不太舒服，所以在家里办公。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820041
+ },
+ {
+  "word": "Take care and get well soon.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "保重，早日康复。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Take care and get well soon.",
+    "cn": "保重，早日康复。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820042
+ },
+ {
+  "word": "Congratulations on your promotion!",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "恭喜你升职！"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Congratulations on your promotion!",
+    "cn": "恭喜你升职！"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820043
+ },
+ {
+  "word": "Thank you! I'm really excited about it.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "谢谢！我真的很兴奋。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Thank you! I'm really excited about it.",
+    "cn": "谢谢！我真的很兴奋。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820044
+ },
+ {
+  "word": "Happy birthday! Have a great day.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "生日快乐！祝你今天愉快。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Happy birthday! Have a great day.",
+    "cn": "生日快乐！祝你今天愉快。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820045
+ },
+ {
+  "word": "I'm really looking forward to the weekend.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我真的很期待周末。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm really looking forward to the weekend.",
+    "cn": "我真的很期待周末。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820046
+ },
+ {
+  "word": "That's a great idea — let's do it.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这是个好主意——就这么办。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "That's a great idea — let's do it.",
+    "cn": "这是个好主意——就这么办。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820047
+ },
+ {
+  "word": "I'm not sure I agree with that.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我不太同意那个说法。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm not sure I agree with that.",
+    "cn": "我不太同意那个说法。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "表达观点"
+  ],
+  "note": "表达观点 · 💭",
+  "id": 820048
+ },
+ {
+  "word": "From my point of view, this approach is better.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "从我的角度看，这个方法更好。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "From my point of view, this approach is better.",
+    "cn": "从我的角度看，这个方法更好。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "表达观点"
+  ],
+  "note": "表达观点 · 💭",
+  "id": 820049
+ },
+ {
+  "word": "That makes sense to me.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我觉得有道理。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "That makes sense to me.",
+    "cn": "我觉得有道理。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "表达观点"
+  ],
+  "note": "表达观点 · 💭",
+  "id": 820050
+ },
+ {
+  "word": "Could you explain that in a bit more detail?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你能再详细解释一下吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Could you explain that in a bit more detail?",
+    "cn": "你能再详细解释一下吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "表达观点"
+  ],
+  "note": "表达观点 · 💭",
+  "id": 820051
+ },
+ {
+  "word": "I see what you mean, but I have a different perspective.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我明白你的意思，但我有不同的看法。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I see what you mean, but I have a different perspective.",
+    "cn": "我明白你的意思，但我有不同的看法。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "表达观点"
+  ],
+  "note": "表达观点 · 💭",
+  "id": 820052
+ },
+ {
+  "word": "Let me think about it and get back to you.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "让我想一想再回复你。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let me think about it and get back to you.",
+    "cn": "让我想一想再回复你。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "表达观点"
+  ],
+  "note": "表达观点 · 💭",
+  "id": 820053
+ },
+ {
+  "word": "It's just a minor issue, nothing serious.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "只是个小问题，不严重。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "It's just a minor issue, nothing serious.",
+    "cn": "只是个小问题，不严重。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820054
+ },
+ {
+  "word": "Sorry, I didn't catch that. Could you repeat it?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "抱歉，我没听清。能重复一下吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Sorry, I didn't catch that. Could you repeat it?",
+    "cn": "抱歉，我没听清。能重复一下吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820055
+ },
+ {
+  "word": "Can you speak a little more slowly, please?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你能说慢一点吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can you speak a little more slowly, please?",
+    "cn": "你能说慢一点吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "请求"
+  ],
+  "note": "请求 · 🙏",
+  "id": 820056
+ },
+ {
+  "word": "How do you say this word in English?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这个词用英语怎么说？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "How do you say this word in English?",
+    "cn": "这个词用英语怎么说？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "学习"
+  ],
+  "note": "学习 · 📚",
+  "id": 820057
+ },
+ {
+  "word": "I'm still learning English, so please be patient with me.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我还在学英语，请对我有耐心。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm still learning English, so please be patient with me.",
+    "cn": "我还在学英语，请对我有耐心。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "学习"
+  ],
+  "note": "学习 · 📚",
+  "id": 820058
+ },
+ {
+  "word": "Could you check my pronunciation?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你能检查一下我的发音吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Could you check my pronunciation?",
+    "cn": "你能检查一下我的发音吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "学习"
+  ],
+  "note": "学习 · 📚",
+  "id": 820059
+ },
+ {
+  "word": "Practice makes perfect, so keep trying.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "熟能生巧，所以继续尝试。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Practice makes perfect, so keep trying.",
+    "cn": "熟能生巧，所以继续尝试。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "学习"
+  ],
+  "note": "学习 · 📚",
+  "id": 820060
+ },
+ {
+  "word": "I'm trying to improve my spoken English.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我正在努力提高我的英语口语。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm trying to improve my spoken English.",
+    "cn": "我正在努力提高我的英语口语。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "学习"
+  ],
+  "note": "学习 · 📚",
+  "id": 820061
+ },
+ {
+  "word": "What did you do during the holiday?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "假期你做了什么？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "What did you do during the holiday?",
+    "cn": "假期你做了什么？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820062
+ },
+ {
+  "word": "I went traveling with my family. It was a lot of fun.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我和家人去旅行了。非常好玩。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I went traveling with my family. It was a lot of fun.",
+    "cn": "我和家人去旅行了。非常好玩。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "闲聊"
+  ],
+  "note": "闲聊 · 💬",
+  "id": 820063
+ },
+ {
+  "word": "This food is delicious. Where did you learn to cook?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这食物真好吃。你在哪儿学的做饭？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "This food is delicious. Where did you learn to cook?",
+    "cn": "这食物真好吃。你在哪儿学的做饭？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820064
+ },
+ {
+  "word": "I learned from my mother. It's a family recipe.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我跟我妈妈学的。这是家传菜谱。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I learned from my mother. It's a family recipe.",
+    "cn": "我跟我妈妈学的。这是家传菜谱。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "生活"
+  ],
+  "note": "生活 · 🏠",
+  "id": 820065
+ },
+ {
+  "word": "Let's keep in touch.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们保持联系吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's keep in touch.",
+    "cn": "我们保持联系吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820066
+ },
+ {
+  "word": "I'll send you my contact information.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我把联系方式发给你。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'll send you my contact information.",
+    "cn": "我把联系方式发给你。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820067
+ },
+ {
+  "word": "It was great talking to you. See you around!",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "和你聊天很愉快。回头见！"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "It was great talking to you. See you around!",
+    "cn": "和你聊天很愉快。回头见！"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "社交"
+  ],
+  "note": "社交 · 🤝",
+  "id": 820068
+ },
+ {
+  "word": "Have a nice day!",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "祝你一天愉快！"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Have a nice day!",
+    "cn": "祝你一天愉快！"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "问候"
+  ],
+  "note": "问候 · 👋",
+  "id": 820069
+ },
+ {
+  "word": "You too!",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你也是！"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "You too!",
+    "cn": "你也是！"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "日常对话",
+   "问候"
+  ],
+  "note": "问候 · 👋",
+  "id": 820070
+ }
+]

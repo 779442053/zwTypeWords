@@ -220,5 +220,84 @@
       "商务英语",
       "BEC"
     ]
+  },
+  {
+    "id": 910,
+    "enName": "iosInterview",
+    "name": "iOS 面试题库",
+    "description": "68 道高频 iOS 面试题（Swift/OC/内存/并发/SwiftUI/UIKit/网络/架构/调试），中英对照可背诵",
+    "url": "iOSInterview.json",
+    "length": 68,
+    "category": "面试求职",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-11-30 16:40:00.000000",
+    "updatedAt": "2026-11-30 16:40:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "程序员",
+      "iOS",
+      "面试",
+      "Swift"
+    ]
+  },
+  {
+    "id": 911,
+    "enName": "dailyEnglish",
+    "name": "日常英语对话",
+    "description": "70 句高频日常英语口语（问候/闲聊/介绍/请求/感谢/社交），中英对照",
+    "url": "DailyEnglish.json",
+    "length": 70,
+    "category": "日常口语",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-11-30 16:40:00.000000",
+    "updatedAt": "2026-11-30 16:40:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "口语",
+      "日常",
+      "对话"
+    ]
+  },
+  {
+    "id": 912,
+    "enName": "meetingEnglish",
+    "name": "会议英语常用语",
+    "description": "60 句会议高频表达（开场/发言/提问/控场/决策/汇报/收尾），中英对照",
+    "url": "MeetingEnglish.json",
+    "length": 60,
+    "category": "职场英语",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-11-30 16:40:00.000000",
+    "updatedAt": "2026-11-30 16:40:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "职场",
+      "会议",
+      "口语"
+    ]
   }
 ]

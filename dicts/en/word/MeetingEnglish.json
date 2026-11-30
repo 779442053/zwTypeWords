@@ -1,0 +1,1862 @@
+[
+ {
+  "word": "Let's get started. Everyone here?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们开始吧。人都到齐了吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's get started. Everyone here?",
+    "cn": "我们开始吧。人都到齐了吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "会议开场"
+  ],
+  "note": "会议开场 · 🎬",
+  "id": 830001
+ },
+ {
+  "word": "Thanks for joining. Let's go through the agenda first.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "感谢大家参加。我们先过一下议程。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Thanks for joining. Let's go through the agenda first.",
+    "cn": "感谢大家参加。我们先过一下议程。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "会议开场"
+  ],
+  "note": "会议开场 · 🎬",
+  "id": 830002
+ },
+ {
+  "word": "The purpose of today's meeting is to align on the next release.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "今天会议的目的是对齐下一个版本。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "The purpose of today's meeting is to align on the next release.",
+    "cn": "今天会议的目的是对齐下一个版本。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "会议开场"
+  ],
+  "note": "会议开场 · 🎬",
+  "id": 830003
+ },
+ {
+  "word": "Can everyone hear me clearly?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "大家能听清我说话吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can everyone hear me clearly?",
+    "cn": "大家能听清我说话吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "会议开场"
+  ],
+  "note": "会议开场 · 🎬",
+  "id": 830004
+ },
+ {
+  "word": "Let's quickly review the action items from last meeting.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们快速回顾一下上次会议的待办事项。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's quickly review the action items from last meeting.",
+    "cn": "我们快速回顾一下上次会议的待办事项。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "会议开场"
+  ],
+  "note": "会议开场 · 🎬",
+  "id": 830005
+ },
+ {
+  "word": "Sorry to interrupt, but may I add something?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "抱歉打断一下，我可以补充一点吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Sorry to interrupt, but may I add something?",
+    "cn": "抱歉打断一下，我可以补充一点吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830006
+ },
+ {
+  "word": "Can I jump in here?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我可以在这里插一句吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can I jump in here?",
+    "cn": "我可以在这里插一句吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830007
+ },
+ {
+  "word": "I'd like to share my thoughts on this.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我想分享一下对此的看法。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'd like to share my thoughts on this.",
+    "cn": "我想分享一下对此的看法。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830008
+ },
+ {
+  "word": "From my perspective, this is the right direction.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "从我的角度看，这是正确的方向。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "From my perspective, this is the right direction.",
+    "cn": "从我的角度看，这是正确的方向。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830009
+ },
+ {
+  "word": "To be honest, I have some concerns about this plan.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "说实话，我对这个计划有些顾虑。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "To be honest, I have some concerns about this plan.",
+    "cn": "说实话，我对这个计划有些顾虑。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830010
+ },
+ {
+  "word": "Let me play devil's advocate for a moment.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "让我从反面角度提个意见。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let me play devil's advocate for a moment.",
+    "cn": "让我从反面角度提个意见。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830011
+ },
+ {
+  "word": "I agree with most of what was said.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我基本同意刚才说的。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I agree with most of what was said.",
+    "cn": "我基本同意刚才说的。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830012
+ },
+ {
+  "word": "I have a different opinion on this point.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "在这一点上我有不同意见。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I have a different opinion on this point.",
+    "cn": "在这一点上我有不同意见。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830013
+ },
+ {
+  "word": "Could you clarify what you mean by that?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你能澄清一下那是什么意思吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Could you clarify what you mean by that?",
+    "cn": "你能澄清一下那是什么意思吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830014
+ },
+ {
+  "word": "What's the timeline for this task?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这个任务的时间线是什么？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "What's the timeline for this task?",
+    "cn": "这个任务的时间线是什么？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830015
+ },
+ {
+  "word": "Who is responsible for this part?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这部分由谁负责？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Who is responsible for this part?",
+    "cn": "这部分由谁负责？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830016
+ },
+ {
+  "word": "Do we have the resources to do this?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们有资源做这件事吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Do we have the resources to do this?",
+    "cn": "我们有资源做这件事吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830017
+ },
+ {
+  "word": "What happens if we don't meet the deadline?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "如果我们没赶上截止日期会怎样？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "What happens if we don't meet the deadline?",
+    "cn": "如果我们没赶上截止日期会怎样？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830018
+ },
+ {
+  "word": "Is there any risk we haven't considered?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "有没有我们没考虑到的风险？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Is there any risk we haven't considered?",
+    "cn": "有没有我们没考虑到的风险？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830019
+ },
+ {
+  "word": "Can you give us a concrete example?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "能给我们一个具体的例子吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can you give us a concrete example?",
+    "cn": "能给我们一个具体的例子吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830020
+ },
+ {
+  "word": "Let's stay on topic.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们回到主题吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's stay on topic.",
+    "cn": "我们回到主题吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "控场"
+  ],
+  "note": "控场 · 🎛️",
+  "id": 830021
+ },
+ {
+  "word": "Let's table this discussion for now.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这个讨论我们先搁置。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's table this discussion for now.",
+    "cn": "这个讨论我们先搁置。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "控场"
+  ],
+  "note": "控场 · 🎛️",
+  "id": 830022
+ },
+ {
+  "word": "We're running out of time, so let's wrap up.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们时间不多了，先收尾吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "We're running out of time, so let's wrap up.",
+    "cn": "我们时间不多了，先收尾吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "控场"
+  ],
+  "note": "控场 · 🎛️",
+  "id": 830023
+ },
+ {
+  "word": "Let's take this offline and discuss it after the meeting.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们会后单独讨论这个。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's take this offline and discuss it after the meeting.",
+    "cn": "我们会后单独讨论这个。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "控场"
+  ],
+  "note": "控场 · 🎛️",
+  "id": 830024
+ },
+ {
+  "word": "Can we come back to that point later?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们能稍后再回到那一点吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can we come back to that point later?",
+    "cn": "我们能稍后再回到那一点吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "控场"
+  ],
+  "note": "控场 · 🎛️",
+  "id": 830025
+ },
+ {
+  "word": "Let's vote on it.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们投票决定吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's vote on it.",
+    "cn": "我们投票决定吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830026
+ },
+ {
+  "word": "I think we have a consensus.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我想我们达成共识了。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I think we have a consensus.",
+    "cn": "我想我们达成共识了。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830027
+ },
+ {
+  "word": "Are we all agreed on this decision?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "大家都同意这个决定吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Are we all agreed on this decision?",
+    "cn": "大家都同意这个决定吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830028
+ },
+ {
+  "word": "Let's move forward with option A.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们按方案 A 推进。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's move forward with option A.",
+    "cn": "我们按方案 A 推进。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830029
+ },
+ {
+  "word": "We need to make a decision by Friday.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们需要在周五前做决定。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "We need to make a decision by Friday.",
+    "cn": "我们需要在周五前做决定。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830030
+ },
+ {
+  "word": "Let's weigh the pros and cons first.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们先权衡一下利弊。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's weigh the pros and cons first.",
+    "cn": "我们先权衡一下利弊。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830031
+ },
+ {
+  "word": "What's the trade-off here?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这里的权衡是什么？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "What's the trade-off here?",
+    "cn": "这里的权衡是什么？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830032
+ },
+ {
+  "word": "I'd recommend we go with the native approach.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我建议我们采用原生方案。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'd recommend we go with the native approach.",
+    "cn": "我建议我们采用原生方案。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830033
+ },
+ {
+  "word": "We're on track for the deadline.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们能赶上截止日期。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "We're on track for the deadline.",
+    "cn": "我们能赶上截止日期。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830034
+ },
+ {
+  "word": "We're about seventy percent done.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们完成大约百分之七十。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "We're about seventy percent done.",
+    "cn": "我们完成大约百分之七十。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830035
+ },
+ {
+  "word": "We've encountered an unexpected issue.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们遇到了一个意外问题。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "We've encountered an unexpected issue.",
+    "cn": "我们遇到了一个意外问题。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830036
+ },
+ {
+  "word": "There's a risk the review will take longer than expected.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "有风险审核会比预期久。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "There's a risk the review will take longer than expected.",
+    "cn": "有风险审核会比预期久。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830037
+ },
+ {
+  "word": "I'll flag it early if we fall behind.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "如果落后我会提前提出。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'll flag it early if we fall behind.",
+    "cn": "如果落后我会提前提出。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830038
+ },
+ {
+  "word": "The core functionality is complete and testing has started.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "核心功能已完成，测试已开始。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "The core functionality is complete and testing has started.",
+    "cn": "核心功能已完成，测试已开始。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830039
+ },
+ {
+  "word": "We found two medium-priority bugs, both being fixed.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们发现了两个中等优先级 bug，都在修复中。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "We found two medium-priority bugs, both being fixed.",
+    "cn": "我们发现了两个中等优先级 bug，都在修复中。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830040
+ },
+ {
+  "word": "Here's a quick status update.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这是一个简短的进度汇报。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Here's a quick status update.",
+    "cn": "这是一个简短的进度汇报。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830041
+ },
+ {
+  "word": "Let's assign action items before we finish.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "结束前我们分配一下待办事项。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's assign action items before we finish.",
+    "cn": "结束前我们分配一下待办事项。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830042
+ },
+ {
+  "word": "I'll take that action item.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我来负责那项待办。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'll take that action item.",
+    "cn": "我来负责那项待办。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830043
+ },
+ {
+  "word": "Who will follow up on this?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "谁来跟进这件事？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Who will follow up on this?",
+    "cn": "谁来跟进这件事？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830044
+ },
+ {
+  "word": "Could you send the meeting notes afterwards?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "会后你能发一下会议纪要吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Could you send the meeting notes afterwards?",
+    "cn": "会后你能发一下会议纪要吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830045
+ },
+ {
+  "word": "Let's schedule a follow-up meeting for next week.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们安排下周的跟进会议吧。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's schedule a follow-up meeting for next week.",
+    "cn": "我们安排下周的跟进会议吧。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830046
+ },
+ {
+  "word": "I'll send a summary by email today.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我今天会发邮件总结。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'll send a summary by email today.",
+    "cn": "我今天会发邮件总结。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830047
+ },
+ {
+  "word": "Thanks everyone for your time and input.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "感谢大家的时间和意见。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Thanks everyone for your time and input.",
+    "cn": "感谢大家的时间和意见。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830048
+ },
+ {
+  "word": "That's all for today. Meeting adjourned.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "今天就到这里。会议结束。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "That's all for today. Meeting adjourned.",
+    "cn": "今天就到这里。会议结束。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830049
+ },
+ {
+  "word": "Before we close, any final thoughts?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "结束前，还有任何想法吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Before we close, any final thoughts?",
+    "cn": "结束前，还有任何想法吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830050
+ },
+ {
+  "word": "Can you elaborate on that point?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "你能详细说明那一点吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can you elaborate on that point?",
+    "cn": "你能详细说明那一点吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830051
+ },
+ {
+  "word": "Just to clarify, are we saying the same thing?",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "澄清一下，我们说的是同一件事吗？"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Just to clarify, are we saying the same thing?",
+    "cn": "澄清一下，我们说的是同一件事吗？"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "提问"
+  ],
+  "note": "提问 · ❓",
+  "id": 830052
+ },
+ {
+  "word": "That's a fair point.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "那是个合理的观点。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "That's a fair point.",
+    "cn": "那是个合理的观点。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830053
+ },
+ {
+  "word": "Let me put that in perspective with some numbers.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "让我用一些数据来说明。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let me put that in perspective with some numbers.",
+    "cn": "让我用一些数据来说明。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "发言"
+  ],
+  "note": "发言 · 🗣️",
+  "id": 830054
+ },
+ {
+  "word": "We need to prioritize this over other tasks.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们需要把它排在其它任务之前。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "We need to prioritize this over other tasks.",
+    "cn": "我们需要把它排在其它任务之前。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830055
+ },
+ {
+  "word": "This is a nice-to-have, not a must-have.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "这是锦上添花，不是必须的。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "This is a nice-to-have, not a must-have.",
+    "cn": "这是锦上添花，不是必须的。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "决策"
+  ],
+  "note": "决策 · ⚖️",
+  "id": 830056
+ },
+ {
+  "word": "Let's build some buffer into the timeline.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们在时间线里留些缓冲。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's build some buffer into the timeline.",
+    "cn": "我们在时间线里留些缓冲。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "汇报"
+  ],
+  "note": "汇报 · 📊",
+  "id": 830057
+ },
+ {
+  "word": "I'll loop in the backend team on this.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我会把后端团队拉进来一起处理。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'll loop in the backend team on this.",
+    "cn": "我会把后端团队拉进来一起处理。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830058
+ },
+ {
+  "word": "Let's sync again tomorrow to check progress.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "我们明天再同步一下进度。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Let's sync again tomorrow to check progress.",
+    "cn": "我们明天再同步一下进度。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830059
+ },
+ {
+  "word": "Please review the document before the next meeting.",
+  "phonetic0": "",
+  "phonetic1": "",
+  "trans": [
+   {
+    "pos": "",
+    "cn": "请在下次会议前看一下文档。"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Please review the document before the next meeting.",
+    "cn": "请在下次会议前看一下文档。"
+   }
+  ],
+  "phrases": [],
+  "synos": [],
+  "relWords": {
+   "root": "",
+   "rels": []
+  },
+  "etymology": [],
+  "langType": "en",
+  "tags": [
+   "会议英语",
+   "收尾"
+  ],
+  "note": "收尾 · ✅",
+  "id": 830060
+ }
+]
