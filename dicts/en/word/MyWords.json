@@ -1,0 +1,1246 @@
+[
+  {
+    "id": 27750,
+    "word": "protocol",
+    "phonetic0": "ˈprəʊtəkɒl",
+    "phonetic1": "ˈproʊtəkɑːl",
+    "synos": [
+      {
+        "cn": "协议；草案；礼仪",
+        "ws": [
+          "agreement",
+          "ceremony",
+          "understanding",
+          "treaty",
+          "accord"
+        ],
+        "pos": "n."
+      },
+      {
+        "cn": "拟定",
+        "ws": [
+          "study out"
+        ],
+        "pos": "vt."
+      },
+      {
+        "cn": "拟定",
+        "ws": [
+          "study out"
+        ],
+        "pos": "vi."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "词根词缀： re-回,向后 + -strain-束缚 → 紧紧拉回",
+        "t": "restrain:抑制，遏制；阻止，控制"
+      },
+      {
+        "d": "re-,向后，往回，-strain,拉，词源同 constrain,constrict.即拉回，引申词义限制，约束。",
+        "t": "restrain:限制，约束"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adj.",
+          "words": [
+            {
+              "c": "restrained",
+              "cn": "克制的，受限制的；拘谨的"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "restraint",
+              "cn": "抑制，克制；约束"
+            },
+            {
+              "c": "restrainer",
+              "cn": "[摄] 抑制剂（尤指摄影中用的溴化钾等）；限制器；控制者"
+            }
+          ]
+        },
+        {
+          "pos": "v.",
+          "words": [
+            {
+              "c": "restrained",
+              "cn": "抑制；约束（restrain的过去分词）"
+            }
+          ]
+        }
+      ],
+      "root": "restrain"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "礼仪，礼节；国际议定书，协议；条约草案，（协议或条约的）附件；（协定，公约）修正案（或增补）；（数据传递的）协议，规约；科学实验计划，医疗方案；（科学实验结果的）官方记录"
+      },
+      {
+        "pos": "v.",
+        "cn": "以协议形式发布；拟定"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "While SIP is a request-response protocol, there is not necessarily only one response to every one request.",
+        "cn": "虽然 SIP 是请求-响应协议，但每个请求不一定只有一个响应与之对应。"
+      },
+      {
+        "c": "Cerf has been working with NASA's Pasadena Jet Propulsion Laboratory—the people behind the recent Mars expedition—to design what he calls an \"interplanetary Internet protocol.\"",
+        "cn": "瑟夫一直在与美国宇航局的帕萨迪纳喷气推进实验室（最近火星探测的幕后人员）合作，设计他所说的“星际互联网协议”。"
+      },
+      {
+        "c": "The Kyoto Protocol, which set different duties for all countries to cut emissions, states that different countries should reduce their collective greenhouse emissions accordingly.",
+        "cn": "《京都议定书》为各国设定了不同的减排义务，规定各国应相应地减少各自的温室气体排放总量。"
+      }
+    ],
+    "phrases": [
+      {
+        "c": "communication protocol",
+        "cn": "[计]通信协议"
+      },
+      {
+        "c": "kyoto protocol",
+        "cn": "京都议定书"
+      },
+      {
+        "c": "network protocol",
+        "cn": "网络协议"
+      }
+    ]
+  },
+  {
+    "id": 9103,
+    "word": "delegate",
+    "phonetic0": "ˈdelɪɡət",
+    "phonetic1": "ˈdelɪɡət",
+    "synos": [
+      {
+        "cn": "代表",
+        "ws": [
+          "representation",
+          "deputy",
+          "behalf of",
+          "ambassador"
+        ],
+        "pos": "n."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "",
+        "t": "delegate:"
+      },
+      {
+        "d": "来自古法语delegat, 来自拉丁语delegatus.",
+        "t": "delegate:"
+      },
+      {
+        "d": "de-, 向下，离开。-leg, 法律，送出，词源同legal, legate. 即依法授权，委托。",
+        "t": "delegate:授权，委托"
+      },
+      {
+        "d": "词根词缀： de-离开 + -leg-代理 + -ate名词词尾",
+        "t": "delegate:(会议等的)代表"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adj.",
+          "words": [
+            {
+              "c": "delegating",
+              "cn": "授权的"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "delegation",
+              "cn": "代表团；授权；委托"
+            },
+            {
+              "c": "delegating",
+              "cn": "授权；委派；授权式"
+            },
+            {
+              "c": "delegacy",
+              "cn": "代表团；代表的地位；代表制度；代表的派遣"
+            }
+          ]
+        },
+        {
+          "pos": "v.",
+          "words": [
+            {
+              "c": "delegating",
+              "cn": "授权（delegate的ing形式）；选举"
+            }
+          ]
+        }
+      ],
+      "root": "delegate"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "代表；委员会成员"
+      },
+      {
+        "pos": "v.",
+        "cn": "授权，把……委托给；选派（某人做某事）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The Canadian delegate offered no reply.",
+        "cn": "那位加拿大代表没给答复。"
+      },
+      {
+        "c": "Some managers find it difficult to delegate.",
+        "cn": "有些经理认为难以做到知人善任。"
+      },
+      {
+        "c": "Horton's Achilles heel was that he could not delegate.",
+        "cn": "霍顿的致命弱点是他不肯放权。"
+      }
+    ],
+    "phrases": [
+      {
+        "c": "chief delegate",
+        "cn": "首席代表"
+      }
+    ]
+  },
+  {
+    "id": 6610,
+    "word": "closure",
+    "phonetic0": "ˈkləʊʒə(r)",
+    "phonetic1": "ˈkloʊʒər",
+    "synos": [
+      {
+        "cn": "关闭；终止，结束",
+        "ws": [
+          "completion",
+          "finish",
+          "termination"
+        ],
+        "pos": "n."
+      },
+      {
+        "cn": "使终止",
+        "ws": [
+          "drop",
+          "kill"
+        ],
+        "pos": "vt."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "来自close,关闭，-ure,名词后缀。",
+        "t": "closure:关闭"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adj.",
+          "words": [
+            {
+              "c": "closed",
+              "cn": "关着的；不公开的"
+            },
+            {
+              "c": "close",
+              "cn": "紧密的；亲密的；亲近的"
+            },
+            {
+              "c": "closer",
+              "cn": "靠近的"
+            },
+            {
+              "c": "closing",
+              "cn": "收盘的；结束的；结尾的"
+            }
+          ]
+        },
+        {
+          "pos": "adv.",
+          "words": [
+            {
+              "c": "close",
+              "cn": "紧密地"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "close",
+              "cn": "结束"
+            },
+            {
+              "c": "closer",
+              "cn": "[自] 闭合器；最后的节目"
+            },
+            {
+              "c": "closing",
+              "cn": "结尾辞"
+            },
+            {
+              "c": "closeness",
+              "cn": "亲密；接近；密闭；严密"
+            }
+          ]
+        },
+        {
+          "pos": "v.",
+          "words": [
+            {
+              "c": "closed",
+              "cn": "关；结束；接近（close的过去分词）"
+            },
+            {
+              "c": "closing",
+              "cn": "关闭（close的ing形式）"
+            }
+          ]
+        },
+        {
+          "pos": "vi.",
+          "words": [
+            {
+              "c": "close",
+              "cn": "关；结束；关闭"
+            }
+          ]
+        },
+        {
+          "pos": "vt.",
+          "words": [
+            {
+              "c": "close",
+              "cn": "关；结束；使靠近"
+            }
+          ]
+        }
+      ],
+      "root": "close"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "（永久的）关闭，倒闭；（尤指通路、边境的）封锁；（讨论、写作、活动或事件的）结尾；（事件或一段时间的）了结，解脱感；（立法院）辩论终止提付表决；认栽；闭锁物（如帽子、领带）；（夹克等）闭合方式"
+      },
+      {
+        "pos": "v.",
+        "cn": "（在立法会议上）终止（辩论，发言）；使终止"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The reasons for closure are multifarious.",
+        "cn": "关闭的原因多种多样。"
+      },
+      {
+        "c": "The factory has been earmarked for closure.",
+        "cn": "这家工厂已被指定关闭。"
+      },
+      {
+        "c": "The village school may face eventual closure.",
+        "cn": "这所乡村学校可能最终会面临关闭。"
+      }
+    ],
+    "phrases": [
+      {
+        "c": "crack closure",
+        "cn": "[化]裂纹闭合，裂缝闭合"
+      },
+      {
+        "c": "transitive closure",
+        "cn": "传递闭包"
+      },
+      {
+        "c": "closure error",
+        "cn": "闭合差；闭合误差"
+      }
+    ]
+  },
+  {
+    "id": 24730,
+    "word": "optional",
+    "phonetic0": "ˈɒpʃən(ə)l",
+    "phonetic1": "ˈɑːpʃən(ə)l",
+    "synos": [
+      {
+        "cn": "可选择的，随意的",
+        "ws": [
+          "selectable",
+          "hit-or-miss"
+        ],
+        "pos": "adj."
+      },
+      {
+        "cn": "选修科目",
+        "ws": [
+          "elective subjects"
+        ],
+        "pos": "n."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "",
+        "t": "organism:"
+      },
+      {
+        "d": "来自古希腊语ὄργανον(\"tool, instrument\"), 来自原始印欧语*werǵ-(\"work\").",
+        "t": "organism:"
+      },
+      {
+        "d": "来自organ,运行，器官，组织机构，-ism,主义，思想，机制。即有组织运行的机制，后引申词义生物，有机体。",
+        "t": "organism:生物，有机体"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adv.",
+          "words": [
+            {
+              "c": "optionally",
+              "cn": "随意地"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "option",
+              "cn": "[计] 选项；选择权；买卖的特权"
+            }
+          ]
+        },
+        {
+          "pos": "vi.",
+          "words": [
+            {
+              "c": "opt",
+              "cn": "选择"
+            }
+          ]
+        }
+      ],
+      "root": "opt"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "可选择的，选修的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Certain courses are compulsory, others are optional.",
+        "cn": "某些课程是必修的，其他是选修的。"
+      },
+      {
+        "c": "Optional extras include cooking classes at a top restaurant.",
+        "cn": "可选的额外之物包括一家高级餐馆的烹饪课程。"
+      },
+      {
+        "c": "The course consists of ten core modules and five optional modules.",
+        "cn": "这门课程包括十个必修单元和五个选修单元。"
+      }
+    ],
+    "phrases": [
+      {
+        "c": "optional course",
+        "cn": "选修课，选修课程"
+      },
+      {
+        "c": "optional parameter",
+        "cn": "任选参数，可选参数"
+      },
+      {
+        "c": "optional exercise",
+        "cn": "自选动作"
+      }
+    ]
+  },
+  {
+    "id": 14585,
+    "word": "generic",
+    "phonetic0": "dʒəˈnerɪk",
+    "phonetic1": "dʒəˈnerɪk",
+    "synos": [
+      {
+        "cn": "类的；一般的；属的；非商标的",
+        "ws": [
+          "common",
+          "prevailing"
+        ],
+        "pos": "adj."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "",
+        "t": "generic:"
+      },
+      {
+        "d": "来自中世纪法语générique, 来自拉丁语genus(\"genus, kind\")",
+        "t": "generic:"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adj.",
+          "words": [
+            {
+              "c": "generalized",
+              "cn": "广义的，普遍的；无显著特点的"
+            }
+          ]
+        },
+        {
+          "pos": "adv.",
+          "words": [
+            {
+              "c": "generally",
+              "cn": "通常；普遍地，一般地"
+            },
+            {
+              "c": "generically",
+              "cn": "一般地；属类地"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "generalization",
+              "cn": "概括；普遍化；一般化"
+            }
+          ]
+        },
+        {
+          "pos": "v.",
+          "words": [
+            {
+              "c": "generalized",
+              "cn": "推广（generalize的过去分词）；对…进行概括；使…一般化"
+            }
+          ]
+        },
+        {
+          "pos": "vi.",
+          "words": [
+            {
+              "c": "generalize",
+              "cn": "形成概念"
+            }
+          ]
+        },
+        {
+          "pos": "vt.",
+          "words": [
+            {
+              "c": "generalize",
+              "cn": "概括；推广；使...一般化"
+            }
+          ]
+        }
+      ],
+      "root": "generic"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "一般的，通用的；（货物，尤指药品）没有牌子的，无商标的；属的，类的；（生）属的，类的"
+      },
+      {
+        "pos": "n.",
+        "cn": "无商标消费品，不受商标注册保护的消费品"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The index at the back of the book lists both brand and generic names.",
+        "cn": "书末尾的索引把商标名和通用名都列了出来。"
+      },
+      {
+        "c": "Parmesan is a generic term used to describe a family of hard Italian cheeses.",
+        "cn": "巴尔马干酪是一个用来描述一类坚硬的意大利奶酪的通用名称。"
+      },
+      {
+        "c": "Doctors sometimes prescribe cheaper generic drugs instead of more expensive brand names.",
+        "cn": "医生有时开比较便宜的非注册商标的药品，而不开比较昂贵的品牌药。"
+      }
+    ],
+    "phrases": [
+      {
+        "c": "generic term",
+        "cn": "通用术语；地理通名"
+      },
+      {
+        "c": "generic type",
+        "cn": "类属型"
+      },
+      {
+        "c": "generic name",
+        "cn": "属名；总名称；通用名称"
+      }
+    ]
+  },
+  {
+    "id": 26050,
+    "word": "persistent",
+    "phonetic0": "pəˈsɪstənt",
+    "phonetic1": "pərˈsɪstənt",
+    "synos": [
+      {
+        "cn": "固执的，坚持的；持久稳固的",
+        "ws": [
+          "fixed",
+          "consistent",
+          "set"
+        ],
+        "pos": "adj."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "词根词缀： per-贯穿 + -sist-站 + -ent形容词词尾,行为的倾向",
+        "t": "persistent:坚持不懈的"
+      },
+      {
+        "d": "来自persist,坚持。",
+        "t": "persistent:坚持的，执着的"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adv.",
+          "words": [
+            {
+              "c": "persistently",
+              "cn": "坚持地；固执地"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "perseverance",
+              "cn": "坚持不懈；不屈不挠"
+            },
+            {
+              "c": "persistence",
+              "cn": "持续；固执；存留"
+            }
+          ]
+        },
+        {
+          "pos": "vi.",
+          "words": [
+            {
+              "c": "persist",
+              "cn": "存留，坚持；持续，固执"
+            },
+            {
+              "c": "persevere",
+              "cn": "坚持；不屈不挠；固执己见（在辩论中）"
+            },
+            {
+              "c": "perseverate",
+              "cn": "患持续言语症；表现固执"
+            }
+          ]
+        },
+        {
+          "pos": "vt.",
+          "words": [
+            {
+              "c": "persist",
+              "cn": "坚持说，反复说"
+            }
+          ]
+        }
+      ],
+      "root": "persist"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "执意的，坚持不懈的；持续的，反复出现的；（化学品，放射性）作用持久的，挥发慢的；（动植物某部位，如角、叶等）宿存的，不落的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I had a persistent cough for over a month.",
+        "cn": "我持续咳嗽已经一个多月了。"
+      },
+      {
+        "c": "Three children were removed from the school for persistent bad behaviour.",
+        "cn": "三个孩子因持续行为不检被学校开除。"
+      },
+      {
+        "c": "Despite persistent rain showers, the lawn and pavilion were packed with fans.",
+        "cn": "尽管有持续阵雨，草坪上和亭子里还是挤满了仰慕者。"
+      }
+    ],
+    "phrases": [
+      {
+        "c": "persistent organic pollutants",
+        "cn": "持久性有机污染物"
+      },
+      {
+        "c": "persistent data",
+        "cn": "不变数据；持久性数据"
+      },
+      {
+        "c": "persistent infection",
+        "cn": "持续感染；持续性感染"
+      }
+    ]
+  },
+  {
+    "id": 35385,
+    "word": "thread",
+    "phonetic0": "θred",
+    "phonetic1": "θred",
+    "synos": [
+      {
+        "cn": "[纺]线；[机]螺纹；思路；衣服；线状物；玻璃纤维；路线",
+        "ws": [
+          "string",
+          "clothes",
+          "array",
+          "line",
+          "route"
+        ],
+        "pos": "n."
+      },
+      {
+        "cn": "穿过；穿线于；使交织",
+        "ws": [
+          "move through",
+          "go across"
+        ],
+        "pos": "vt."
+      },
+      {
+        "cn": "通过；穿透过",
+        "ws": [
+          "get through sth",
+          "get across"
+        ],
+        "pos": "vi."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "来自古英语 thraed,线，绳索，来自 Proto-Germanic*threduz,纺线，编线，来自 PIE*tere,弯， 转，编织，词源同 turn,throw.引申词义线索，脉络等。",
+        "t": "thread:线，线索，脉络"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adj.",
+          "words": [
+            {
+              "c": "threaded",
+              "cn": "有线状图案装饰的"
+            },
+            {
+              "c": "threadlike",
+              "cn": "丝状的；细长的"
+            },
+            {
+              "c": "thready",
+              "cn": "线的；粘丝状的；纤维构成的；纤细的"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "threader",
+              "cn": "螺丝车床；穿线器"
+            }
+          ]
+        },
+        {
+          "pos": "v.",
+          "words": [
+            {
+              "c": "threaded",
+              "cn": "穿过；穿线于（thread的过去分词）"
+            }
+          ]
+        }
+      ],
+      "root": "thread"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "线；细线，线状物；思路，贯穿的主线；（互联网留言板上的）同主题帖子，系列相关帖子；少量，较低水平；螺纹；<英，旧> 衣服；（计算机）线程，调度单位"
+      },
+      {
+        "pos": "v.",
+        "cn": "穿线于，使穿过；将（珠子等）穿起来；装好（胶卷或录音带）；穿行，曲折穿过；使夹杂（线状物）；用手指梳理（尤指头发）；刻螺纹于（孔、螺丝等）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "He took a needle and thread and sewed it up.",
+        "cn": "他取来一根针和线并把它缝起来。"
+      },
+      {
+        "c": "A common thread runs through these discussions.",
+        "cn": "这些讨论都贯穿着一条共同的主线。"
+      },
+      {
+        "c": "The blue fabric was interwoven with red and gold thread.",
+        "cn": "蓝布中交织着红色和金色的线。"
+      }
+    ],
+    "phrases": []
+  },
+  {
+    "id": 631,
+    "word": "cache",
+    "phonetic0": "",
+    "phonetic1": "",
+    "synos": [],
+    "etymology": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": ""
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "高速缓存"
+      },
+      {
+        "pos": "vi.",
+        "cn": "躲藏"
+      },
+      {
+        "pos": "vt.",
+        "cn": "隐藏；窖藏"
+      },
+      {
+        "pos": "n.",
+        "cn": "电脑高速缓冲存储器；贮存物；隐藏处"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 3807,
+    "word": "benchmark",
+    "phonetic0": "ˈbentʃmɑːk",
+    "phonetic1": "ˈbentʃmɑːrk",
+    "synos": [
+      {
+        "cn": "[计]基准；标准检查程序",
+        "ws": [
+          "norm"
+        ],
+        "pos": "n."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "bench, 堤岸。mark, 记号。",
+        "t": "benchmark:基准"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": ""
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "基准；（监测计算机性能的）基准（问题）标准检查程序；（测量高度的）水准点，基准点"
+      },
+      {
+        "pos": "v.",
+        "cn": "（根据某种标准）评估，衡量；基准问题检测结果为"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tests at the age of seven provide a benchmark against which the child's progress at school can be measured.",
+        "cn": "七岁时进行的测试为孩子在学校中的学习发展提供了一个测量基准。"
+      },
+      {
+        "c": "Inside the kit are the benchmark facilities for loading the database and driving the benchmark.",
+        "cn": "这个工具包中有用于加载数据库和驱动基准测试程序的一些基准工具。"
+      },
+      {
+        "c": "The economic downturn is drying up demand for oil and natural gas, dropping the benchmark price for a barrel of oil to below $50.",
+        "cn": "经济低迷正在抑制市场对石油和天然气的需求，导致基准原油价格跌破每桶50美元。"
+      }
+    ],
+    "phrases": []
+  },
+  {
+    "id": 7157,
+    "word": "compile",
+    "phonetic0": "kəmˈpaɪl",
+    "phonetic1": "kəmˈpaɪl",
+    "synos": [
+      {
+        "cn": "编译；编制；编辑；[图情]汇编",
+        "ws": [
+          "to edit",
+          "copy-edit"
+        ],
+        "pos": "vt."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "com-, 强调。-pil，堆积，词源同pile, pellet.",
+        "t": "compile:汇编"
+      },
+      {
+        "d": "词根词缀： com-共同 + pil堆积 + -e",
+        "t": "compile:编辑，汇编"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "compilation",
+              "cn": "编辑"
+            },
+            {
+              "c": "compiler",
+              "cn": "编译器；[计] 编译程序；编辑者，汇编者"
+            },
+            {
+              "c": "compiling",
+              "cn": "[计] 编译"
+            }
+          ]
+        },
+        {
+          "pos": "v.",
+          "words": [
+            {
+              "c": "compiling",
+              "cn": "编辑；收集（compile的ing形式）"
+            }
+          ]
+        }
+      ],
+      "root": "compile"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "汇编，编纂；编译（电脑程式）；收集，搜集（信息，资料）；累积（得分）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The book took 10 years to compile.",
+        "cn": "这本书花了10年编写。"
+      },
+      {
+        "c": "We are trying to compile a list of suitable people for the job.",
+        "cn": "我们在努力编制一份适合做这项工作的人员名单。"
+      },
+      {
+        "c": "They also compile flight reports.",
+        "cn": "他们还编写飞行报告。"
+      }
+    ],
+    "phrases": [
+      {
+        "c": "compile time",
+        "cn": "编译时间"
+      }
+    ]
+  },
+  {
+    "id": 2052,
+    "word": "runtime",
+    "phonetic0": "rʌn'taɪm",
+    "phonetic1": "",
+    "synos": [],
+    "etymology": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": ""
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "[计] 运行时间"
+      },
+      {
+        "pos": "n.",
+        "cn": "运行时间"
+      }
+    ],
+    "sentences": [],
+    "phrases": []
+  },
+  {
+    "id": 18466,
+    "word": "inheritance",
+    "phonetic0": "ɪnˈherɪtəns",
+    "phonetic1": "ɪnˈherɪtəns",
+    "synos": [
+      {
+        "cn": "[法]继承；[遗]遗传；遗产",
+        "ws": [
+          "heritage",
+          "legacy"
+        ],
+        "pos": "n."
+      }
+    ],
+    "etymology": [
+      {
+        "d": "来自inherit,继承。",
+        "t": "inheritance:继承，遗产"
+      }
+    ],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "adj.",
+          "words": [
+            {
+              "c": "inherent",
+              "cn": "固有的；内在的；与生俱来的，遗传的"
+            },
+            {
+              "c": "inherited",
+              "cn": "遗传的；继承权的；通过继承得到的"
+            },
+            {
+              "c": "inheritable",
+              "cn": "可继承的；会遗传的"
+            }
+          ]
+        },
+        {
+          "pos": "n.",
+          "words": [
+            {
+              "c": "inheritor",
+              "cn": "继承人；后继者"
+            },
+            {
+              "c": "inheritress",
+              "cn": "女继承人"
+            },
+            {
+              "c": "inheritrix",
+              "cn": "女继承人（等于inheritress）"
+            }
+          ]
+        },
+        {
+          "pos": "v.",
+          "words": [
+            {
+              "c": "inherited",
+              "cn": "继承；经遗传而得（inherit的过去分词）"
+            }
+          ]
+        },
+        {
+          "pos": "vi.",
+          "words": [
+            {
+              "c": "inherit",
+              "cn": "成为继承人"
+            }
+          ]
+        },
+        {
+          "pos": "vt.",
+          "words": [
+            {
+              "c": "inherit",
+              "cn": "继承；遗传而得"
+            }
+          ]
+        }
+      ],
+      "root": "inherit"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "继承物，遗产；遗传特征"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "She spent all her inheritance in a year.",
+        "cn": "她在一年之内用完了所有继承的遗产。"
+      },
+      {
+        "c": "She feared losing her inheritance to her stepmother.",
+        "cn": "她担心她的遗产会落到继母的手里。"
+      },
+      {
+        "c": "Eye colour shows more than your genetic inheritance.",
+        "cn": "眼睛的颜色显示的不只是你基因的遗传特征。"
+      }
+    ],
+    "phrases": []
+  },
+  {
+    "id": 11445,
+    "word": "encapsulation",
+    "phonetic0": "ɪnˌkæpsjuˈleɪʃ(ə)n",
+    "phonetic1": "ɪnˌkæpsjuˈleɪʃ(ə)n",
+    "synos": [
+      {
+        "cn": "[电子]封装；包装",
+        "ws": [
+          "capsulation",
+          "casing"
+        ],
+        "pos": "n."
+      }
+    ],
+    "etymology": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [
+        {
+          "pos": "vi.",
+          "words": [
+            {
+              "c": "encapsulate",
+              "cn": "形成胶囊"
+            }
+          ]
+        },
+        {
+          "pos": "vt.",
+          "words": [
+            {
+              "c": "encapsulate",
+              "cn": "压缩；将…装入胶囊；将…封进内部"
+            }
+          ]
+        }
+      ],
+      "root": "encapsulate"
+    },
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "包装"
+      },
+      {
+        "pos": "n.",
+        "cn": "封装；包装"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "\"Encapsulation protects cells from getting killed by the immune system and would contain teratoma cells,\" says Weir.",
+        "cn": "“封装能保护细胞免遭免疫系统攻击，并且会含有畸胎瘤细胞。” Weir 说。"
+      },
+      {
+        "c": "First, there is encapsulation.",
+        "cn": "首先是封装。"
+      },
+      {
+        "c": "Does it have good encapsulation?",
+        "cn": "是否有好的封装？"
+      }
+    ],
+    "phrases": []
+  }
+]

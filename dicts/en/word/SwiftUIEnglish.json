@@ -1,0 +1,10785 @@
+[
+  {
+    "id": 900000,
+    "word": "action",
+    "phonetic0": "ˈækʃn",
+    "phonetic1": "ˈækʃn",
+    "synos": [
+      {
+        "cn": "动作",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "动作"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The button has an action.",
+        "cn": "按钮有一个动作。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "action"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day19,Day34,Day59"
+  },
+  {
+    "id": 900001,
+    "word": "active",
+    "phonetic0": "ˈæktɪv",
+    "phonetic1": "ˈæktɪv",
+    "synos": [
+      {
+        "cn": "激活的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "激活的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The field is active.",
+        "cn": "输入框处于激活状态。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "active"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day61"
+  },
+  {
+    "id": 900002,
+    "word": "adapt",
+    "phonetic0": "əˈdæpt",
+    "phonetic1": "əˈdæpt",
+    "synos": [
+      {
+        "cn": "适配",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "适配"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Adapt to dark mode.",
+        "cn": "适配暗黑模式。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "adapt"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day45,Day71"
+  },
+  {
+    "id": 900003,
+    "word": "add",
+    "phonetic0": "æd",
+    "phonetic1": "æd",
+    "synos": [
+      {
+        "cn": "添加；增加",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "添加；增加"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a text view.",
+        "cn": "添加一个文本视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "add"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day3"
+  },
+  {
+    "id": 900004,
+    "word": "alert",
+    "phonetic0": "əˈlɜːrt",
+    "phonetic1": "əˈlɜːrt",
+    "synos": [
+      {
+        "cn": "警报；提醒",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "警报；提醒"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show an alert.",
+        "cn": "显示一个提醒。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "alert"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day33"
+  },
+  {
+    "id": 900005,
+    "word": "align",
+    "phonetic0": "əˈlaɪn",
+    "phonetic1": "əˈlaɪn",
+    "synos": [
+      {
+        "cn": "对齐",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "对齐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Align the cells.",
+        "cn": "对齐单元格。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "align"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day74"
+  },
+  {
+    "id": 900006,
+    "word": "alignment",
+    "phonetic0": "əˈlaɪnmənt",
+    "phonetic1": "əˈlaɪnmənt",
+    "synos": [
+      {
+        "cn": "对齐",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "对齐"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Change the alignment.",
+        "cn": "改变对齐方式。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "alignment"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day9"
+  },
+  {
+    "id": 900007,
+    "word": "angular",
+    "phonetic0": "ˈæŋɡjələr",
+    "phonetic1": "ˈæŋɡjələr",
+    "synos": [
+      {
+        "cn": "角度的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "角度的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "An angular gradient rotates around a point.",
+        "cn": "角度渐变绕一点旋转。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "angular"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day6"
+  },
+  {
+    "id": 900008,
+    "word": "animate",
+    "phonetic0": "ˈænɪmeɪt",
+    "phonetic1": "ˈænɪmeɪt",
+    "synos": [
+      {
+        "cn": "制作动画",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "制作动画"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Animate the change.",
+        "cn": "让变化有动画。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "animate"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day26"
+  },
+  {
+    "id": 900009,
+    "word": "animation",
+    "phonetic0": "ˌænɪˈmeɪʃn",
+    "phonetic1": "ˌænɪˈmeɪʃn",
+    "synos": [
+      {
+        "cn": "动画",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "动画"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a simple animation.",
+        "cn": "添加一个简单动画。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "animation"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day26"
+  },
+  {
+    "id": 900010,
+    "word": "appear",
+    "phonetic0": "əˈpɪr",
+    "phonetic1": "əˈpɪr",
+    "synos": [
+      {
+        "cn": "出现",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "出现"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The view appears.",
+        "cn": "视图出现。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "appear"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day28,Day47"
+  },
+  {
+    "id": 900011,
+    "word": "appearance",
+    "phonetic0": "əˈpɪrəns",
+    "phonetic1": "əˈpɪrəns",
+    "synos": [
+      {
+        "cn": "外观",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "外观"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Change the appearance.",
+        "cn": "改变外观。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "appearance"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day45"
+  },
+  {
+    "id": 900012,
+    "word": "application",
+    "phonetic0": "ˌæplɪˈkeɪʃn",
+    "phonetic1": "ˌæplɪˈkeɪʃn",
+    "synos": [
+      {
+        "cn": "应用程序",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "应用程序"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Build a SwiftUI application.",
+        "cn": "构建一个 SwiftUI 应用。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "application"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day8"
+  },
+  {
+    "id": 900013,
+    "word": "area",
+    "phonetic0": "ˈeriə",
+    "phonetic1": "ˈeriə",
+    "synos": [
+      {
+        "cn": "区域",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "区域"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The safe area avoids the notch.",
+        "cn": "安全区域避开刘海。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "area"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day18"
+  },
+  {
+    "id": 900014,
+    "word": "arrange",
+    "phonetic0": "əˈreɪndʒ",
+    "phonetic1": "əˈreɪndʒ",
+    "synos": [
+      {
+        "cn": "排列",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "排列"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Arrange the views in a row.",
+        "cn": "把视图排成一行。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "arrange"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day11"
+  },
+  {
+    "id": 900015,
+    "word": "arrow",
+    "phonetic0": "ˈæroʊ",
+    "phonetic1": "ˈæroʊ",
+    "synos": [
+      {
+        "cn": "箭头",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "箭头"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Point the arrow.",
+        "cn": "指向箭头。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "arrow"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day70"
+  },
+  {
+    "id": 900016,
+    "word": "asset",
+    "phonetic0": "ˈæset",
+    "phonetic1": "ˈæset",
+    "synos": [
+      {
+        "cn": "资源",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "资源"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add the picture to assets.",
+        "cn": "把图片加到资源里。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "asset"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day8"
+  },
+  {
+    "id": 900017,
+    "word": "async",
+    "phonetic0": "əˈsɪŋk",
+    "phonetic1": "əˈsɪŋk",
+    "synos": [
+      {
+        "cn": "异步的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "异步的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Load an async image.",
+        "cn": "加载异步图片。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "async"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day55"
+  },
+  {
+    "id": 900018,
+    "word": "attach",
+    "phonetic0": "əˈtætʃ",
+    "phonetic1": "əˈtætʃ",
+    "synos": [
+      {
+        "cn": "附加",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "附加"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Attach it to a view.",
+        "cn": "把它附加到视图上。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "attach"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day70"
+  },
+  {
+    "id": 900019,
+    "word": "available",
+    "phonetic0": "əˈveɪləbl",
+    "phonetic1": "əˈveɪləbl",
+    "synos": [
+      {
+        "cn": "可用的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "可用的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use the available space.",
+        "cn": "使用可用空间。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "available"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day72"
+  },
+  {
+    "id": 900020,
+    "word": "background",
+    "phonetic0": "ˈbækɡraʊnd",
+    "phonetic1": "ˈbækɡraʊnd",
+    "synos": [
+      {
+        "cn": "背景",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "背景"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set a blue background.",
+        "cn": "设置蓝色背景。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "background"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day10"
+  },
+  {
+    "id": 900021,
+    "word": "badge",
+    "phonetic0": "bædʒ",
+    "phonetic1": "bædʒ",
+    "synos": [
+      {
+        "cn": "徽标；标记",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "徽标；标记"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a badge.",
+        "cn": "添加徽标。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "badge"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day60"
+  },
+  {
+    "id": 900022,
+    "word": "bar",
+    "phonetic0": "bɑːr",
+    "phonetic1": "bɑːr",
+    "synos": [
+      {
+        "cn": "栏",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "栏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A tab bar.",
+        "cn": "一个标签栏。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "bar"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day44"
+  },
+  {
+    "id": 900023,
+    "word": "bind",
+    "phonetic0": "baɪnd",
+    "phonetic1": "baɪnd",
+    "synos": [
+      {
+        "cn": "绑定",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "绑定"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bind the state to the view.",
+        "cn": "把状态绑定到视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "bind"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day20"
+  },
+  {
+    "id": 900024,
+    "word": "binding",
+    "phonetic0": "ˈbaɪndɪŋ",
+    "phonetic1": "ˈbaɪndɪŋ",
+    "synos": [
+      {
+        "cn": "绑定",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "绑定"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use Binding for two-way access.",
+        "cn": "用 Binding 实现双向访问。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "binding"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day23"
+  },
+  {
+    "id": 900025,
+    "word": "blur",
+    "phonetic0": "blɜːr",
+    "phonetic1": "blɜːr",
+    "synos": [
+      {
+        "cn": "模糊",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "模糊"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apply a blur effect.",
+        "cn": "应用模糊效果。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "blur"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day10,Day56"
+  },
+  {
+    "id": 900026,
+    "word": "bootcamp",
+    "phonetic0": "ˈbuːtkæmp",
+    "phonetic1": "ˈbuːtkæmp",
+    "synos": [
+      {
+        "cn": "训练营；集训",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "训练营；集训"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "This SwiftUI bootcamp has 77 lessons.",
+        "cn": "这个 SwiftUI 训练营有 77 节课。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "bootcamp"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day1"
+  },
+  {
+    "id": 900027,
+    "word": "border",
+    "phonetic0": "ˈbɔːrdər",
+    "phonetic1": "ˈbɔːrdər",
+    "synos": [
+      {
+        "cn": "边框",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "边框"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a border.",
+        "cn": "添加边框。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "border"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day58"
+  },
+  {
+    "id": 900028,
+    "word": "borderless",
+    "phonetic0": "ˈbɔːrdləs",
+    "phonetic1": "ˈbɔːrdləs",
+    "synos": [
+      {
+        "cn": "无边框的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "无边框的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A borderless button.",
+        "cn": "一个无边框按钮。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "borderless"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day58"
+  },
+  {
+    "id": 900029,
+    "word": "branch",
+    "phonetic0": "bræntʃ",
+    "phonetic1": "bræntʃ",
+    "synos": [
+      {
+        "cn": "分支",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "分支"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Each branch is a case.",
+        "cn": "每个分支是一种情况。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "branch"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day24"
+  },
+  {
+    "id": 900030,
+    "word": "button",
+    "phonetic0": "ˈbʌtn",
+    "phonetic1": "ˈbʌtn",
+    "synos": [
+      {
+        "cn": "按钮",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "按钮"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a button.",
+        "cn": "添加一个按钮。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "button"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day19,Day69"
+  },
+  {
+    "id": 900031,
+    "word": "cache",
+    "phonetic0": "kæʃ",
+    "phonetic1": "kæʃ",
+    "synos": [
+      {
+        "cn": "缓存",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "缓存"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Cache the image.",
+        "cn": "缓存图片。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "cache"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day55"
+  },
+  {
+    "id": 900032,
+    "word": "calendar",
+    "phonetic0": "ˈkælɪndər",
+    "phonetic1": "ˈkælɪndər",
+    "synos": [
+      {
+        "cn": "日历",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "日历"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show the calendar.",
+        "cn": "显示日历。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "calendar"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day41"
+  },
+  {
+    "id": 900033,
+    "word": "case",
+    "phonetic0": "keɪs",
+    "phonetic1": "keɪs",
+    "synos": [
+      {
+        "cn": "情形；案例",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "情形；案例"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Handle each case.",
+        "cn": "处理每种情况。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "case"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day14"
+  },
+  {
+    "id": 900034,
+    "word": "cell",
+    "phonetic0": "sel",
+    "phonetic1": "sel",
+    "synos": [
+      {
+        "cn": "单元格",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "单元格"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Each cell holds a view.",
+        "cn": "每个单元格放一个视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "cell"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day74"
+  },
+  {
+    "id": 900035,
+    "word": "center",
+    "phonetic0": "ˈsentər",
+    "phonetic1": "ˈsentər",
+    "synos": [
+      {
+        "cn": "中心",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "中心"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Align it to the center.",
+        "cn": "把它居中对齐。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "center"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day9"
+  },
+  {
+    "id": 900036,
+    "word": "choose",
+    "phonetic0": "tʃuːz",
+    "phonetic1": "tʃuːz",
+    "synos": [
+      {
+        "cn": "选择",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "选择"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Choose your favorite color.",
+        "cn": "选择你喜欢的颜色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "choose"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day40,Day72"
+  },
+  {
+    "id": 900037,
+    "word": "circle",
+    "phonetic0": "ˈsɜːkl",
+    "phonetic1": "ˈsɜːkl",
+    "synos": [
+      {
+        "cn": "圆形",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "圆形"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Draw a red circle.",
+        "cn": "画一个红色圆形。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "circle"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day4"
+  },
+  {
+    "id": 900038,
+    "word": "clean",
+    "phonetic0": "kliːn",
+    "phonetic1": "kliːn",
+    "synos": [
+      {
+        "cn": "整洁的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "整洁的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Keep the code clean.",
+        "cn": "保持代码整洁。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "clean"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day22"
+  },
+  {
+    "id": 900039,
+    "word": "color",
+    "phonetic0": "ˈkʌlər",
+    "phonetic1": "ˈkʌlər",
+    "synos": [
+      {
+        "cn": "颜色",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "颜色"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Choose a bright color.",
+        "cn": "选一个明亮的颜色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "color"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day5"
+  },
+  {
+    "id": 900040,
+    "word": "column",
+    "phonetic0": "ˈkɑːləm",
+    "phonetic1": "ˈkɑːləm",
+    "synos": [
+      {
+        "cn": "列",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "列"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The grid has three columns.",
+        "cn": "网格有三列。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "column"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day17,Day73"
+  },
+  {
+    "id": 900041,
+    "word": "combine",
+    "phonetic0": "kəmˈbaɪn",
+    "phonetic1": "kəmˈbaɪn",
+    "synos": [
+      {
+        "cn": "组合",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "组合"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Combine the effects.",
+        "cn": "组合这些效果。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "combine"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day30,Day67,Day76"
+  },
+  {
+    "id": 900042,
+    "word": "comment",
+    "phonetic0": "ˈkɑːment",
+    "phonetic1": "ˈkɑːment",
+    "synos": [
+      {
+        "cn": "注释",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "注释"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a comment.",
+        "cn": "添加注释。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "comment"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day46"
+  },
+  {
+    "id": 900043,
+    "word": "compact",
+    "phonetic0": "kəmˈpækt",
+    "phonetic1": "kəmˈpækt",
+    "synos": [
+      {
+        "cn": "紧凑的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "紧凑的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A compact layout.",
+        "cn": "紧凑的布局。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "compact"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day76"
+  },
+  {
+    "id": 900044,
+    "word": "concise",
+    "phonetic0": "kənˈsaɪs",
+    "phonetic1": "kənˈsaɪs",
+    "synos": [
+      {
+        "cn": "简洁的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "简洁的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is a concise way.",
+        "cn": "这是一种简洁的写法。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "concise"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day25"
+  },
+  {
+    "id": 900045,
+    "word": "condition",
+    "phonetic0": "kənˈdɪʃn",
+    "phonetic1": "kənˈdɪʃn",
+    "synos": [
+      {
+        "cn": "条件",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "条件"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The condition is true.",
+        "cn": "条件为真。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "condition"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day25"
+  },
+  {
+    "id": 900046,
+    "word": "conditional",
+    "phonetic0": "kənˈdɪʃənl",
+    "phonetic1": "kənˈdɪʃənl",
+    "synos": [
+      {
+        "cn": "条件的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "条件的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A conditional statement.",
+        "cn": "一条条件语句。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "conditional"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day24"
+  },
+  {
+    "id": 900047,
+    "word": "confirm",
+    "phonetic0": "kənˈfɜːrm",
+    "phonetic1": "kənˈfɜːrm",
+    "synos": [
+      {
+        "cn": "确认",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "确认"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Confirm the action.",
+        "cn": "确认这个操作。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "confirm"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day33,Day34"
+  },
+  {
+    "id": 900048,
+    "word": "constraint",
+    "phonetic0": "kənˈstreɪnt",
+    "phonetic1": "kənˈstreɪnt",
+    "synos": [
+      {
+        "cn": "约束",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "约束"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Respect the constraints.",
+        "cn": "遵循约束。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "constraint"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day72"
+  },
+  {
+    "id": 900049,
+    "word": "container",
+    "phonetic0": "kənˈteɪnər",
+    "phonetic1": "kənˈteɪnər",
+    "synos": [
+      {
+        "cn": "容器",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "容器"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A container view.",
+        "cn": "一个容器视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "container"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day67"
+  },
+  {
+    "id": 900050,
+    "word": "content",
+    "phonetic0": "ˈkɑːntent",
+    "phonetic1": "ˈkɑːntent",
+    "synos": [
+      {
+        "cn": "内容",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "内容"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The content is long.",
+        "cn": "内容很长。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "content"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day16,Day37,Day75"
+  },
+  {
+    "id": 900051,
+    "word": "context",
+    "phonetic0": "ˈkɑːntekst",
+    "phonetic1": "ˈkɑːntekst",
+    "synos": [
+      {
+        "cn": "上下文",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "上下文"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A context menu.",
+        "cn": "一个上下文菜单。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "context"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day35"
+  },
+  {
+    "id": 900052,
+    "word": "control",
+    "phonetic0": "kənˈtroʊl",
+    "phonetic1": "kənˈtroʊl",
+    "synos": [
+      {
+        "cn": "控件",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "控件"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Resize the control.",
+        "cn": "调整控件大小。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "control"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day58,Day76"
+  },
+  {
+    "id": 900053,
+    "word": "copy",
+    "phonetic0": "ˈkɑːpi",
+    "phonetic1": "ˈkɑːpi",
+    "synos": [
+      {
+        "cn": "复制",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "复制"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Copy the text.",
+        "cn": "复制文本。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "copy"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day57"
+  },
+  {
+    "id": 900054,
+    "word": "corner",
+    "phonetic0": "ˈkɔːrnər",
+    "phonetic1": "ˈkɔːrnər",
+    "synos": [
+      {
+        "cn": "角；拐角",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "角；拐角"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Round the corners.",
+        "cn": "把角变圆。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "corner"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day4"
+  },
+  {
+    "id": 900055,
+    "word": "count",
+    "phonetic0": "kaʊnt",
+    "phonetic1": "kaʊnt",
+    "synos": [
+      {
+        "cn": "计数",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "计数"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The badge shows a count.",
+        "cn": "徽标显示计数。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "count"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day60"
+  },
+  {
+    "id": 900056,
+    "word": "cover",
+    "phonetic0": "ˈkʌvər",
+    "phonetic1": "ˈkʌvər",
+    "synos": [
+      {
+        "cn": "覆盖层",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "覆盖层"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The cover fills the screen.",
+        "cn": "覆盖层铺满屏幕。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "cover"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day29"
+  },
+  {
+    "id": 900057,
+    "word": "create",
+    "phonetic0": "kriˈeɪt",
+    "phonetic1": "kriˈeɪt",
+    "synos": [
+      {
+        "cn": "创建；创造",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "创建；创造"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a circle shape.",
+        "cn": "创建一个圆形。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "create"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day4"
+  },
+  {
+    "id": 900058,
+    "word": "curve",
+    "phonetic0": "kɜːrv",
+    "phonetic1": "kɜːrv",
+    "synos": [
+      {
+        "cn": "曲线",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "曲线"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use an ease-in curve.",
+        "cn": "使用缓入曲线。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "curve"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day27"
+  },
+  {
+    "id": 900059,
+    "word": "custom",
+    "phonetic0": "ˈkʌstəm",
+    "phonetic1": "ˈkʌstəm",
+    "synos": [
+      {
+        "cn": "自定义的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "自定义的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a custom color.",
+        "cn": "创建自定义颜色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "custom"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day5,Day50,Day59"
+  },
+  {
+    "id": 900060,
+    "word": "customize",
+    "phonetic0": "ˈkʌstəmaɪz",
+    "phonetic1": "ˈkʌstəmaɪz",
+    "synos": [
+      {
+        "cn": "自定义",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "自定义"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Customize the button.",
+        "cn": "自定义按钮。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "customize"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day62"
+  },
+  {
+    "id": 900061,
+    "word": "dark",
+    "phonetic0": "dɑːrk",
+    "phonetic1": "dɑːrk",
+    "synos": [
+      {
+        "cn": "暗的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "暗的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dark mode.",
+        "cn": "暗黑模式。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "dark"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day45"
+  },
+  {
+    "id": 900062,
+    "word": "date",
+    "phonetic0": "deɪt",
+    "phonetic1": "deɪt",
+    "synos": [
+      {
+        "cn": "日期",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "日期"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Select a date.",
+        "cn": "选择一个日期。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "date"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day41"
+  },
+  {
+    "id": 900063,
+    "word": "decrement",
+    "phonetic0": "dɪˈkrɛmənt",
+    "phonetic1": "dɪˈkrɛmənt",
+    "synos": [
+      {
+        "cn": "减少",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "减少"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Decrement the value.",
+        "cn": "减少值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "decrement"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day42"
+  },
+  {
+    "id": 900064,
+    "word": "default",
+    "phonetic0": "dɪˈfɔːlt",
+    "phonetic1": "dɪˈfɔːlt",
+    "synos": [
+      {
+        "cn": "默认值",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "默认值"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the default value.",
+        "cn": "设置默认值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "default"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day53"
+  },
+  {
+    "id": 900065,
+    "word": "delete",
+    "phonetic0": "dɪˈliːt",
+    "phonetic1": "dɪˈliːt",
+    "synos": [
+      {
+        "cn": "删除",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "删除"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Delete the item.",
+        "cn": "删除这一项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "delete"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day32"
+  },
+  {
+    "id": 900066,
+    "word": "describe",
+    "phonetic0": "dɪˈskraɪb",
+    "phonetic1": "dɪˈskraɪb",
+    "synos": [
+      {
+        "cn": "描述",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "描述"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Describe the function.",
+        "cn": "描述这个函数。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "describe"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day46"
+  },
+  {
+    "id": 900067,
+    "word": "destination",
+    "phonetic0": "ˌdestɪˈneɪʃn",
+    "phonetic1": "ˌdestɪˈneɪʃn",
+    "synos": [
+      {
+        "cn": "目标",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "目标"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the destination.",
+        "cn": "设置目标视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "destination"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day63"
+  },
+  {
+    "id": 900068,
+    "word": "detail",
+    "phonetic0": "ˈdiːteɪl",
+    "phonetic1": "ˈdiːteɪl",
+    "synos": [
+      {
+        "cn": "详情",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "详情"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show the detail view.",
+        "cn": "显示详情视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "detail"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day73"
+  },
+  {
+    "id": 900069,
+    "word": "detent",
+    "phonetic0": "dɪˈtent",
+    "phonetic1": "dɪˈtent",
+    "synos": [
+      {
+        "cn": "档位",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "档位"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the detents.",
+        "cn": "设置档位。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "detent"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day65"
+  },
+  {
+    "id": 900070,
+    "word": "direction",
+    "phonetic0": "dəˈrekʃn",
+    "phonetic1": "dəˈrekʃn",
+    "synos": [
+      {
+        "cn": "方向",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "方向"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the scroll direction.",
+        "cn": "设置滚动方向。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "direction"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day16"
+  },
+  {
+    "id": 900071,
+    "word": "disappear",
+    "phonetic0": "ˌdɪsəˈpɪr",
+    "phonetic1": "ˌdɪsəˈpɪr",
+    "synos": [
+      {
+        "cn": "消失",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "消失"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The view disappears.",
+        "cn": "视图消失。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "disappear"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day28,Day47"
+  },
+  {
+    "id": 900072,
+    "word": "dismiss",
+    "phonetic0": "dɪsˈmɪs",
+    "phonetic1": "dɪsˈmɪs",
+    "synos": [
+      {
+        "cn": "关闭",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "关闭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Dismiss the alert.",
+        "cn": "关闭提醒。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "dismiss"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day33,Day61"
+  },
+  {
+    "id": 900073,
+    "word": "display",
+    "phonetic0": "dɪˈspleɪ",
+    "phonetic1": "dɪˈspleɪ",
+    "synos": [
+      {
+        "cn": "显示；展示",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "显示；展示"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Display the title on screen.",
+        "cn": "在屏幕上显示标题。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "display"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day3"
+  },
+  {
+    "id": 900074,
+    "word": "documentation",
+    "phonetic0": "ˌdɑːkjumenˈteɪʃn",
+    "phonetic1": "ˌdɑːkjumenˈteɪʃn",
+    "synos": [
+      {
+        "cn": "文档",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "文档"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Write documentation.",
+        "cn": "写文档。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "documentation"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day46"
+  },
+  {
+    "id": 900075,
+    "word": "duration",
+    "phonetic0": "djuˈreɪʃn",
+    "phonetic1": "djuˈreɪʃn",
+    "synos": [
+      {
+        "cn": "持续时间",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "持续时间"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the duration.",
+        "cn": "设置持续时间。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "duration"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day26"
+  },
+  {
+    "id": 900076,
+    "word": "dynamic",
+    "phonetic0": "daɪˈnæmɪk",
+    "phonetic1": "daɪˈnæmɪk",
+    "synos": [
+      {
+        "cn": "动态的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "动态的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A dynamic layout.",
+        "cn": "动态布局。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "dynamic"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day71"
+  },
+  {
+    "id": 900077,
+    "word": "ease",
+    "phonetic0": "iːz",
+    "phonetic1": "iːz",
+    "synos": [
+      {
+        "cn": "缓和",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "缓和"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ease in and out.",
+        "cn": "缓入缓出。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "ease"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day27"
+  },
+  {
+    "id": 900078,
+    "word": "edge",
+    "phonetic0": "edʒ",
+    "phonetic1": "edʒ",
+    "synos": [
+      {
+        "cn": "边缘",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "边缘"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apply padding to all edges.",
+        "cn": "给所有边缘加内边距。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "edge"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day12,Day66"
+  },
+  {
+    "id": 900079,
+    "word": "edit",
+    "phonetic0": "ˈedɪt",
+    "phonetic1": "ˈedɪt",
+    "synos": [
+      {
+        "cn": "编辑",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "编辑"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Edit the item.",
+        "cn": "编辑这一项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "edit"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day32"
+  },
+  {
+    "id": 900080,
+    "word": "editor",
+    "phonetic0": "ˈedɪtər",
+    "phonetic1": "ˈedɪtər",
+    "synos": [
+      {
+        "cn": "编辑器",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "编辑器"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a text editor.",
+        "cn": "使用文本编辑器。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "editor"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day37"
+  },
+  {
+    "id": 900081,
+    "word": "empty",
+    "phonetic0": "ˈempti",
+    "phonetic1": "ˈempti",
+    "synos": [
+      {
+        "cn": "空的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "空的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "An empty state.",
+        "cn": "空状态。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "empty"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day75"
+  },
+  {
+    "id": 900082,
+    "word": "enable",
+    "phonetic0": "ɪˈneɪbl",
+    "phonetic1": "ɪˈneɪbl",
+    "synos": [
+      {
+        "cn": "启用",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "启用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Enable selection.",
+        "cn": "启用选择。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "enable"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day57"
+  },
+  {
+    "id": 900083,
+    "word": "enum",
+    "phonetic0": "ˈiːnʌm",
+    "phonetic1": "ˈiːnʌm",
+    "synos": [
+      {
+        "cn": "枚举",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "枚举"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Define an enum.",
+        "cn": "定义一个枚举。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "enum"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day14"
+  },
+  {
+    "id": 900084,
+    "word": "environment",
+    "phonetic0": "ɪnˈvaɪrənmənt",
+    "phonetic1": "ɪnˈvaɪrənmənt",
+    "synos": [
+      {
+        "cn": "环境",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "环境"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Inject the environment object.",
+        "cn": "注入环境对象。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "environment"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day52"
+  },
+  {
+    "id": 900085,
+    "word": "expand",
+    "phonetic0": "ɪkˈspænd",
+    "phonetic1": "ɪkˈspænd",
+    "synos": [
+      {
+        "cn": "展开",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "展开"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The Spacer expands to fill space.",
+        "cn": "Spacer 会展开填满空间。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "expand"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day13,Day65"
+  },
+  {
+    "id": 900086,
+    "word": "extend",
+    "phonetic0": "ɪkˈstend",
+    "phonetic1": "ɪkˈstend",
+    "synos": [
+      {
+        "cn": "延伸",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "延伸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Extend to the screen edge.",
+        "cn": "延伸到屏幕边缘。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "extend"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day18"
+  },
+  {
+    "id": 900087,
+    "word": "extract",
+    "phonetic0": "ɪkˈstrækt",
+    "phonetic1": "ɪkˈstrækt",
+    "synos": [
+      {
+        "cn": "提取",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "提取"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Extract a function.",
+        "cn": "提取一个函数。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "extract"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day21"
+  },
+  {
+    "id": 900088,
+    "word": "fade",
+    "phonetic0": "feɪd",
+    "phonetic1": "feɪd",
+    "synos": [
+      {
+        "cn": "淡入淡出",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "淡入淡出"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Fade in the content.",
+        "cn": "让内容淡入。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "fade"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day28"
+  },
+  {
+    "id": 900089,
+    "word": "field",
+    "phonetic0": "fiːld",
+    "phonetic1": "fiːld",
+    "synos": [
+      {
+        "cn": "字段；域",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "字段；域"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A text field.",
+        "cn": "一个文本输入框。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "field"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day36"
+  },
+  {
+    "id": 900090,
+    "word": "fit",
+    "phonetic0": "fɪt",
+    "phonetic1": "fɪt",
+    "synos": [
+      {
+        "cn": "适合",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "适合"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The view fits the screen.",
+        "cn": "视图适合屏幕。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "fit"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day72"
+  },
+  {
+    "id": 900091,
+    "word": "flexible",
+    "phonetic0": "ˈfleksəbl",
+    "phonetic1": "ˈfleksəbl",
+    "synos": [
+      {
+        "cn": "灵活的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "灵活的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The layout is flexible.",
+        "cn": "布局是灵活的。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "flexible"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day13"
+  },
+  {
+    "id": 900092,
+    "word": "focus",
+    "phonetic0": "ˈfoʊkəs",
+    "phonetic1": "ˈfoʊkəs",
+    "synos": [
+      {
+        "cn": "焦点；聚焦",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "焦点；聚焦"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the focus.",
+        "cn": "设置焦点。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "focus"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day61"
+  },
+  {
+    "id": 900093,
+    "word": "foreground",
+    "phonetic0": "ˈfɔːrɡraʊnd",
+    "phonetic1": "ˈfɔːrɡraʊnd",
+    "synos": [
+      {
+        "cn": "前景",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "前景"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Change the foreground color.",
+        "cn": "改变前景色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "foreground"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day10"
+  },
+  {
+    "id": 900094,
+    "word": "frame",
+    "phonetic0": "freɪm",
+    "phonetic1": "freɪm",
+    "synos": [
+      {
+        "cn": "框架；边框",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "框架；边框"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the frame width.",
+        "cn": "设置框架宽度。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "frame"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day9"
+  },
+  {
+    "id": 900095,
+    "word": "free",
+    "phonetic0": "friː",
+    "phonetic1": "friː",
+    "synos": [
+      {
+        "cn": "免费的；自由的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "免费的；自由的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "You can learn it for free.",
+        "cn": "你可以免费学习它。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "free"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day1"
+  },
+  {
+    "id": 900096,
+    "word": "fullscreen",
+    "phonetic0": "ˌfʊlˈskriːn",
+    "phonetic1": "ˌfʊlˈskriːn",
+    "synos": [
+      {
+        "cn": "全屏的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "全屏的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a full-screen cover.",
+        "cn": "使用全屏覆盖。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "fullscreen"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day29"
+  },
+  {
+    "id": 900097,
+    "word": "function",
+    "phonetic0": "ˈfʌŋkʃn",
+    "phonetic1": "ˈfʌŋkʃn",
+    "synos": [
+      {
+        "cn": "函数",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "函数"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a helper function.",
+        "cn": "创建一个辅助函数。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "function"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day21"
+  },
+  {
+    "id": 900098,
+    "word": "gesture",
+    "phonetic0": "ˈdʒestʃər",
+    "phonetic1": "ˈdʒestʃər",
+    "synos": [
+      {
+        "cn": "手势",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "手势"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a gesture.",
+        "cn": "添加一个手势。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "gesture"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day49"
+  },
+  {
+    "id": 900099,
+    "word": "global",
+    "phonetic0": "ˈɡloʊbl",
+    "phonetic1": "ˈɡloʊbl",
+    "synos": [
+      {
+        "cn": "全局的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "全局的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is globally available.",
+        "cn": "它是全局可用的。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "global"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day52"
+  },
+  {
+    "id": 900100,
+    "word": "gradient",
+    "phonetic0": "ˈɡreɪdiənt",
+    "phonetic1": "ˈɡreɪdiənt",
+    "synos": [
+      {
+        "cn": "渐变",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "渐变"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apply a linear gradient.",
+        "cn": "应用线性渐变。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "gradient"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day6"
+  },
+  {
+    "id": 900101,
+    "word": "grid",
+    "phonetic0": "ɡrɪd",
+    "phonetic1": "ɡrɪd",
+    "synos": [
+      {
+        "cn": "网格",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "网格"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a two-column grid.",
+        "cn": "创建两列网格。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "grid"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day17,Day74"
+  },
+  {
+    "id": 900102,
+    "word": "group",
+    "phonetic0": "ɡruːp",
+    "phonetic1": "ɡruːp",
+    "synos": [
+      {
+        "cn": "组",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "组"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wrap views in a group.",
+        "cn": "把视图包在一个组里。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "group"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day67,Day76"
+  },
+  {
+    "id": 900103,
+    "word": "guard",
+    "phonetic0": "ɡɑːrd",
+    "phonetic1": "ɡɑːrd",
+    "synos": [
+      {
+        "cn": "守卫",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "守卫"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a guard statement.",
+        "cn": "使用 guard 语句。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "guard"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day48"
+  },
+  {
+    "id": 900104,
+    "word": "height",
+    "phonetic0": "haɪt",
+    "phonetic1": "haɪt",
+    "synos": [
+      {
+        "cn": "高度",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "高度"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the height to 50.",
+        "cn": "把高度设为 50。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "height"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day9"
+  },
+  {
+    "id": 900105,
+    "word": "hex",
+    "phonetic0": "heks",
+    "phonetic1": "heks",
+    "synos": [
+      {
+        "cn": "十六进制",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "十六进制"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Enter the hex value.",
+        "cn": "输入十六进制值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "hex"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day5"
+  },
+  {
+    "id": 900106,
+    "word": "horizontal",
+    "phonetic0": "ˌhɔːrɪˈzɑːntl",
+    "phonetic1": "ˌhɔːrɪˈzɑːntl",
+    "synos": [
+      {
+        "cn": "水平的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "水平的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "HStack arranges views horizontally.",
+        "cn": "HStack 水平排列视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "horizontal"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day11"
+  },
+  {
+    "id": 900107,
+    "word": "icon",
+    "phonetic0": "ˈaɪkɑːn",
+    "phonetic1": "ˈaɪkɑːn",
+    "synos": [
+      {
+        "cn": "图标",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "图标"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a system icon.",
+        "cn": "使用系统图标。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "icon"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day7"
+  },
+  {
+    "id": 900108,
+    "word": "identify",
+    "phonetic0": "aɪˈdentɪfaɪ",
+    "phonetic1": "aɪˈdentɪfaɪ",
+    "synos": [
+      {
+        "cn": "标识",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "标识"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Each item needs an id.",
+        "cn": "每一项都需要一个 id。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "identify"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day15"
+  },
+  {
+    "id": 900109,
+    "word": "ignore",
+    "phonetic0": "ɪɡˈnɔːr",
+    "phonetic1": "ɪɡˈnɔːr",
+    "synos": [
+      {
+        "cn": "忽略",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "忽略"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ignore the safe area edges.",
+        "cn": "忽略安全区域边缘。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "ignore"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day18,Day66"
+  },
+  {
+    "id": 900110,
+    "word": "image",
+    "phonetic0": "ˈɪmɪdʒ",
+    "phonetic1": "ˈɪmɪdʒ",
+    "synos": [
+      {
+        "cn": "图片",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "图片"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add an image to the view.",
+        "cn": "给视图添加图片。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "image"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day8"
+  },
+  {
+    "id": 900111,
+    "word": "implement",
+    "phonetic0": "ˈɪmplɪment",
+    "phonetic1": "ˈɪmplɪment",
+    "synos": [
+      {
+        "cn": "实现",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "实现"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Implement the feature.",
+        "cn": "实现这个功能。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "implement"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day16"
+  },
+  {
+    "id": 900112,
+    "word": "increment",
+    "phonetic0": "ˈɪŋkrəment",
+    "phonetic1": "ˈɪŋkrəment",
+    "synos": [
+      {
+        "cn": "增加",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "增加"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Increment the value.",
+        "cn": "增加值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "increment"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day42"
+  },
+  {
+    "id": 900113,
+    "word": "index",
+    "phonetic0": "ˈɪndeks",
+    "phonetic1": "ˈɪndeks",
+    "synos": [
+      {
+        "cn": "索引",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "索引"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Get the index.",
+        "cn": "获取索引。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "index"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day15"
+  },
+  {
+    "id": 900114,
+    "word": "init",
+    "phonetic0": "ɪˈnɪt",
+    "phonetic1": "ɪˈnɪt",
+    "synos": [
+      {
+        "cn": "初始化方法",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "初始化方法"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Write a custom init.",
+        "cn": "写一个自定义初始化方法。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "init"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day14"
+  },
+  {
+    "id": 900115,
+    "word": "initialize",
+    "phonetic0": "ɪˈnɪʃəlaɪz",
+    "phonetic1": "ɪˈnɪʃəlaɪz",
+    "synos": [
+      {
+        "cn": "初始化",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "初始化"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Initialize the variable.",
+        "cn": "初始化这个变量。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "initialize"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day14"
+  },
+  {
+    "id": 900116,
+    "word": "inject",
+    "phonetic0": "ɪnˈdʒekt",
+    "phonetic1": "ɪnˈdʒekt",
+    "synos": [
+      {
+        "cn": "注入",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "注入"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Inject the object.",
+        "cn": "注入对象。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "inject"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day52"
+  },
+  {
+    "id": 900117,
+    "word": "input",
+    "phonetic0": "ˈɪnpʊt",
+    "phonetic1": "ˈɪnpʊt",
+    "synos": [
+      {
+        "cn": "输入",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "输入"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Get user input.",
+        "cn": "获取用户输入。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "input"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day36"
+  },
+  {
+    "id": 900118,
+    "word": "inset",
+    "phonetic0": "ˈɪnset",
+    "phonetic1": "ˈɪnset",
+    "synos": [
+      {
+        "cn": "缩进",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "缩进"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a small inset.",
+        "cn": "使用小缩进。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "inset"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day12,Day66"
+  },
+  {
+    "id": 900119,
+    "word": "install",
+    "phonetic0": "ɪnˈstɔːl",
+    "phonetic1": "ɪnˈstɔːl",
+    "synos": [
+      {
+        "cn": "安装",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "安装"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Install Xcode from the App Store.",
+        "cn": "从 App Store 安装 Xcode。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "install"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day2"
+  },
+  {
+    "id": 900120,
+    "word": "item",
+    "phonetic0": "ˈaɪtəm",
+    "phonetic1": "ˈaɪtəm",
+    "synos": [
+      {
+        "cn": "项",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "项"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Configure the grid items.",
+        "cn": "配置网格项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "item"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day17,Day64"
+  },
+  {
+    "id": 900121,
+    "word": "iterate",
+    "phonetic0": "ˈɪtəreɪt",
+    "phonetic1": "ˈɪtəreɪt",
+    "synos": [
+      {
+        "cn": "迭代",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "迭代"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Iterate over the array.",
+        "cn": "遍历这个数组。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "iterate"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day15"
+  },
+  {
+    "id": 900122,
+    "word": "keyboard",
+    "phonetic0": "ˈkiːbɔːrd",
+    "phonetic1": "ˈkiːbɔːrd",
+    "synos": [
+      {
+        "cn": "键盘",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "键盘"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The keyboard appears.",
+        "cn": "键盘出现。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "keyboard"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day61,Day62"
+  },
+  {
+    "id": 900123,
+    "word": "label",
+    "phonetic0": "ˈleɪbl",
+    "phonetic1": "ˈleɪbl",
+    "synos": [
+      {
+        "cn": "标签",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "标签"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the button label.",
+        "cn": "设置按钮标签。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "label"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day19,Day69"
+  },
+  {
+    "id": 900124,
+    "word": "layer",
+    "phonetic0": "ˈleɪər",
+    "phonetic1": "ˈleɪər",
+    "synos": [
+      {
+        "cn": "层",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "层"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Put it in the front layer.",
+        "cn": "把它放在前层。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "layer"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day10"
+  },
+  {
+    "id": 900125,
+    "word": "layout",
+    "phonetic0": "ˈleɪaʊt",
+    "phonetic1": "ˈleɪaʊt",
+    "synos": [
+      {
+        "cn": "布局",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "布局"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Switch the layout.",
+        "cn": "切换布局。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "layout"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day71"
+  },
+  {
+    "id": 900126,
+    "word": "lazy",
+    "phonetic0": "ˈleɪzi",
+    "phonetic1": "ˈleɪzi",
+    "synos": [
+      {
+        "cn": "惰性的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "惰性的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Lazy grids load on demand.",
+        "cn": "惰性网格按需加载。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "lazy"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day17"
+  },
+  {
+    "id": 900127,
+    "word": "leading",
+    "phonetic0": "ˈliːdɪŋ",
+    "phonetic1": "ˈliːdɪŋ",
+    "synos": [
+      {
+        "cn": "头部的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "头部的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Place it in the leading position.",
+        "cn": "把它放在头部位置。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "leading"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day64"
+  },
+  {
+    "id": 900128,
+    "word": "learn",
+    "phonetic0": "lɜːrn",
+    "phonetic1": "lɜːrn",
+    "synos": [
+      {
+        "cn": "学习；学会",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "学习；学会"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Learn SwiftUI online for free.",
+        "cn": "免费在线学习 SwiftUI。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "learn"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day1"
+  },
+  {
+    "id": 900129,
+    "word": "lifecycle",
+    "phonetic0": "ˈlaɪfˌsaɪkl",
+    "phonetic1": "ˈlaɪfˌsaɪkl",
+    "synos": [
+      {
+        "cn": "生命周期",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "生命周期"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The view lifecycle.",
+        "cn": "视图生命周期。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "lifecycle"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day47"
+  },
+  {
+    "id": 900130,
+    "word": "linear",
+    "phonetic0": "ˈlɪniər",
+    "phonetic1": "ˈlɪniər",
+    "synos": [
+      {
+        "cn": "线性的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "线性的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A linear gradient goes in one direction.",
+        "cn": "线性渐变沿一个方向。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "linear"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day6"
+  },
+  {
+    "id": 900131,
+    "word": "link",
+    "phonetic0": "lɪŋk",
+    "phonetic1": "lɪŋk",
+    "synos": [
+      {
+        "cn": "链接",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "链接"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a navigation link.",
+        "cn": "添加一个导航链接。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "link"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day31"
+  },
+  {
+    "id": 900132,
+    "word": "list",
+    "phonetic0": "lɪst",
+    "phonetic1": "lɪst",
+    "synos": [
+      {
+        "cn": "列表",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "列表"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show a list of items.",
+        "cn": "显示项目列表。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "list"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day32"
+  },
+  {
+    "id": 900133,
+    "word": "literal",
+    "phonetic0": "ˈlɪtərəl",
+    "phonetic1": "ˈlɪtərəl",
+    "synos": [
+      {
+        "cn": "字面量",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "字面量"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Color literals are easy to use.",
+        "cn": "颜色字面量很好用。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "literal"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day5"
+  },
+  {
+    "id": 900134,
+    "word": "load",
+    "phonetic0": "loʊd",
+    "phonetic1": "loʊd",
+    "synos": [
+      {
+        "cn": "加载",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "加载"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Load from a URL.",
+        "cn": "从 URL 加载。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "load"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day55"
+  },
+  {
+    "id": 900135,
+    "word": "logical",
+    "phonetic0": "ˈlɑːdʒɪkl",
+    "phonetic1": "ˈlɑːdʒɪkl",
+    "synos": [
+      {
+        "cn": "逻辑的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "逻辑的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A logical group.",
+        "cn": "一个逻辑分组。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "logical"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day67"
+  },
+  {
+    "id": 900136,
+    "word": "long-press",
+    "phonetic0": "lɔːŋ pres",
+    "phonetic1": "lɔːŋ pres",
+    "synos": [
+      {
+        "cn": "长按",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "长按"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Long-press the item.",
+        "cn": "长按这一项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "long-press"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day35"
+  },
+  {
+    "id": 900137,
+    "word": "loop",
+    "phonetic0": "luːp",
+    "phonetic1": "luːp",
+    "synos": [
+      {
+        "cn": "循环",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "循环"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a loop to repeat.",
+        "cn": "用循环来重复。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "loop"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day15"
+  },
+  {
+    "id": 900138,
+    "word": "macro",
+    "phonetic0": "ˈmækroʊ",
+    "phonetic1": "ˈmækroʊ",
+    "synos": [
+      {
+        "cn": "宏",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "宏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use the Observable macro.",
+        "cn": "使用 Observable 宏。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "macro"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day77"
+  },
+  {
+    "id": 900139,
+    "word": "manage",
+    "phonetic0": "ˈmænɪdʒ",
+    "phonetic1": "ˈmænɪdʒ",
+    "synos": [
+      {
+        "cn": "管理",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "管理"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Manage the flow.",
+        "cn": "管理这个流程。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "manage"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day54"
+  },
+  {
+    "id": 900140,
+    "word": "markup",
+    "phonetic0": "ˈmɑːrkʌp",
+    "phonetic1": "ˈmɑːrkʌp",
+    "synos": [
+      {
+        "cn": "标记",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "标记"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a markup comment.",
+        "cn": "添加标记注释。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "markup"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day46"
+  },
+  {
+    "id": 900141,
+    "word": "material",
+    "phonetic0": "məˈtɪriəl",
+    "phonetic1": "məˈtɪriəl",
+    "synos": [
+      {
+        "cn": "材质",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "材质"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a system material.",
+        "cn": "使用系统材质。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "material"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day56"
+  },
+  {
+    "id": 900142,
+    "word": "maximum",
+    "phonetic0": "ˈmæksɪməm",
+    "phonetic1": "ˈmæksɪməm",
+    "synos": [
+      {
+        "cn": "最大值",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "最大值"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the maximum.",
+        "cn": "设置最大值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "maximum"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day43"
+  },
+  {
+    "id": 900143,
+    "word": "medium",
+    "phonetic0": "ˈmiːdiəm",
+    "phonetic1": "ˈmiːdiəm",
+    "synos": [
+      {
+        "cn": "中等的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "中等的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A medium detent.",
+        "cn": "中等档位。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "medium"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day65"
+  },
+  {
+    "id": 900144,
+    "word": "menu",
+    "phonetic0": "ˈmenjuː",
+    "phonetic1": "ˈmenjuː",
+    "synos": [
+      {
+        "cn": "菜单",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "菜单"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Open the menu.",
+        "cn": "打开菜单。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "menu"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day35,Day69"
+  },
+  {
+    "id": 900145,
+    "word": "message",
+    "phonetic0": "ˈmesɪdʒ",
+    "phonetic1": "ˈmesɪdʒ",
+    "synos": [
+      {
+        "cn": "消息",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "消息"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Write a short message.",
+        "cn": "写一条简短消息。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "message"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day33"
+  },
+  {
+    "id": 900146,
+    "word": "minimum",
+    "phonetic0": "ˈmɪnɪməm",
+    "phonetic1": "ˈmɪnɪməm",
+    "synos": [
+      {
+        "cn": "最小值",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "最小值"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the minimum.",
+        "cn": "设置最小值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "minimum"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day43"
+  },
+  {
+    "id": 900147,
+    "word": "mode",
+    "phonetic0": "moʊd",
+    "phonetic1": "moʊd",
+    "synos": [
+      {
+        "cn": "模式",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "模式"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Switch the mode.",
+        "cn": "切换模式。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "mode"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day45"
+  },
+  {
+    "id": 900148,
+    "word": "model",
+    "phonetic0": "ˈmɑːdl",
+    "phonetic1": "ˈmɑːdl",
+    "synos": [
+      {
+        "cn": "模型",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "模型"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a data model.",
+        "cn": "创建一个数据模型。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "model"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day50"
+  },
+  {
+    "id": 900149,
+    "word": "modern",
+    "phonetic0": "ˈmɑːdərn",
+    "phonetic1": "ˈmɑːdərn",
+    "synos": [
+      {
+        "cn": "现代的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "现代的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A modern approach.",
+        "cn": "一种现代的方法。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "modern"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day77"
+  },
+  {
+    "id": 900150,
+    "word": "modifier",
+    "phonetic0": "ˈmɑːdɪfaɪər",
+    "phonetic1": "ˈmɑːdɪfaɪər",
+    "synos": [
+      {
+        "cn": "修饰符",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "修饰符"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apply a modifier.",
+        "cn": "应用一个修饰符。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "modifier"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day70"
+  },
+  {
+    "id": 900151,
+    "word": "move",
+    "phonetic0": "muːv",
+    "phonetic1": "muːv",
+    "synos": [
+      {
+        "cn": "移动",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "移动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Move the row up.",
+        "cn": "把这一行上移。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "move"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day32"
+  },
+  {
+    "id": 900152,
+    "word": "multiline",
+    "phonetic0": "ˈmʌltiˌlaɪn",
+    "phonetic1": "ˈmʌltiˌlaɪn",
+    "synos": [
+      {
+        "cn": "多行的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "多行的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It supports multiline text.",
+        "cn": "它支持多行文本。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "multiline"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day37"
+  },
+  {
+    "id": 900153,
+    "word": "multiple",
+    "phonetic0": "ˈmʌltɪpl",
+    "phonetic1": "ˈmʌltɪpl",
+    "synos": [
+      {
+        "cn": "多个的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "多个的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It supports multiple colors.",
+        "cn": "它支持多种颜色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "multiple"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day7"
+  },
+  {
+    "id": 900154,
+    "word": "navigation",
+    "phonetic0": "ˌnævɪˈɡeɪʃn",
+    "phonetic1": "ˌnævɪˈɡeɪʃn",
+    "synos": [
+      {
+        "cn": "导航",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "导航"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set up navigation.",
+        "cn": "设置导航。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "navigation"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day31"
+  },
+  {
+    "id": 900155,
+    "word": "nil",
+    "phonetic0": "nɪl",
+    "phonetic1": "nɪl",
+    "synos": [
+      {
+        "cn": "空的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "空的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The value may be nil.",
+        "cn": "这个值可能为空。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "nil"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day48"
+  },
+  {
+    "id": 900156,
+    "word": "notification",
+    "phonetic0": "ˌnoʊtɪfɪˈkeɪʃn",
+    "phonetic1": "ˌnoʊtɪfɪˈkeɪʃn",
+    "synos": [
+      {
+        "cn": "通知",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "通知"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show a notification badge.",
+        "cn": "显示通知徽标。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "notification"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day60"
+  },
+  {
+    "id": 900157,
+    "word": "object",
+    "phonetic0": "ˈɑːbdʒekt",
+    "phonetic1": "ˈɑːbdʒekt",
+    "synos": [
+      {
+        "cn": "对象",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "对象"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create an observed object.",
+        "cn": "创建一个可观察对象。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "object"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day51"
+  },
+  {
+    "id": 900158,
+    "word": "observable",
+    "phonetic0": "əbˈzɜːrvəbl",
+    "phonetic1": "əbˈzɜːrvəbl",
+    "synos": [
+      {
+        "cn": "可观察的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "可观察的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "An observable class.",
+        "cn": "一个可观察的类。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "observable"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day77"
+  },
+  {
+    "id": 900159,
+    "word": "observe",
+    "phonetic0": "əbˈzɜːrv",
+    "phonetic1": "əbˈzɜːrv",
+    "synos": [
+      {
+        "cn": "观察",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "观察"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The view observes the object.",
+        "cn": "视图观察这个对象。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "observe"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day51"
+  },
+  {
+    "id": 900160,
+    "word": "off",
+    "phonetic0": "ɔːf",
+    "phonetic1": "ɔːf",
+    "synos": [
+      {
+        "cn": "关闭",
+        "ws": [],
+        "pos": "adv."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adv.",
+        "cn": "关闭"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn it off.",
+        "cn": "把它关掉。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "off"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day38"
+  },
+  {
+    "id": 900161,
+    "word": "offset",
+    "phonetic0": "ˈɔːfset",
+    "phonetic1": "ˈɔːfset",
+    "synos": [
+      {
+        "cn": "偏移",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "偏移"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apply an offset.",
+        "cn": "应用一个偏移。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "offset"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day30"
+  },
+  {
+    "id": 900162,
+    "word": "onboarding",
+    "phonetic0": "ˈɑːnbɔːrdɪŋ",
+    "phonetic1": "ˈɑːnbɔːrdɪŋ",
+    "synos": [
+      {
+        "cn": "新手引导",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "新手引导"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show the onboarding screen.",
+        "cn": "显示新手引导页。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "onboarding"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day54"
+  },
+  {
+    "id": 900163,
+    "word": "online",
+    "phonetic0": "ˌɔːnˈlaɪn",
+    "phonetic1": "ˌɔːnˈlaɪn",
+    "synos": [
+      {
+        "cn": "在线的；在网上",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "在线的；在网上"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The course is available online.",
+        "cn": "这门课可以在线学习。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "online"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day1"
+  },
+  {
+    "id": 900164,
+    "word": "opacity",
+    "phonetic0": "oʊˈpæsəti",
+    "phonetic1": "oʊˈpæsəti",
+    "synos": [
+      {
+        "cn": "不透明度",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "不透明度"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Adjust the opacity.",
+        "cn": "调整不透明度。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "opacity"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day40"
+  },
+  {
+    "id": 900165,
+    "word": "operator",
+    "phonetic0": "ˈɑːpəreɪtər",
+    "phonetic1": "ˈɑːpəreɪtər",
+    "synos": [
+      {
+        "cn": "运算符",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "运算符"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use the conditional operator.",
+        "cn": "使用条件运算符。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "operator"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day25"
+  },
+  {
+    "id": 900166,
+    "word": "option",
+    "phonetic0": "ˈɑːpʃn",
+    "phonetic1": "ˈɑːpʃn",
+    "synos": [
+      {
+        "cn": "选项",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "选项"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show three options.",
+        "cn": "显示三个选项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "option"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day34,Day69"
+  },
+  {
+    "id": 900167,
+    "word": "optional",
+    "phonetic0": "ˈɑːpʃənl",
+    "phonetic1": "ˈɑːpʃənl",
+    "synos": [
+      {
+        "cn": "可选项",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "可选项"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Unwrap the optional.",
+        "cn": "解包可选项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "optional"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day48"
+  },
+  {
+    "id": 900168,
+    "word": "organize",
+    "phonetic0": "ˈɔːrɡənaɪz",
+    "phonetic1": "ˈɔːrɡənaɪz",
+    "synos": [
+      {
+        "cn": "组织",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "组织"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Organize your code.",
+        "cn": "组织你的代码。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "organize"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day22"
+  },
+  {
+    "id": 900169,
+    "word": "otherwise",
+    "phonetic0": "ˈʌðərwaɪz",
+    "phonetic1": "ˈʌðərwaɪz",
+    "synos": [
+      {
+        "cn": "否则",
+        "ws": [],
+        "pos": "adv."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adv.",
+        "cn": "否则"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Otherwise show nothing.",
+        "cn": "否则什么都不显示。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "otherwise"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day24"
+  },
+  {
+    "id": 900170,
+    "word": "overlay",
+    "phonetic0": "ˈoʊvərleɪ",
+    "phonetic1": "ˈoʊvərleɪ",
+    "synos": [
+      {
+        "cn": "覆盖层",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "覆盖层"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add an overlay on top.",
+        "cn": "在上面加一个覆盖层。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "overlay"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day10"
+  },
+  {
+    "id": 900171,
+    "word": "padding",
+    "phonetic0": "ˈpædɪŋ",
+    "phonetic1": "ˈpædɪŋ",
+    "synos": [
+      {
+        "cn": "内边距",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "内边距"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add some padding.",
+        "cn": "加一些内边距。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "padding"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day12"
+  },
+  {
+    "id": 900172,
+    "word": "page",
+    "phonetic0": "peɪdʒ",
+    "phonetic1": "peɪdʒ",
+    "synos": [
+      {
+        "cn": "页",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "页"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Swipe between pages.",
+        "cn": "在页面间滑动。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "page"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day44"
+  },
+  {
+    "id": 900173,
+    "word": "path",
+    "phonetic0": "pæθ",
+    "phonetic1": "pæθ",
+    "synos": [
+      {
+        "cn": "路径",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "路径"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Manage the navigation path.",
+        "cn": "管理导航路径。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "path"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day63"
+  },
+  {
+    "id": 900174,
+    "word": "persist",
+    "phonetic0": "pərˈsɪst",
+    "phonetic1": "pərˈsɪst",
+    "synos": [
+      {
+        "cn": "持久化",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "持久化"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Persist the setting.",
+        "cn": "持久化这个设置。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "persist"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day53"
+  },
+  {
+    "id": 900175,
+    "word": "pick",
+    "phonetic0": "pɪk",
+    "phonetic1": "pɪk",
+    "synos": [
+      {
+        "cn": "挑选",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "挑选"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Pick one option.",
+        "cn": "选择一个选项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "pick"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day39,Day40"
+  },
+  {
+    "id": 900176,
+    "word": "picker",
+    "phonetic0": "ˈpɪkər",
+    "phonetic1": "ˈpɪkər",
+    "synos": [
+      {
+        "cn": "选择器",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "选择器"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a picker.",
+        "cn": "使用一个选择器。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "picker"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day39"
+  },
+  {
+    "id": 900177,
+    "word": "placeholder",
+    "phonetic0": "ˈpleɪshoʊldər",
+    "phonetic1": "ˈpleɪshoʊldər",
+    "synos": [
+      {
+        "cn": "占位符",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "占位符"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the placeholder.",
+        "cn": "设置占位符。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "placeholder"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day36,Day55,Day75"
+  },
+  {
+    "id": 900178,
+    "word": "popover",
+    "phonetic0": "ˈpɑːpoʊvər",
+    "phonetic1": "ˈpɑːpoʊvər",
+    "synos": [
+      {
+        "cn": "弹出框",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "弹出框"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a popover.",
+        "cn": "创建一个弹出框。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "popover"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day30,Day70"
+  },
+  {
+    "id": 900179,
+    "word": "popup",
+    "phonetic0": "ˈpɑːpʌp",
+    "phonetic1": "ˈpɑːpʌp",
+    "synos": [
+      {
+        "cn": "弹出窗口",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "弹出窗口"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show a pop-up.",
+        "cn": "显示一个弹出窗口。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "popup"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day29"
+  },
+  {
+    "id": 900180,
+    "word": "position",
+    "phonetic0": "pəˈzɪʃn",
+    "phonetic1": "pəˈzɪʃn",
+    "synos": [
+      {
+        "cn": "位置",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "位置"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Change the position.",
+        "cn": "改变位置。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "position"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day30"
+  },
+  {
+    "id": 900181,
+    "word": "preview",
+    "phonetic0": "ˈpriːvjuː",
+    "phonetic1": "ˈpriːvjuː",
+    "synos": [
+      {
+        "cn": "预览",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "预览"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show a preview.",
+        "cn": "显示预览。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "preview"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day35"
+  },
+  {
+    "id": 900182,
+    "word": "primary",
+    "phonetic0": "ˈpraɪmeri",
+    "phonetic1": "ˈpraɪmeri",
+    "synos": [
+      {
+        "cn": "主要的；主色的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "主要的；主色的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use the primary color.",
+        "cn": "使用主色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "primary"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day5"
+  },
+  {
+    "id": 900183,
+    "word": "project",
+    "phonetic0": "ˈprɒdʒekt",
+    "phonetic1": "ˈprɒdʒekt",
+    "synos": [
+      {
+        "cn": "项目；工程",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "项目；工程"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a new SwiftUI project.",
+        "cn": "创建一个新的 SwiftUI 项目。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "project"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day2"
+  },
+  {
+    "id": 900184,
+    "word": "property",
+    "phonetic0": "ˈprɒpərti",
+    "phonetic1": "ˈprɒpərti",
+    "synos": [
+      {
+        "cn": "属性",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "属性"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It is a property wrapper.",
+        "cn": "它是一个属性包装器。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "property"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day20,Day50"
+  },
+  {
+    "id": 900185,
+    "word": "publish",
+    "phonetic0": "ˈpʌblɪʃ",
+    "phonetic1": "ˈpʌblɪʃ",
+    "synos": [
+      {
+        "cn": "发布",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "发布"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Publish the change.",
+        "cn": "发布变化。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "publish"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day51"
+  },
+  {
+    "id": 900186,
+    "word": "push",
+    "phonetic0": "pʊʃ",
+    "phonetic1": "pʊʃ",
+    "synos": [
+      {
+        "cn": "推",
+        "ws": [],
+        "pos": "v.推"
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.推",
+        "cn": "推"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "It pushes the text to the right.",
+        "cn": "它把文本推到右边。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "push"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day13,Day31,Day63"
+  },
+  {
+    "id": 900187,
+    "word": "radial",
+    "phonetic0": "ˈreɪdiəl",
+    "phonetic1": "ˈreɪdiəl",
+    "synos": [
+      {
+        "cn": "径向的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "径向的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A radial gradient starts from the center.",
+        "cn": "径向渐变从中心开始。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "radial"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day6"
+  },
+  {
+    "id": 900188,
+    "word": "range",
+    "phonetic0": "reɪndʒ",
+    "phonetic1": "reɪndʒ",
+    "synos": [
+      {
+        "cn": "范围",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "范围"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Choose a date range.",
+        "cn": "选择一个日期范围。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "range"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day41"
+  },
+  {
+    "id": 900189,
+    "word": "readable",
+    "phonetic0": "ˈriːdəbl",
+    "phonetic1": "ˈriːdəbl",
+    "synos": [
+      {
+        "cn": "易读的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "易读的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The code is more readable.",
+        "cn": "代码更易读了。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "readable"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day22"
+  },
+  {
+    "id": 900190,
+    "word": "recognize",
+    "phonetic0": "ˈrekəɡnaɪz",
+    "phonetic1": "ˈrekəɡnaɪz",
+    "synos": [
+      {
+        "cn": "识别",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "识别"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Recognize the tap.",
+        "cn": "识别轻点。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "recognize"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day49"
+  },
+  {
+    "id": 900191,
+    "word": "rectangle",
+    "phonetic0": "ˈrektæŋɡl",
+    "phonetic1": "ˈrektæŋɡl",
+    "synos": [
+      {
+        "cn": "矩形",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "矩形"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a rounded rectangle.",
+        "cn": "使用圆角矩形。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "rectangle"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day4"
+  },
+  {
+    "id": 900192,
+    "word": "render",
+    "phonetic0": "ˈrendər",
+    "phonetic1": "ˈrendər",
+    "synos": [
+      {
+        "cn": "渲染",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "渲染"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Render the icon in blue.",
+        "cn": "把图标渲染成蓝色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "render"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day7"
+  },
+  {
+    "id": 900193,
+    "word": "repeat",
+    "phonetic0": "rɪˈpiːt",
+    "phonetic1": "rɪˈpiːt",
+    "synos": [
+      {
+        "cn": "重复",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "重复"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Repeat the animation.",
+        "cn": "重复动画。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "repeat"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day68"
+  },
+  {
+    "id": 900194,
+    "word": "resizable",
+    "phonetic0": "riːˈsaɪzəbl",
+    "phonetic1": "riːˈsaɪzəbl",
+    "synos": [
+      {
+        "cn": "可调整大小的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "可调整大小的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Make the sheet resizable.",
+        "cn": "让 sheet 可调整大小。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "resizable"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day65"
+  },
+  {
+    "id": 900195,
+    "word": "resize",
+    "phonetic0": "ˌriːˈsaɪz",
+    "phonetic1": "ˌriːˈsaɪz",
+    "synos": [
+      {
+        "cn": "调整大小",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "调整大小"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Resize the image to fit.",
+        "cn": "调整图片大小以适应。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "resize"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day8"
+  },
+  {
+    "id": 900196,
+    "word": "respond",
+    "phonetic0": "rɪˈspɑːnd",
+    "phonetic1": "rɪˈspɑːnd",
+    "synos": [
+      {
+        "cn": "响应",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "响应"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Respond to the gesture.",
+        "cn": "响应这个手势。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "respond"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day49"
+  },
+  {
+    "id": 900197,
+    "word": "return",
+    "phonetic0": "rɪˈtɜːrn",
+    "phonetic1": "rɪˈtɜːrn",
+    "synos": [
+      {
+        "cn": "返回",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "返回"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Press return.",
+        "cn": "按回车键。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "return"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day62"
+  },
+  {
+    "id": 900198,
+    "word": "reusable",
+    "phonetic0": "ˌriːˈjuːzəbl",
+    "phonetic1": "ˌriːˈjuːzəbl",
+    "synos": [
+      {
+        "cn": "可复用的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "可复用的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Make it reusable.",
+        "cn": "让它可复用。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "reusable"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day34"
+  },
+  {
+    "id": 900199,
+    "word": "reuse",
+    "phonetic0": "ˌriːˈjuːz",
+    "phonetic1": "ˌriːˈjuːz",
+    "synos": [
+      {
+        "cn": "复用",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "复用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Reuse the code.",
+        "cn": "复用这段代码。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "reuse"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day21"
+  },
+  {
+    "id": 900200,
+    "word": "row",
+    "phonetic0": "roʊ",
+    "phonetic1": "roʊ",
+    "synos": [
+      {
+        "cn": "行",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "行"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Each row has a title.",
+        "cn": "每一行都有一个标题。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "row"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day32,Day74"
+  },
+  {
+    "id": 900201,
+    "word": "safe",
+    "phonetic0": "seɪf",
+    "phonetic1": "seɪf",
+    "synos": [
+      {
+        "cn": "安全的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "安全的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Respect the safe area.",
+        "cn": "尊重安全区域。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "safe"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day18,Day48,Day66"
+  },
+  {
+    "id": 900202,
+    "word": "save",
+    "phonetic0": "seɪv",
+    "phonetic1": "seɪv",
+    "synos": [
+      {
+        "cn": "保存",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "保存"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Save the preference.",
+        "cn": "保存偏好设置。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "save"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day53"
+  },
+  {
+    "id": 900203,
+    "word": "scale",
+    "phonetic0": "skeɪl",
+    "phonetic1": "skeɪl",
+    "synos": [
+      {
+        "cn": "缩放",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "缩放"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Scale the image proportionally.",
+        "cn": "按比例缩放图片。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "scale"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day8"
+  },
+  {
+    "id": 900204,
+    "word": "scheme",
+    "phonetic0": "skiːm",
+    "phonetic1": "skiːm",
+    "synos": [
+      {
+        "cn": "配色方案",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "配色方案"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use the dark color scheme.",
+        "cn": "使用暗色配色方案。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "scheme"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day45"
+  },
+  {
+    "id": 900205,
+    "word": "scroll",
+    "phonetic0": "skroʊl",
+    "phonetic1": "skroʊl",
+    "synos": [
+      {
+        "cn": "滚动",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "滚动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Scroll down the list.",
+        "cn": "向下滚动列表。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "scroll"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day16,Day37"
+  },
+  {
+    "id": 900206,
+    "word": "select",
+    "phonetic0": "sɪˈlekt",
+    "phonetic1": "sɪˈlekt",
+    "synos": [
+      {
+        "cn": "选择",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "选择"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Select a time.",
+        "cn": "选择一个时间。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "select"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day41,Day57"
+  },
+  {
+    "id": 900207,
+    "word": "selection",
+    "phonetic0": "sɪˈlekʃn",
+    "phonetic1": "sɪˈlekʃn",
+    "synos": [
+      {
+        "cn": "选择",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "选择"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Bind the selection.",
+        "cn": "绑定选择项。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "selection"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day39,Day57"
+  },
+  {
+    "id": 900208,
+    "word": "shape",
+    "phonetic0": "ʃeɪp",
+    "phonetic1": "ʃeɪp",
+    "synos": [
+      {
+        "cn": "形状",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "形状"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "SwiftUI has many built-in shapes.",
+        "cn": "SwiftUI 有很多内置形状。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "shape"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day4"
+  },
+  {
+    "id": 900209,
+    "word": "share",
+    "phonetic0": "ʃer",
+    "phonetic1": "ʃer",
+    "synos": [
+      {
+        "cn": "共享",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "共享"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Share the state with a child.",
+        "cn": "与子视图共享状态。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "share"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day23,Day52"
+  },
+  {
+    "id": 900210,
+    "word": "sheet",
+    "phonetic0": "ʃiːt",
+    "phonetic1": "ʃiːt",
+    "synos": [
+      {
+        "cn": "表单；工作表",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "表单；工作表"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Present a sheet.",
+        "cn": "呈现一个 sheet。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "sheet"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day29"
+  },
+  {
+    "id": 900211,
+    "word": "sidebar",
+    "phonetic0": "ˈsaɪdbɑːr",
+    "phonetic1": "ˈsaɪdbɑːr",
+    "synos": [
+      {
+        "cn": "侧边栏",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "侧边栏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Show the sidebar.",
+        "cn": "显示侧边栏。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "sidebar"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day73"
+  },
+  {
+    "id": 900212,
+    "word": "size",
+    "phonetic0": "saɪz",
+    "phonetic1": "saɪz",
+    "synos": [
+      {
+        "cn": "尺寸",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "尺寸"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the size.",
+        "cn": "设置尺寸。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "size"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day58"
+  },
+  {
+    "id": 900213,
+    "word": "slide",
+    "phonetic0": "slaɪd",
+    "phonetic1": "slaɪd",
+    "synos": [
+      {
+        "cn": "滑动",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "滑动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Slide the control.",
+        "cn": "滑动控件。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "slide"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day43"
+  },
+  {
+    "id": 900214,
+    "word": "slider",
+    "phonetic0": "ˈslaɪdər",
+    "phonetic1": "ˈslaɪdər",
+    "synos": [
+      {
+        "cn": "滑块",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "滑块"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a slider.",
+        "cn": "使用滑块。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "slider"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day43"
+  },
+  {
+    "id": 900215,
+    "word": "smooth",
+    "phonetic0": "smuːð",
+    "phonetic1": "smuːð",
+    "synos": [
+      {
+        "cn": "平滑的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "平滑的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The transition is smooth.",
+        "cn": "过渡很平滑。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "smooth"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day26"
+  },
+  {
+    "id": 900216,
+    "word": "source",
+    "phonetic0": "sɔːrs",
+    "phonetic1": "sɔːrs",
+    "synos": [
+      {
+        "cn": "来源",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "来源"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The source of truth.",
+        "cn": "单一数据源。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "source"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day23"
+  },
+  {
+    "id": 900217,
+    "word": "space",
+    "phonetic0": "speɪs",
+    "phonetic1": "speɪs",
+    "synos": [
+      {
+        "cn": "空间",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "空间"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Leave some space.",
+        "cn": "留一些空间。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "space"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day12"
+  },
+  {
+    "id": 900218,
+    "word": "spacer",
+    "phonetic0": "ˈspeɪsər",
+    "phonetic1": "ˈspeɪsər",
+    "synos": [
+      {
+        "cn": "间隔器",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "间隔器"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Insert a Spacer.",
+        "cn": "插入一个 Spacer。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "spacer"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day13"
+  },
+  {
+    "id": 900219,
+    "word": "spacing",
+    "phonetic0": "ˈspeɪsɪŋ",
+    "phonetic1": "ˈspeɪsɪŋ",
+    "synos": [
+      {
+        "cn": "间距",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "间距"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Set the spacing to 10.",
+        "cn": "把间距设为 10。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "spacing"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day11"
+  },
+  {
+    "id": 900220,
+    "word": "split",
+    "phonetic0": "splɪt",
+    "phonetic1": "splɪt",
+    "synos": [
+      {
+        "cn": "分割",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "分割"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Split the view.",
+        "cn": "拆分视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "split"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day73"
+  },
+  {
+    "id": 900221,
+    "word": "spring",
+    "phonetic0": "sprɪŋ",
+    "phonetic1": "sprɪŋ",
+    "synos": [
+      {
+        "cn": "弹簧",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "弹簧"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A spring animation.",
+        "cn": "弹簧动画。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "spring"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day27"
+  },
+  {
+    "id": 900222,
+    "word": "stack",
+    "phonetic0": "stæk",
+    "phonetic1": "stæk",
+    "synos": [
+      {
+        "cn": "栈；堆叠",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "栈；堆叠"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a VStack for vertical layout.",
+        "cn": "用 VStack 做垂直布局。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "stack"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day11,Day31,Day63"
+  },
+  {
+    "id": 900223,
+    "word": "state",
+    "phonetic0": "steɪt",
+    "phonetic1": "steɪt",
+    "synos": [
+      {
+        "cn": "状态",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "状态"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use State for local state.",
+        "cn": "用 State 管理本地状态。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "state"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day20,Day38,Day51"
+  },
+  {
+    "id": 900224,
+    "word": "statement",
+    "phonetic0": "ˈsteɪtmənt",
+    "phonetic1": "ˈsteɪtmənt",
+    "synos": [
+      {
+        "cn": "语句",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "语句"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Write an if statement.",
+        "cn": "写一个 if 语句。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "statement"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day24"
+  },
+  {
+    "id": 900225,
+    "word": "step",
+    "phonetic0": "step",
+    "phonetic1": "step",
+    "synos": [
+      {
+        "cn": "步；步骤",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "步；步骤"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Increase by one step.",
+        "cn": "增加一步。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "step"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day42"
+  },
+  {
+    "id": 900226,
+    "word": "stepper",
+    "phonetic0": "ˈstepər",
+    "phonetic1": "ˈstepər",
+    "synos": [
+      {
+        "cn": "步进器",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "步进器"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a stepper.",
+        "cn": "使用步进器。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "stepper"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day42"
+  },
+  {
+    "id": 900227,
+    "word": "storage",
+    "phonetic0": "ˈstɔːrɪdʒ",
+    "phonetic1": "ˈstɔːrɪdʒ",
+    "synos": [
+      {
+        "cn": "存储",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "存储"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use app storage.",
+        "cn": "使用应用存储。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "storage"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day53"
+  },
+  {
+    "id": 900228,
+    "word": "struct",
+    "phonetic0": "strʌkt",
+    "phonetic1": "strʌkt",
+    "synos": [
+      {
+        "cn": "结构体",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "结构体"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Define a struct.",
+        "cn": "定义一个结构体。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "struct"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day50"
+  },
+  {
+    "id": 900229,
+    "word": "style",
+    "phonetic0": "staɪl",
+    "phonetic1": "staɪl",
+    "synos": [
+      {
+        "cn": "样式",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "样式"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Change the picker style.",
+        "cn": "改变选择器样式。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "style"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day39,Day44"
+  },
+  {
+    "id": 900230,
+    "word": "submit",
+    "phonetic0": "səbˈmɪt",
+    "phonetic1": "səbˈmɪt",
+    "synos": [
+      {
+        "cn": "提交",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "提交"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Submit the form.",
+        "cn": "提交表单。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "submit"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day36,Day62"
+  },
+  {
+    "id": 900231,
+    "word": "subview",
+    "phonetic0": "ˈsʌbˌvjuː",
+    "phonetic1": "ˈsʌbˌvjuː",
+    "synos": [
+      {
+        "cn": "子视图",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "子视图"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Extract a subview.",
+        "cn": "提取一个子视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "subview"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day21,Day22"
+  },
+  {
+    "id": 900232,
+    "word": "swipe",
+    "phonetic0": "swaɪp",
+    "phonetic1": "swaɪp",
+    "synos": [
+      {
+        "cn": "滑动",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "滑动"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Swipe to delete.",
+        "cn": "滑动删除。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "swipe"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day59"
+  },
+  {
+    "id": 900233,
+    "word": "switch",
+    "phonetic0": "swɪtʃ",
+    "phonetic1": "swɪtʃ",
+    "synos": [
+      {
+        "cn": "开关",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "开关"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Create a switch.",
+        "cn": "创建一个开关。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "switch"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day38,Day71"
+  },
+  {
+    "id": 900234,
+    "word": "symbol",
+    "phonetic0": "ˈsɪmbəl",
+    "phonetic1": "ˈsɪmbəl",
+    "synos": [
+      {
+        "cn": "符号",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "符号"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "SF Symbols are built in.",
+        "cn": "SF Symbols 是内置的。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "symbol"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day7"
+  },
+  {
+    "id": 900235,
+    "word": "sync",
+    "phonetic0": "sɪŋk",
+    "phonetic1": "sɪŋk",
+    "synos": [
+      {
+        "cn": "同步",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "同步"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The values stay in sync.",
+        "cn": "这些值保持同步。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "sync"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day23"
+  },
+  {
+    "id": 900236,
+    "word": "system",
+    "phonetic0": "ˈsɪstəm",
+    "phonetic1": "ˈsɪstəm",
+    "synos": [
+      {
+        "cn": "系统",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "系统"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The system icon looks great.",
+        "cn": "系统图标看起来很棒。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "system"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day7"
+  },
+  {
+    "id": 900237,
+    "word": "tab",
+    "phonetic0": "tæb",
+    "phonetic1": "tæb",
+    "synos": [
+      {
+        "cn": "标签",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "标签"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Switch to the second tab.",
+        "cn": "切换到第二个标签。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "tab"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day44"
+  },
+  {
+    "id": 900238,
+    "word": "tap",
+    "phonetic0": "tæp",
+    "phonetic1": "tæp",
+    "synos": [
+      {
+        "cn": "轻点",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "轻点"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tap the button.",
+        "cn": "轻点按钮。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "tap"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day19,Day49"
+  },
+  {
+    "id": 900239,
+    "word": "ternary",
+    "phonetic0": "ˈtɜːrnəri",
+    "phonetic1": "ˈtɜːrnəri",
+    "synos": [
+      {
+        "cn": "三元的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "三元的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A ternary operator has three parts.",
+        "cn": "三元运算符有三部分。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "ternary"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day25"
+  },
+  {
+    "id": 900240,
+    "word": "text",
+    "phonetic0": "tekst",
+    "phonetic1": "tekst",
+    "synos": [
+      {
+        "cn": "文本；文字",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "文本；文字"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The text is bold.",
+        "cn": "这段文本是粗体。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "text"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day3"
+  },
+  {
+    "id": 900241,
+    "word": "timing",
+    "phonetic0": "ˈtaɪmɪŋ",
+    "phonetic1": "ˈtaɪmɪŋ",
+    "synos": [
+      {
+        "cn": "时序",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "时序"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Adjust the timing.",
+        "cn": "调整时序。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "timing"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day27"
+  },
+  {
+    "id": 900242,
+    "word": "toggle",
+    "phonetic0": "ˈtɑːɡl",
+    "phonetic1": "ˈtɑːɡl",
+    "synos": [
+      {
+        "cn": "开关",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "开关"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Turn on the toggle.",
+        "cn": "打开开关。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "toggle"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day38"
+  },
+  {
+    "id": 900243,
+    "word": "tool",
+    "phonetic0": "tuːl",
+    "phonetic1": "tuːl",
+    "synos": [
+      {
+        "cn": "工具",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "工具"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Xcode is the main tool for iOS development.",
+        "cn": "Xcode 是 iOS 开发的主要工具。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "tool"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day2"
+  },
+  {
+    "id": 900244,
+    "word": "toolbar",
+    "phonetic0": "ˈtuːlbɑːr",
+    "phonetic1": "ˈtuːlbɑːr",
+    "synos": [
+      {
+        "cn": "工具栏",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "工具栏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a toolbar.",
+        "cn": "添加工具栏。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "toolbar"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day64"
+  },
+  {
+    "id": 900245,
+    "word": "track",
+    "phonetic0": "træk",
+    "phonetic1": "træk",
+    "synos": [
+      {
+        "cn": "追踪",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "追踪"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Track the properties.",
+        "cn": "追踪属性。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "track"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day77"
+  },
+  {
+    "id": 900246,
+    "word": "trailing",
+    "phonetic0": "ˈtreɪlɪŋ",
+    "phonetic1": "ˈtreɪlɪŋ",
+    "synos": [
+      {
+        "cn": "尾部的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "尾部的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add a trailing action.",
+        "cn": "添加尾部操作。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "trailing"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day59,Day64"
+  },
+  {
+    "id": 900247,
+    "word": "transition",
+    "phonetic0": "trænˈzɪʃn",
+    "phonetic1": "trænˈzɪʃn",
+    "synos": [
+      {
+        "cn": "过渡",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "过渡"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Apply a fade transition.",
+        "cn": "应用淡入淡出过渡。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "transition"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day28,Day54"
+  },
+  {
+    "id": 900248,
+    "word": "translucent",
+    "phonetic0": "trænsˈluːsnt",
+    "phonetic1": "trænsˈluːsnt",
+    "synos": [
+      {
+        "cn": "半透明的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "半透明的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "A translucent background.",
+        "cn": "半透明背景。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "translucent"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day56"
+  },
+  {
+    "id": 900249,
+    "word": "trigger",
+    "phonetic0": "ˈtrɪɡər",
+    "phonetic1": "ˈtrɪɡər",
+    "synos": [
+      {
+        "cn": "触发",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "触发"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Trigger an action.",
+        "cn": "触发一个动作。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "trigger"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day47,Day68"
+  },
+  {
+    "id": 900250,
+    "word": "unavailable",
+    "phonetic0": "ˌʌnəˈveɪləbl",
+    "phonetic1": "ˌʌnəˈveɪləbl",
+    "synos": [
+      {
+        "cn": "不可用的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "不可用的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The content is unavailable.",
+        "cn": "内容不可用。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "unavailable"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day75"
+  },
+  {
+    "id": 900251,
+    "word": "unread",
+    "phonetic0": "ʌnˈred",
+    "phonetic1": "ʌnˈred",
+    "synos": [
+      {
+        "cn": "未读的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "未读的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Unread messages.",
+        "cn": "未读消息。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "unread"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day60"
+  },
+  {
+    "id": 900252,
+    "word": "unwrap",
+    "phonetic0": "ʌnˈræp",
+    "phonetic1": "ʌnˈræp",
+    "synos": [
+      {
+        "cn": "解包",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "解包"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Safely unwrap the value.",
+        "cn": "安全地解包这个值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "unwrap"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day48"
+  },
+  {
+    "id": 900253,
+    "word": "update",
+    "phonetic0": "ʌpˈdeɪt",
+    "phonetic1": "ʌpˈdeɪt",
+    "synos": [
+      {
+        "cn": "更新",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "更新"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Update the value.",
+        "cn": "更新这个值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "update"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day68,Day77"
+  },
+  {
+    "id": 900254,
+    "word": "use",
+    "phonetic0": "juːz",
+    "phonetic1": "juːz",
+    "synos": [
+      {
+        "cn": "使用；运用",
+        "ws": [],
+        "pos": "v."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "v.",
+        "cn": "使用；运用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "How do you use Xcode?",
+        "cn": "你如何使用 Xcode？"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "use"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day2"
+  },
+  {
+    "id": 900255,
+    "word": "user",
+    "phonetic0": "ˈjuːzər",
+    "phonetic1": "ˈjuːzər",
+    "synos": [
+      {
+        "cn": "用户",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "用户"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The user signs in.",
+        "cn": "用户登录。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "user"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day54"
+  },
+  {
+    "id": 900256,
+    "word": "value",
+    "phonetic0": "ˈvæluː",
+    "phonetic1": "ˈvæluː",
+    "synos": [
+      {
+        "cn": "值",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "值"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The enum has three values.",
+        "cn": "这个枚举有三个值。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "value"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day14,Day68"
+  },
+  {
+    "id": 900257,
+    "word": "vertical",
+    "phonetic0": "ˈvɜːrtɪkl",
+    "phonetic1": "ˈvɜːrtɪkl",
+    "synos": [
+      {
+        "cn": "垂直的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "垂直的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "VStack arranges views vertically.",
+        "cn": "VStack 垂直排列视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "vertical"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day11"
+  },
+  {
+    "id": 900258,
+    "word": "vibrancy",
+    "phonetic0": "ˈvaɪbrənsi",
+    "phonetic1": "ˈvaɪbrənsi",
+    "synos": [
+      {
+        "cn": "活力效果",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "活力效果"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Add vibrancy.",
+        "cn": "添加活力效果。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "vibrancy"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day56"
+  },
+  {
+    "id": 900259,
+    "word": "vibrant",
+    "phonetic0": "ˈvaɪbrənt",
+    "phonetic1": "ˈvaɪbrənt",
+    "synos": [
+      {
+        "cn": "鲜艳的",
+        "ws": [],
+        "pos": "adj."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "adj.",
+        "cn": "鲜艳的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Use a vibrant color.",
+        "cn": "使用鲜艳的颜色。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "vibrant"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day40"
+  },
+  {
+    "id": 900260,
+    "word": "view",
+    "phonetic0": "vjuː",
+    "phonetic1": "vjuː",
+    "synos": [
+      {
+        "cn": "视图",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "视图"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Text is a basic view.",
+        "cn": "Text 是一个基础视图。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "view"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day3"
+  },
+  {
+    "id": 900261,
+    "word": "width",
+    "phonetic0": "wɪdθ",
+    "phonetic1": "wɪdθ",
+    "synos": [
+      {
+        "cn": "宽度",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "宽度"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The width is 200 points.",
+        "cn": "宽度是 200 点。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "width"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day9"
+  },
+  {
+    "id": 900262,
+    "word": "wrapper",
+    "phonetic0": "ˈræpər",
+    "phonetic1": "ˈræpər",
+    "synos": [
+      {
+        "cn": "包装器",
+        "ws": [],
+        "pos": "n."
+      }
+    ],
+    "langType": "en",
+    "trans": [
+      {
+        "pos": "n.",
+        "cn": "包装器"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "State is a wrapper.",
+        "cn": "State 是一个包装器。"
+      }
+    ],
+    "phrases": [],
+    "inflections": null,
+    "e2e": null,
+    "examsSrc": null,
+    "relWords": {
+      "rels": [],
+      "root": "wrapper"
+    },
+    "etymology": [],
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "Bootcamp"
+    ],
+    "note": "来自 SwiftUI Bootcamp 77 集；出现集：Day20"
+  }
+]
