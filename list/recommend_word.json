@@ -406,5 +406,59 @@
       "单词",
       "生活"
     ]
+  },
+  {
+    "id": 924,
+    "enName": "australiaLife",
+    "name": "澳洲生活必备句",
+    "description": "300句：季节/天气/星期/年月日/感情 + 澳洲税务TFN、Medicare、驾照、租房bond、求职、俚语",
+    "url": "AustraliaLife.json",
+    "length": 300,
+    "category": "海外生活",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-12-01 17:05:00.000000",
+    "updatedAt": "2026-12-01 17:05:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "澳洲",
+      "移民",
+      "生活",
+      "口语"
+    ]
+  },
+  {
+    "id": 925,
+    "enName": "usaLife",
+    "name": "美国生活必备句",
+    "description": "342句：季节/天气/星期/年月日/感情 + 美国SSN、DMV、信用分、报税、租房、求职、交通",
+    "url": "USALife.json",
+    "length": 342,
+    "category": "海外生活",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-12-01 17:05:00.000000",
+    "updatedAt": "2026-12-01 17:05:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "美国",
+      "移民",
+      "生活",
+      "口语"
+    ]
   }
 ]
