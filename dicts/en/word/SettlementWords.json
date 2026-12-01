@@ -1,0 +1,2177 @@
+[
+ {
+  "id": "medicare",
+  "word": "medicare",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "联邦医疗保险（澳）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "联邦医疗保险（澳）"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I need to register for Medicare.",
+    "cn": "我需要注册 Medicare。（澳洲）"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "medicare"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "sin",
+  "word": "sin",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "社会保险号（加）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "社会保险号（加）"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I need to get a SIN.",
+    "cn": "我需要申请社会保险号。（加拿大）"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "sin"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "permit",
+  "word": "permit",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "许可证",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "许可证"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I need a learner's permit.",
+    "cn": "我需要学习驾驶许可证。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "permit"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "tfn",
+  "word": "tfn",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "税号（澳）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "税号（澳）"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Where can I apply for a TFN?",
+    "cn": "我在哪里可以申请税号？（澳洲）"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "tfn"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "deadline",
+  "word": "deadline",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "截止日期",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "截止日期"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "When is the tax return deadline?",
+    "cn": "报税截止日期是什么时候？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "deadline"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "ssn",
+  "word": "ssn",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "社会安全号（美）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "社会安全号（美）"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "How do I apply for an SSN?",
+    "cn": "我怎么申请社会安全号码？（美国）"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "ssn"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "deduction",
+  "word": "deduction",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "扣税；减免",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "扣税；减免"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Do I qualify for a tax deduction?",
+    "cn": "我符合减税条件吗？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "deduction"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "bulk",
+  "word": "bulk",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "直接结算（澳）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "直接结算（澳）"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Do you bulk bill?",
+    "cn": "你们直接结算吗？（澳洲）"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "bulk"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "referral",
+  "word": "referral",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "转诊",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "转诊"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I need a referral to a specialist.",
+    "cn": "我需要专科医生的转诊。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "referral"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "claim",
+  "word": "claim",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "申请；索赔",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "申请；索赔"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "How do I claim my medical expenses?",
+    "cn": "我怎么报销医疗费用？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "claim"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "registration",
+  "word": "registration",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "注册；登记",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "注册；登记"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I need to pay my registration fee.",
+    "cn": "我需要交车辆注册费。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "registration"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "bond",
+  "word": "bond",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "租房押金（澳）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "租房押金（澳）"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Do I need to pay a bond?",
+    "cn": "我需要付押金吗？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "bond"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "lease",
+  "word": "lease",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "租约",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "租约"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I want to renew my lease.",
+    "cn": "我想续租。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "lease"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "sublet",
+  "word": "sublet",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "转租",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "转租"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Can I sublet this room?",
+    "cn": "我能转租这个房间吗？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "sublet"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "enroll",
+  "word": "enroll",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "注册入学",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "注册入学"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "What documents do I need to enroll?",
+    "cn": "入学需要什么文件？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "enroll"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "esl",
+  "word": "esl",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "英语作为第二语言",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "英语作为第二语言"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Does the school have an ESL program?",
+    "cn": "学校有英语作为第二语言的项目吗？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "esl"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "residency",
+  "word": "residency",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "居留权",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "居留权"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'm applying for permanent residency.",
+    "cn": "我在申请永久居留。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "residency"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "sponsor",
+  "word": "sponsor",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "担保",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "担保"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Do you sponsor work visas?",
+    "cn": "你们提供工作签证担保吗？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "sponsor"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "prepaid",
+  "word": "prepaid",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "预付费",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "预付费"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I'd like a prepaid SIM card.",
+    "cn": "我要一张预付卡。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "prepaid"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "provider",
+  "word": "provider",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "供应商",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "供应商"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Which internet provider is best here?",
+    "cn": "这里哪家网络供应商最好？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "provider"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "recycling",
+  "word": "recycling",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "回收利用",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "回收利用"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "How do I use the recycling bin?",
+    "cn": "回收垃圾桶怎么用？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "recycling"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "outage",
+  "word": "outage",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "停电",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "停电"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I need to report a power outage.",
+    "cn": "我需要报告停电。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "outage"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "vote",
+  "word": "vote",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "投票",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "投票"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "How do I register to vote?",
+    "cn": "我怎么登记投票？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "vote"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "etiquette",
+  "word": "etiquette",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "礼仪",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "礼仪"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "What's the etiquette here?",
+    "cn": "这里的礼仪是什么？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "etiquette"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "offense",
+  "word": "offense",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "冒犯",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "冒犯"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I don't want to cause offense.",
+    "cn": "我不想冒犯别人。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "offense"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "custom",
+  "word": "custom",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "习俗",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "习俗"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "Could you explain the local custom to me?",
+    "cn": "你能给我讲讲当地习俗吗？"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "custom"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "interpreter",
+  "word": "interpreter",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "口译员",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "口译员"
+   }
+  ],
+  "sentences": [
+   {
+    "c": "I need an interpreter.",
+    "cn": "我需要翻译。"
+   }
+  ],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "interpreter"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "gp",
+  "word": "gp",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "全科医生（澳）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "全科医生（澳）"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "gp"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "utility",
+  "word": "utility",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "水电等公共事业",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "水电等公共事业"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "utility"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "portable",
+  "word": "portable",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "便携的",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "便携的"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "portable"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "resume",
+  "word": "resume",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "简历",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "简历"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "resume"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "warranty",
+  "word": "warranty",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "保修",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "保修"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "warranty"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "notice",
+  "word": "notice",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "通知；预告",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "通知；预告"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "notice"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "proof",
+  "word": "proof",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "证明",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "证明"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "proof"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "statement",
+  "word": "statement",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "对账单",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "对账单"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "statement"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "allowance",
+  "word": "allowance",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "津贴",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "津贴"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "allowance"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "entitlement",
+  "word": "entitlement",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "应得权利",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "应得权利"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "entitlement"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "form",
+  "word": "form",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "表格",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "表格"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "form"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "plan",
+  "word": "plan",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "套餐",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "套餐"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "plan"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "refund",
+  "word": "refund",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "退款",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "退款"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "refund"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "deposit",
+  "word": "deposit",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "押金；存款",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "押金；存款"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "deposit"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "credit",
+  "word": "credit",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "信用",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "信用"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "credit"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "insurance",
+  "word": "insurance",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "保险",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "保险"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "insurance"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "license",
+  "word": "license",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "执照",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "执照"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "license"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "fine",
+  "word": "fine",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "罚款",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "罚款"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "fine"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "expire",
+  "word": "expire",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "过期",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "过期"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "expire"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "renew",
+  "word": "renew",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "续期",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "续期"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "renew"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "application",
+  "word": "application",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "申请",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "申请"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "application"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "tuition",
+  "word": "tuition",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "学费",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "学费"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "tuition"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "credential",
+  "word": "credential",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "资历证明",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "资历证明"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "credential"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "qualification",
+  "word": "qualification",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "资质",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "资质"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "qualification"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "employer",
+  "word": "employer",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "雇主",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "雇主"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "employer"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "employee",
+  "word": "employee",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "雇员",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "雇员"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "employee"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "payroll",
+  "word": "payroll",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "工资单",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "工资单"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "payroll"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "superannuation",
+  "word": "superannuation",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "退休金（澳）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "退休金（澳）"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "superannuation"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "super",
+  "word": "super",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "退休金（澳）",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "退休金（澳）"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "super"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "deduct",
+  "word": "deduct",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "扣除",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "扣除"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "deduct"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "withhold",
+  "word": "withhold",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "预扣",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "预扣"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "withhold"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "bracket",
+  "word": "bracket",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "税档",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "税档"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "bracket"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ },
+ {
+  "id": "surcharge",
+  "word": "surcharge",
+  "phonetic0": "",
+  "phonetic1": "",
+  "synos": [
+   {
+    "cn": "附加费",
+    "ws": [],
+    "pos": "n."
+   }
+  ],
+  "langType": "en",
+  "trans": [
+   {
+    "pos": "n.",
+    "cn": "附加费"
+   }
+  ],
+  "sentences": [],
+  "phrases": [],
+  "inflections": null,
+  "e2e": null,
+  "examsSrc": null,
+  "relWords": {
+   "rels": [],
+   "root": "surcharge"
+  },
+  "etymology": [],
+  "tags": [
+   "移民必备词"
+  ],
+  "note": "来自《美澳日常英语 1000 句》高频词提取"
+ }
+]
