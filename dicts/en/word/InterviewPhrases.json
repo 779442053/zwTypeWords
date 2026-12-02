@@ -1,0 +1,930 @@
+[
+  {
+    "word": "Could you walk me through your background?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "你能介绍一下你的背景吗？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Could you walk me through your background?",
+        "cn": "你能介绍一下你的背景吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "开场提问"
+    ],
+    "note": "高频语句 · 开场提问",
+    "id": 931001
+  },
+  {
+    "word": "I'd like to start with a bit about your experience.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我想先从你的经历开始聊。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I'd like to start with a bit about your experience.",
+        "cn": "我想先从你的经历开始聊。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "开场提问"
+    ],
+    "note": "高频语句 · 开场提问",
+    "id": 931002
+  },
+  {
+    "word": "Tell me about a challenging project you've worked on.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "讲一个你做过的有挑战性的项目。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tell me about a challenging project you've worked on.",
+        "cn": "讲一个你做过的有挑战性的项目。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "项目深挖"
+    ],
+    "note": "高频语句 · 项目深挖",
+    "id": 931003
+  },
+  {
+    "word": "What was the main pain point that drove that decision?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "推动那个决定的主要痛点是什么？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What was the main pain point that drove that decision?",
+        "cn": "推动那个决定的主要痛点是什么？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "项目深挖"
+    ],
+    "note": "高频语句 · 项目深挖",
+    "id": 931004
+  },
+  {
+    "word": "How did you measure the impact of your work?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "你如何衡量你工作的影响？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "How did you measure the impact of your work?",
+        "cn": "你如何衡量你工作的影响？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "项目深挖"
+    ],
+    "note": "高频语句 · 项目深挖",
+    "id": 931005
+  },
+  {
+    "word": "Walk me through your thinking as you go.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "写的时候把你的思路讲给我听。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Walk me through your thinking as you go.",
+        "cn": "写的时候把你的思路讲给我听。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "写题"
+    ],
+    "note": "高频语句 · 写题",
+    "id": 931006
+  },
+  {
+    "word": "Before I code, let me clarify one thing.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "写代码前，我先澄清一点。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Before I code, let me clarify one thing.",
+        "cn": "写代码前，我先澄清一点。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "写题"
+    ],
+    "note": "高频语句 · 写题",
+    "id": 931007
+  },
+  {
+    "word": "The brute force approach is O of n squared.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "暴力解法是 O(n²)。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "The brute force approach is O of n squared.",
+        "cn": "暴力解法是 O(n²)。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "写题"
+    ],
+    "note": "高频语句 · 写题",
+    "id": 931008
+  },
+  {
+    "word": "I can optimize this with a hash map.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我可以用哈希表优化这个。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I can optimize this with a hash map.",
+        "cn": "我可以用哈希表优化这个。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "写题"
+    ],
+    "note": "高频语句 · 写题",
+    "id": 931009
+  },
+  {
+    "word": "Let me talk through the trade-offs.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "让我讲讲这里的权衡。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me talk through the trade-offs.",
+        "cn": "让我讲讲这里的权衡。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "写题"
+    ],
+    "note": "高频语句 · 写题",
+    "id": 931010
+  },
+  {
+    "word": "Tell me about a time you disagreed with a teammate.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "讲一次你和队友意见不合的经历。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tell me about a time you disagreed with a teammate.",
+        "cn": "讲一次你和队友意见不合的经历。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "行为面试"
+    ],
+    "note": "高频语句 · 行为面试",
+    "id": 931011
+  },
+  {
+    "word": "Tell me about a failure and what you learned.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "讲一次失败以及你学到了什么。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tell me about a failure and what you learned.",
+        "cn": "讲一次失败以及你学到了什么。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "行为面试"
+    ],
+    "note": "高频语句 · 行为面试",
+    "id": 931012
+  },
+  {
+    "word": "How do you handle competing priorities?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "你如何处理互相冲突的优先级？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "How do you handle competing priorities?",
+        "cn": "你如何处理互相冲突的优先级？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "行为面试"
+    ],
+    "note": "高频语句 · 行为面试",
+    "id": 931013
+  },
+  {
+    "word": "Do you have any questions for me?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "你有什么想问我的吗？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Do you have any questions for me?",
+        "cn": "你有什么想问我的吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "反问"
+    ],
+    "note": "高频语句 · 反问",
+    "id": 931014
+  },
+  {
+    "word": "What does the first ninety days look like?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "前九十天的工作是什么样？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What does the first ninety days look like?",
+        "cn": "前九十天的工作是什么样？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "反问"
+    ],
+    "note": "高频语句 · 反问",
+    "id": 931015
+  },
+  {
+    "word": "What's the biggest technical challenge the team faces?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "团队面临的最大技术挑战是什么？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "What's the biggest technical challenge the team faces?",
+        "cn": "团队面临的最大技术挑战是什么？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "反问"
+    ],
+    "note": "高频语句 · 反问",
+    "id": 931016
+  },
+  {
+    "word": "I'm very interested in this role.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我对这个岗位非常感兴趣。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I'm very interested in this role.",
+        "cn": "我对这个岗位非常感兴趣。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "收尾"
+    ],
+    "note": "高频语句 · 收尾",
+    "id": 931017
+  },
+  {
+    "word": "Thank you for the thoughtful questions.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "谢谢你有深度的提问。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Thank you for the thoughtful questions.",
+        "cn": "谢谢你有深度的提问。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "收尾"
+    ],
+    "note": "高频语句 · 收尾",
+    "id": 931018
+  },
+  {
+    "word": "When should I expect to hear back?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我大概什么时候能收到回复？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "When should I expect to hear back?",
+        "cn": "我大概什么时候能收到回复？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "收尾"
+    ],
+    "note": "高频语句 · 收尾",
+    "id": 931019
+  },
+  {
+    "word": "Let me give you a quick overview.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我快速做一个概述。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me give you a quick overview.",
+        "cn": "我快速做一个概述。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931020
+  },
+  {
+    "word": "I'd say my strength is code quality and architecture.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我认为我的强项是代码质量和架构。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I'd say my strength is code quality and architecture.",
+        "cn": "我认为我的强项是代码质量和架构。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931021
+  },
+  {
+    "word": "To be honest, I haven't done that directly, but...",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "老实说，我没有直接做过，但是……"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "To be honest, I haven't done that directly, but...",
+        "cn": "老实说，我没有直接做过，但是……"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931022
+  },
+  {
+    "word": "That's a great question.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "这是个好问题。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "That's a great question.",
+        "cn": "这是个好问题。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931023
+  },
+  {
+    "word": "Correct me if I'm wrong, but...",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "如果我说错了请纠正，不过……"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Correct me if I'm wrong, but...",
+        "cn": "如果我说错了请纠正，不过……"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931024
+  },
+  {
+    "word": "In my previous role, I led a similar effort.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在之前的岗位，我主导过类似的工作。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "In my previous role, I led a similar effort.",
+        "cn": "在之前的岗位，我主导过类似的工作。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931025
+  },
+  {
+    "word": "I focus on data, not ego.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我关注数据，而不是面子。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I focus on data, not ego.",
+        "cn": "我关注数据，而不是面子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931026
+  },
+  {
+    "word": "I never merge code I don't understand.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我从不合并我不理解的代码。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "I never merge code I don't understand.",
+        "cn": "我从不合并我不理解的代码。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931027
+  },
+  {
+    "word": "Could you clarify what you mean by that?",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "你能澄清一下这是什么意思吗？"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Could you clarify what you mean by that?",
+        "cn": "你能澄清一下这是什么意思吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931028
+  },
+  {
+    "word": "Let me make sure I understood the question correctly.",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "我确认一下我是否正确理解了问题。"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Let me make sure I understood the question correctly.",
+        "cn": "我确认一下我是否正确理解了问题。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "高频语句",
+      "表达"
+    ],
+    "note": "高频语句 · 表达",
+    "id": 931029
+  }
+]
