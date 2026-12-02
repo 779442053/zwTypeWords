@@ -460,5 +460,84 @@
       "生活",
       "口语"
     ]
+  },
+  {
+    "id": 930,
+    "enName": "interviewDialogue",
+    "name": "面试英语·完整对话剧本",
+    "description": "77轮远程外企iOS面试全程：连接测试/寒暄/自我介绍/项目深挖/技术问答/写题/行为/AI工具/反问/收尾",
+    "url": "InterviewDialogue.json",
+    "length": 77,
+    "category": "面试英语",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-12-02 10:50:00.000000",
+    "updatedAt": "2026-12-02 10:50:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "面试",
+      "对话",
+      "iOS",
+      "外企"
+    ]
+  },
+  {
+    "id": 931,
+    "enName": "interviewPhrases",
+    "name": "面试英语·高频语句",
+    "description": "29句面试万能句型：开场、项目、写题、行为、反问、收尾，即学即用",
+    "url": "InterviewPhrases.json",
+    "length": 29,
+    "category": "面试英语",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-12-02 10:50:00.000000",
+    "updatedAt": "2026-12-02 10:50:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "面试",
+      "语句",
+      "口语"
+    ]
+  },
+  {
+    "id": 932,
+    "enName": "interviewVocabulary",
+    "name": "面试英语·核心词汇",
+    "description": "50个面试高频词：面试流程/架构技术/思维沟通，中英对照带分类",
+    "url": "InterviewVocabulary.json",
+    "length": 50,
+    "category": "面试英语",
+    "categoryId": 1,
+    "language": "en",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "recommended": true,
+    "userId": "00000000-0000-0000-0000-000000000001",
+    "createdAt": "2026-12-02 10:50:00.000000",
+    "updatedAt": "2026-12-02 10:50:00.000000",
+    "cover": null,
+    "hidden": false,
+    "isDefault": false,
+    "tags": [
+      "面试",
+      "单词",
+      "词汇"
+    ]
   }
 ]
