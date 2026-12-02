@@ -1,0 +1,1602 @@
+[
+  {
+    "word": "candidate",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "候选人；应聘者"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "candidate",
+        "cn": "候选人；应聘者"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932001
+  },
+  {
+    "word": "interviewer",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "面试官"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "interviewer",
+        "cn": "面试官"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932002
+  },
+  {
+    "word": "recruiter",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "招聘专员"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "recruiter",
+        "cn": "招聘专员"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932003
+  },
+  {
+    "word": "resume / CV",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "简历"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "resume / CV",
+        "cn": "简历"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932004
+  },
+  {
+    "word": "background",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "背景；经历"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "background",
+        "cn": "背景；经历"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932005
+  },
+  {
+    "word": "experience",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "经验；经历"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "experience",
+        "cn": "经验；经历"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932006
+  },
+  {
+    "word": "strength",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "优势；长处"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "strength",
+        "cn": "优势；长处"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932007
+  },
+  {
+    "word": "weakness",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "弱点；短处"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "weakness",
+        "cn": "弱点；短处"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932008
+  },
+  {
+    "word": "achievement",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "成就"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "achievement",
+        "cn": "成就"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "面试"
+    ],
+    "note": "核心词汇 · 面试",
+    "id": 932009
+  },
+  {
+    "word": "architecture",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "架构"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "architecture",
+        "cn": "架构"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932010
+  },
+  {
+    "word": "modularization",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "模块化"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "modularization",
+        "cn": "模块化"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932011
+  },
+  {
+    "word": "monolithic",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "单体（架构）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "monolithic",
+        "cn": "单体（架构）"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932012
+  },
+  {
+    "word": "refactor",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "重构"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "refactor",
+        "cn": "重构"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932013
+  },
+  {
+    "word": "scalable",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "可扩展的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "scalable",
+        "cn": "可扩展的"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932014
+  },
+  {
+    "word": "maintainable",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "可维护的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "maintainable",
+        "cn": "可维护的"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932015
+  },
+  {
+    "word": "decouple",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "解耦"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "decouple",
+        "cn": "解耦"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932016
+  },
+  {
+    "word": "dependency",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "依赖"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "dependency",
+        "cn": "依赖"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932017
+  },
+  {
+    "word": "performance",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "性能"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "performance",
+        "cn": "性能"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932018
+  },
+  {
+    "word": "bottleneck",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "瓶颈"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "bottleneck",
+        "cn": "瓶颈"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932019
+  },
+  {
+    "word": "latency",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "延迟"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "latency",
+        "cn": "延迟"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932020
+  },
+  {
+    "word": "throughput",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "吞吐量"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "throughput",
+        "cn": "吞吐量"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932021
+  },
+  {
+    "word": "optimization",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "优化"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "optimization",
+        "cn": "优化"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932022
+  },
+  {
+    "word": "concurrency",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "并发"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "concurrency",
+        "cn": "并发"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932023
+  },
+  {
+    "word": "asynchronous",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "异步的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "asynchronous",
+        "cn": "异步的"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932024
+  },
+  {
+    "word": "thread-safe",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "线程安全的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "thread-safe",
+        "cn": "线程安全的"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932025
+  },
+  {
+    "word": "retain cycle",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "循环引用"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "retain cycle",
+        "cn": "循环引用"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932026
+  },
+  {
+    "word": "memory leak",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "内存泄漏"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "memory leak",
+        "cn": "内存泄漏"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932027
+  },
+  {
+    "word": "encapsulation",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "封装"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "encapsulation",
+        "cn": "封装"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932028
+  },
+  {
+    "word": "abstraction",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "抽象"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "abstraction",
+        "cn": "抽象"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "技术"
+    ],
+    "note": "核心词汇 · 技术",
+    "id": 932029
+  },
+  {
+    "word": "trade-off",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "权衡；取舍"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "trade-off",
+        "cn": "权衡；取舍"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932030
+  },
+  {
+    "word": "prioritize",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "确定优先级"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "prioritize",
+        "cn": "确定优先级"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932031
+  },
+  {
+    "word": "stakeholder",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "利益相关方"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "stakeholder",
+        "cn": "利益相关方"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932032
+  },
+  {
+    "word": "mentor",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "指导；导师"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "mentor",
+        "cn": "指导；导师"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932033
+  },
+  {
+    "word": "collaborate",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "协作"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "collaborate",
+        "cn": "协作"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932034
+  },
+  {
+    "word": "ownership",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "主人翁意识；责任感"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "ownership",
+        "cn": "主人翁意识；责任感"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932035
+  },
+  {
+    "word": "deadline",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "截止日期"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "deadline",
+        "cn": "截止日期"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932036
+  },
+  {
+    "word": "spike",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "技术验证（短时探索）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "spike",
+        "cn": "技术验证（短时探索）"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932037
+  },
+  {
+    "word": "strangler pattern",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "绞杀者模式（渐进迁移）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "strangler pattern",
+        "cn": "绞杀者模式（渐进迁移）"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932038
+  },
+  {
+    "word": "hotfix",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "热修复"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "hotfix",
+        "cn": "热修复"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932039
+  },
+  {
+    "word": "technical debt",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "技术债"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "technical debt",
+        "cn": "技术债"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932040
+  },
+  {
+    "word": "code review",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "代码审查"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "code review",
+        "cn": "代码审查"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932041
+  },
+  {
+    "word": "onboarding",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "入职熟悉过程"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "onboarding",
+        "cn": "入职熟悉过程"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "思维"
+    ],
+    "note": "核心词汇 · 思维",
+    "id": 932042
+  },
+  {
+    "word": "align",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "对齐；达成一致"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "align",
+        "cn": "对齐；达成一致"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932043
+  },
+  {
+    "word": "clarify",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "澄清"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "clarify",
+        "cn": "澄清"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932044
+  },
+  {
+    "word": "elaborate",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "详细说明"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "elaborate",
+        "cn": "详细说明"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932045
+  },
+  {
+    "word": "perspective",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "视角；观点"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "perspective",
+        "cn": "视角；观点"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932046
+  },
+  {
+    "word": "nuance",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "细微差别"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "nuance",
+        "cn": "细微差别"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932047
+  },
+  {
+    "word": "pragmatic",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "务实的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "pragmatic",
+        "cn": "务实的"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932048
+  },
+  {
+    "word": "assertive",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "自信而坚定的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "assertive",
+        "cn": "自信而坚定的"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932049
+  },
+  {
+    "word": "empathy",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "同理心"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "empathy",
+        "cn": "同理心"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": [],
+    "langType": "en",
+    "tags": [
+      "面试英语",
+      "核心词汇",
+      "沟通"
+    ],
+    "note": "核心词汇 · 沟通",
+    "id": 932050
+  }
+]
